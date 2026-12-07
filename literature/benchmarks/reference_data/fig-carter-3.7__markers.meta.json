@@ -1,0 +1,36 @@
+{
+  "figure_id": "fig-carter-3.7",
+  "curve_id": "markers",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "t/T0",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "W(t)/W0",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "source_image": "embedded image xref 3915 on PDF p136",
+    "x_pixels": {
+      "0": 152.0,
+      "1000": 1076.5
+    },
+    "y_pixels": {
+      "0": 853.0,
+      "1": 9.5
+    },
+    "note": "marker centroids t/T0=100..900; centroid window placed from the equation with Q_U=1000 (search window only, +-12 px); overlapping markers have inflated dark_pixels"
+  },
+  "fixed_parameters": {
+    "K": "1.0, 5.0, 0.2"
+  },
+  "estimated_uncertainty": {
+    "x": 3.0,
+    "y": 0.01
+  },
+  "derived_from_equation": null
+}

@@ -1,0 +1,34 @@
+Experimental Behaviour of Magnetron Diodes
+309
+309
+previous sections. Very early in the study of magnetron diodes it was noticed that 
+the cut-​off characteristic was not sharp as predicted by the theories reviewed above 
+[3]. Appreciable current continues to flow below the cut-​off voltage, as shown in 
+Figure 8.14, for a diode in which r r
+a
+c = 2 3. [11]. It was found that this effect cannot 
+be explained by the thermal velocities of the electrons.
+All the early experiments employed diodes in which the cathode was a thin wire 
+and the anode voltage was a few hundred volts. These conditions are not typical of 
+the dimensions and voltages used in practical tubes. An important series of experi-
+ments was carried out by Jepsen and Muller who observed that the currents in mag-
+netron oscillators were often greater, by up to two orders of magnitude, than could 
+be sustained by thermionic emission from the cathode [15]. It was thought that this 
+was the result of secondary electron emission from the cathode. They constructed 
+a series of experimental magnetron diodes with smooth anodes whose dimensions 
+corresponded to those of an existing magnetron oscillator. In these diodes the cath-
+ode was not heated but formed of one of a number of pure materials having dif-
+ferent secondary electron emission properties. The temperature of the cathode was 
+not sufficient to allow any appreciable thermionic emission. A small thermionic 
+priming cathode was included at one end of the main cathode. The results were 
+displayed in the form of curves of anode voltage against anode current at constant 
+magnetic field, as shown in Figure 8.15. These curves are very similar to those for 
+Figure 8.15:  Characteristic curves of a smooth-​bore magnetron diode with a platinum 
+cathode  r r
+a
+c =
+(
+)
+1 58
+.
+(copyright 1951, AIP Publishing, reproduced, with permission, from [15]).

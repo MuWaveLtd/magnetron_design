@@ -1,0 +1,160 @@
+Resonators
+126
+126
+Substituting for the power loss in the cavity from (3.12)
+	
+K
+ab
+H Q
+W
+g
+U
+m
+=
+⋅
+⋅
+2
+2
+0
+1
+2
+2
+β
+µ
+α .	
+(3.103)
+The coupling factor is seen to be the product of three terms: the first depends only 
+on the properties of the waveguide; the second only on the properties of the cavity; 
+and the third depends only on the properties of the aperture. The first term can be 
+written as 4π
+λ
+ab
+g which is just 4π divided by the volume of the waveguide in one 
+guide wavelength. The second term relates the magnitude of the tangential mag-
+netic field at the aperture to the stored energy in the cavity. For a pill-​box cavity H1 
+and W are given by (3.43) and (3.47) so that
+	
+µ
+π
+0
+1
+2
+2
+2
+1
+H
+W
+r h
+C
+
+
+
+
+=
+Pill box
+,	
+(3.104)
+where rC is the radius of the cavity. We note that the right-​hand side of (3.104) is 
+the reciprocal of the volume of the cavity. Similarly, for a rectangular cavity whose 
+width is dx and length is dy,H1 and W are given by (3.59) and (3.62), and
+	
+µ0
+1
+2
+2
+2
+2
+2
+4
+H
+W
+d d h
+d
+d
+d
+x
+y
+x
+x
+y
+
+
+
+
+=
++
+
+
+
+
+Rectangular
+.	
+(3.105)
+When the cavity is square the right-​hand side of (3.105) reduces to 2 divided by the 
+volume of the cavity. In general we note that the ratio 2
+0
+1
+2
+W
+H
+µ
+ is the volume in 
+which the stored magnetic energy of a uniform field H1 is equal to the stored energy 
+in the cavity [32].
+For a small circular aperture of radius rA
+	
+αm
+Ar
+= 4
+3
+3,	
+(3.106)
+which is the volume of a sphere which fills the aperture divided by π [28]. Thus the 
+coupling factor can be expressed as
+	
+K
+ab
+r
+H
+W
+r
+Q
+g
+A
+A
+U
+=
+⋅
+
+
+
+⋅
+⋅
+
+
+
+
+4
+4
+3
+2
+4
+3
+3
+0
+1
+2
+3
+π
+λ
+µ
+.	
+(3.107)
+The first bracket can be interpreted as the shunt reactance of a circular iris in a rect-
+angular waveguide and the second as the coupling coefficient when two identical 
+resonators are coupled though a circular iris. Both brackets are expressed as ratios 
+of effective volumes [32].
+It is helpful to consider a numerical example. Suppose that a pill-​box cavity 
+whose resonant frequency is 3 GHz, having the properties given in Table 3.1, is cou-
+pled to standard WR284 waveguide by a circular hole. The internal dimensions of 
+the waveguide are 72 mm × 34 mm. The hole is taken to have radius 7.2 mm, which 

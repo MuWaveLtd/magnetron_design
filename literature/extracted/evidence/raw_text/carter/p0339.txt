@@ -1,0 +1,241 @@
+Electron Flow in Crossed Fields
+304
+304
+	
+1
+0
+r
+r rEr
+∂
+∂(
+) = ρ
+ε .	
+(8.66)
+Substitution of Er from (8.65) into (8.66) gives
+	
+ω
+ω
+p
+c
+cr
+r
+2
+2
+4
+4
+1
+2
+1
+=
++
+
+
+
+.	
+(8.67)
+Comparison between (8.67) and the corresponding equation for a planar magne-
+tron (8.17) shows that they are similar but that the charge density is not uniform in 
+the cylindrical diode.
+To find the electrostatic potential within the space-​charge layer (8.65) is inte-
+grated with respect to r to give
+	
+V
+e
+m B r
+r
+r
+z
+c
+=
+−
+
+
+
+
+8
+1
+0
+2
+2
+2
+2
+2
+,	
+(8.68)
+since V = 0 when r
+rc
+=
+. We note that when r
+ra
+=
+ this is identical to the Hull cut-​off 
+equation (8.59). The radial component of the electric field on the surface of the 
+space-​charge layer at r
+rb
+=
+ is obtained from (8.65) as
+	
+E
+e
+m B r
+r
+r
+r
+z b
+c
+b
+= −
+−
+
+
+
+
+4
+1
+0
+2
+4
+4 .	
+(8.69)
+Now, the electric field is continuous at r
+rb
+=
+ and ∇
+=
+.E
+0 in the space between the 
+surface of the space-​charge layer and the anode. The electric field in this region is, 
+therefore,
+	
+E
+E
+r
+r
+r
+r
+r
+r
+r
+r
+b
+b
+b
+a
+=
+( )
+≤
+≤
+(
+),	
+(8.70)
+where E
+r
+r
+b( ) is obtained from (8.65). The potential difference between the surface 
+of the space-​charge layer and the anode is
+	
+V
+E
+r
+r
+r dr
+E
+r r
+r
+r
+ab
+r
+b
+b
+r
+r
+r
+b
+b
+a
+b
+b
+a
+= −
+( )
+= −
+( )
+
+
+
+
+⌠
+⌡
+ln
+.	
+(8.71)
+The potential of the anode is, therefore,
+	
+V
+e
+m B r
+r
+r
+r
+r
+e
+m B r
+r
+r
+a
+z b
+c
+b
+a
+b
+z b
+c
+b
+=
+−
+
+
+
+⋅
+
+
+
++
+−
+4
+1
+8
+1
+0
+2
+2
+4
+4
+0
+2
+2
+2
+ln
+2
+2
+
+
+
+.	
+(8.72)
+This equation is equivalent to equation (8.25) for the planar diode. Because that 
+equation is so much simpler than (8.72) it is commonly used instead with the sub-
+stitutions d
+r
+r
+b
+c
+=
+− and h
+r
+r
+a
+c
+=
+−. When the results of this substitution are exam-
+ined it is found that the difference between the two equations is up to 10% when 

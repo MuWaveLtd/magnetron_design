@@ -1,0 +1,82 @@
+Multipactor Discharges
+725
+Thus, the minimum value of θ1 is the greater of the two values determined by the 
+condition that the electron can escape from the surface, and by the second condi-
+tion for phase focusing.
+If the RF voltage is increased, at a fixed value of ωd, from the minimum for 
+which a discharge can occur, then θ1 decreases until it reaches the minimum value 
+described above. The lower and upper limits of the RF voltage between which a 
+discharge is possible are obtained by substituting the two values of θ1 obtained 
+from (18.57) and (18.64) into (18.56). We may therefore plot V1 against fd
+d
+= ω
+π
+2 
+to show the boundaries of possible regions of multipactor for each mode, as shown 
+in Figure 18.17. The lines representing the limiting phase conditions for the lowest 
+mode are AB and DC.
+In order that an electron avalanche can develop the product of the secondary elec-
+tron emission coefficients of the two plates must be greater than unity. The impact 
+velocity is found by substitution of the resonant condition into (18.52) to give
+	
+v
+eV
+m
+d
+v
+i =
++
+2
+1
+0
+1
+0
+ω
+θ
+cos
+	
+(18.65)
+which may be rearranged, eliminating θ1 using (18.56), to give
+	
+V
+m
+d
+e
+d
+n
+v
+v
+v
+v
+i
+i
+1
+0
+0
+2
+0
+2
+2
+2
+=
+−
++
+(
+)
+
+
++
+−
+(
+)
+ω
+ω
+π
+.	
+(18.66)
+The limits set by this condition are found by inserting the two values of vi for which 
+the secondary electron emission coefficient is unity into (18.66). These boundaries 
+are shown as DA and CD in Figure 18.18. This plot is known as a Hatch diagram 
+[100, 101].
+Figure 18.17:  Hatch diagram showing the regions in which multipactor is theoretically 
+possible.

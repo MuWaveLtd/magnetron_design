@@ -1,0 +1,44 @@
+Particle in Cell Magnetron Models
+603
+15.5	
+Particle in Cell Magnetron Models
+To model a magnetron fully it is necessary to find self-​consistent solutions for the 
+electron motions and the RF fields (including the space-​charge field). A  three-​
+dimensional model is required to include the effects of longitudinal motion of the 
+electrons, longitudinal variations of the fields, and the effects of fields in the end 
+spaces. It is also necessary to model the combination of thermionic and secondary 
+electron emission from the cathode (which may well be non-​uniform), and to model 
+the build-​up of oscillations from the initial noise level to saturation. The additional 
+complexity, compared with a model of a klystron or a TWT, requires the use of a 
+fine computational mesh close to the surface of the cathode, and continuation of 
+the calculations over some fifty or more RF cycles. Thus, the computational time is 
+very long, even on a very powerful computer [51–​53].
+As with klystrons and TWTs, it is possible to achieve some economy in the com-
+putational effort: by using a two-​dimensional model which ignores axial variations; 
+by pre-​calculating the static magnetic field; and by representing the properties of 
+the anode by an equivalent circuit. This avoids the need to re-​compute the electro-
+magnetic fields outside the interaction region at each time step. However, because 
+the electrons are collected on the anode it is desirable to include at least part of the 
+space between the vanes in the interaction region. Calculations of this kind can 
+provide valuable insight into the complex processes in a magnetron [54–​57]. Three 
+states have been investigated [56, 57]:
+•	 In the first the cathode current is dominated by primary emission, and the DC 
+electric field is zero at the surface of the cathode. The electron trajectories are 
+then similar to first-order Slater trajectories (see Section 8.3.2) and the thickness 
+of the space-​charge hub is close to that given by the numerical solution of (15.2). 
+In order to maintain the space-​charge hub the current emitted from the cathode 
+must be between three and four times the anode current. The fraction of the DC 
+power dissipated on the surface of the cathode is around 2%. The spokes are nar-
+row as shown in Figure 15.32(a) and the base of the spoke is an unstable region 
+with fluctuating behaviour. High-​efficiency magnetrons for microwave ovens and 
+industrial heating, which have thoriated tungsten cathodes with low secondary 
+emission coefficients, are believed to operate in this condition.
+•	 In the second case the cathode current is dominated by secondary emission. 
+Because the distribution of returning electrons is not uniform on the surface of 
+the cathode, the shapes of the spokes vary with time, and regions of low-​charge 
+density move through the hub. These fluctuations are considerably greater than 
+those in the primary emission state. The spokes are much thicker in this case as 
+shown in Figure 15.32(b) and the cathode dissipation is of the order of 10% of 
+the DC power. Most high power pulsed magnetrons, which have oxide or dispen-
+ser cathodes with high secondary emission coefficients, are believed to operate 
+in this condition.

@@ -1,0 +1,108 @@
+Magnets
+746
+Table 19.1:  Typical properties of soft magnetic materials used in microwave tubes [15]
+Material
+µr max
+(
+)
+Js T
+( )
+Hc A m 1
+−
+(
+)
+Br T
+( )
+Tc ( C)
+°
+Armco iron (99.85% Fe)
+7000
+2.16
+80
+1.3
+770
+Mild steel
+2000
+2.15
+150
+–​
+–​
+Nickel
+600
+0.615
+400
+–​
+358
+Mumetal
+240,000
+0.77
+1.0
+0.45
+350
+Table 19.2:  Typical properties of permanent magnet materials [17]
+Ferrite
+Alnico
+Samarium
+cobalt
+Neodynium
+iron boron
+BHmax kJm 3
+−
+(
+)
+26
+40
+210
+280
+Bopt T
+( )
+0.14
+0.13
+0.35
+0.45
+Br T
+( )
+0.22–​0.40
+0.80–​1.26
+0.85–​1.0
+1.2
+Hc kAm 1
+−
+(
+)
+110–​240
+40–​155
+700–​800
+820–​1040
+Density (g cm−3)
+4.9
+7.3
+8.4
+7.5
+Working temperature (°C)
+250
+550
+300
+120
+Reversible change in Br (C−1)
+0.19%
+0.02%
+0.03%
+0.12%
+Corrosion resistance
+Excellent
+Fair
+Excellent
+Poor
+Ease of demagnetisation
+Low
+High
+Very low
+Very low
+Cost comparison
+1
+5
+20
+10
+Figure 19.8:  Typical demagnetisation curves of permanent magnet materials 
+(copyright 2010 Delta Magnets, reproduced, with permission, from [16]).

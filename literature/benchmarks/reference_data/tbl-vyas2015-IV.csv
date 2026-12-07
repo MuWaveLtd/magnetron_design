@@ -1,0 +1,10 @@
+parameter,simulated,measured
+f_pi_GHz,2.476,2.445
+insertion_loss_Rl_dB,2.05,2.277
+half_Rl_dB,0.905,0.962
+VSWR_beta,8.51,7.93
+delta_f_MHz,12,15
+Q_loaded,206,163
+Q_unloaded,1839,1414
+Q_external,231,184
+eta_circuit_pct,88.89,88.5

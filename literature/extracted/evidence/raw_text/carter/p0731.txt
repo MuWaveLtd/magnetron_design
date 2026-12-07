@@ -1,0 +1,79 @@
+Emission and Breakdown Phenomena
+696
+states just below the Fermi energy to states just above it. Figure 18.2 shows the 
+probability of occupation of states at 300 °K and 1300 °K for barium  EF =
+(
+)
+3 8. eV .
+If electrons are to escape from a metal, then the difference between their ener-
+gies and the Fermi energy must exceed the work function. The energy required to 
+enable electrons to escape may be supplied thermally, by photons, or by electron or 
+ion bombardment. The height of the potential barrier can be reduced by a strong 
+external electric field. These processes are discussed in the sections which follow.
+18.2.1	
+Thermionic Emission
+We have seen that work functions are typically of the order of a few electron volts. 
+It is therefore possible to approximate (18.2) for energies of the order of EF + φ by
+	
+p E
+E
+E
+kT
+F
+( ) =
+−
+−
+
+
+
+
+exp
+,	
+(18.3)
+because E
+E
+kT
+F
+−
+
+. At 17 C for example kT = 0 025
+.
+eV. The probability that 
+an electron has just enough energy to escape from the metal is exp −
+(
+)
+φ kT . For 
+example, the probability that an electron can escape from the surface of tungsten 
+φ =
+(
+)
+4 54
+.
+eV is 2
+10 76
+×
+− at 300 °K but is 4
+10 17
+×
+− at 1300 °K. Since the density 
+of conduction electrons is of the order of 1023 cm−​3 it can be seen that no emis-
+sion is possible at 300 °K but that appreciable emission may occur at the higher 
+temperature.
+The current density of thermionic emission is governed by the Richardson-​
+Dushman equation [1]
+	
+J
+A T
+kT
+=
+−
+(
+)
+0
+2 exp
+.
+φ
+	
+(18.4)
+Figure 18.2:  Probability of occupation of states given by the Fermi-​Dirac distribution 
+function at 300 °K and 1300 °K when EF = 3 8. eV.

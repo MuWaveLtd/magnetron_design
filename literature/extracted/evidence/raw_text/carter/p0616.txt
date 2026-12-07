@@ -1,0 +1,69 @@
+Magnetron Anodes
+581
+strongly coupled together at frequencies close to the resonant frequencies of the 
+cavities.
+The properties of this structure can be determined from the equivalent circuit 
+shown in Figure 15.14. The admittance at the tips of the vanes of the cavity, repre-
+sented by L1 and C1, is
+	
+Y
+j
+C
+L
+j C
+a ω
+ω
+ω
+ω
+ω
+ω
+( ) =
+−
+
+
+
+=
+−
+
+
+
+
+1
+1
+1
+1
+2
+2
+1
+1
+,	
+(15.50)
+where ω1
+1
+1
+1
+=
+LC is the resonant frequency of the cavity. The admittance pre-
+sented at the same terminals by the space between the cathode and the anode is
+	
+Y
+j C
+k ω φ
+ω
+φ
+,
+cos
+,
+(
+) =
+−
+(
+)
+0
+2 1
+	
+(15.51)
+Figure 15.12:  Approximate dependence of the efficiency of a magnetron on the normalised 
+magnetic field.
+Figure 15.13:  (a) Arrangement of a vane-​type magnetron anode and (b) detail of one cavity
+(reproduced, with permission, from [15]).

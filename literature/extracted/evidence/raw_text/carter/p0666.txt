@@ -1,0 +1,45 @@
+Introduction
+631
+in an emitting cathode CFA where spokes of charge are formed, and all the elec-
+trons are collected on either the slow-​wave structure or the cathode.
+16.1.1	
+Emitting Cathode CFAs
+All crossed-​field amplifiers which are of continuing importance are of the circular, 
+re-​entrant, emitting cathode type and the abbreviation CFA is now generally taken 
+to refer to them [5, 7–​11]. The detailed discussions, in sections from 16.2 onwards, 
+refer exclusively to tubes of this kind. The slow wave structure can be either forward-​ 
+or backward-​wave, but both have the arrangement shown in Figure 16.1(a), and 
+it is convenient to discuss them together. The input and output connections are 
+made according to the structure type and the direction of rotation of the electrons. 
+A drift region may be included to control the feedback caused by the use of a re-​
+entrant electron beam. In backward-​wave tubes the drift region is sometimes omit-
+ted, though the result is to produce frequencies within the band at which the output 
+power is low. Backward-​wave emitting-​cathode CFAs are sometimes known by the 
+proprietary name ‘Amplitron’. The electron beam is demodulated to some extent as 
+it passes through the drift space but some modulation is carried forward to the start 
+of the interaction.
+Emitting cathode CFAs typically provide average powers ranging from 400 kW 
+at 2.8 GHz to 100 W at 30 GHz, with efficiency in the range 35–​60% and bandwidth 
+10–​15% [12]. The mean output power is limited by heat dissipation in the slow-​wave 
+structure. However, peak powers from hundreds of kilowatts to megawatts, with 
+duty cycles around 0.001, may be obtained with good efficiencies. The gain is low 
+(8–​15 dB) because of the limited length of the slow-​wave structure, and the need to 
+lock out noise-​generating mechanisms. Where high gain is required a chain of tubes 
+is used. Comparisons with systems employing TWTs should be made with whole 
+systems, and not just the power output tubes. The final CFA of a chain can be made 
+‘transparent’ so that the system has both high and low output power capabilities. 
+Low power output is obtained by leaving the output tube switched off so that the 
+power of the penultimate tube passes through it with little attenuation. The CFA 
+is particularly suited for use as the final amplifier for mobile radar applications 
+because it is smaller, lighter, more efficient, and operates at a lower voltage, than an 
+equivalent coupled-​cavity TWT. CFAs are non-​linear amplifiers at all power levels. 
+They are therefore unsuited to multi-​carrier operation because of the generation 
+of intermodulation products. In radar applications the bandwidth can be used to 
+achieve frequency agility. For this purpose either forward-​ or backward-​wave inter-
+actions may be used though the latter requires a more complicated modulator to 
+adjust the anode voltage for each frequency.
+When making comparisons between the efficiencies of different tube types it is 
+important to be careful about the way in which the efficiency is defined. In linear 
+beam tubes the heater power, and any solenoid power, need to be included. In CFAs 
+the low gain means that the RF input power is important. The best approach is to 
+compare the efficiencies of complete amplifier chains having the same overall gain 

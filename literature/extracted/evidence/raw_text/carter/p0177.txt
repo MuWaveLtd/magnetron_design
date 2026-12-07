@@ -1,0 +1,29 @@
+Slow-Wave Structures
+142
+142
+If we define propagation constants
+	
+β
+β
+π
+m
+m
+p
+= ±
++
+
+
+
+
+0
+2
+	
+(4.31)
+Figure 4.5:  Electric field of a periodic slow-​wave structure at r
+a
+=
+ for β0
+50
+p =
+: (a) ωt = 0, 
+(b) ωt = 60, and (c) ωt = 120.

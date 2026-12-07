@@ -1,0 +1,301 @@
+Slow-Wave Structures
+150
+150
+where Z
+Z
+e
+c
+=
+( )
+φ and Z
+Z
+o
+c
+=
++
+(
+)
+φ
+π . The dispersion equation obtained is
+	
+tan
+tan
+tan
+cot
+cot
+.
+2
+2
+2
+2
+2
+2
+φ
+β
+β
+β
+β
+(
+) =
+(
+)
+(
+)
+(
+)
+(
+)
+
+
+
+Z
+Z
+l
+l
+l
+l
+o
+e
+e
+o
+e
+o
+	
+(4.57)
+The upper line in (4.57) applies to the first pass-​band of the structure and the lower 
+line to the second pass-​band. The dispersion diagram for the case presented in 
+[15, 19] is shown in Figure 4.11. In this figure the lines are calculated from (4.57) 
+assuming that l is the full length of the line in the x direction. The dashed lines 
+assume TEM propagation along a folded line whose length is l with phase velocity 
+determined by the approximate effective relative permittivity 1
+2
+2
++
+(
+)
+ε
+ [13]. The 
+experimental points are taken from [19] (see Worksheet 4.2). It can be seen that the 
+periodic discontinuities in the line produce a stop band when φ
+β
+π
+=
+=
+0 p
+. Note that 
+in [15] the phase ϕ is that for a complete period 2p
+(
+) of the structure so that ϕ
+φ
+= 2 .
+To find the coupling impedance of the structure we note that the energy stored 
+per line in the even modes is
+	
+W
+C
+A
+x dx
+e
+K
+l
+l
+e
+φ
+φ
+β
+( ) =
+( )
+(
+)
+−∫
+1
+2
+4
+2
+2
+2
+2
+cos
+	
+(4.58)
+and in the odd modes is
+	
+W
+C
+B
+x dx
+o
+K
+l
+l
+o
+φ
+φ
+π
+β
+( ) =
++
+(
+)
+(
+)
+−∫
+1
+2
+4
+2
+2
+2
+2
+sin
+.	
+(4.59)
+Hence the power flow in the z direction is
+	
+P
+l A
+p
+v
+v Z
+l
+l
+v Z
+B
+A
+l
+z
+g
+e
+e
+e
+e
+o
+o
+o
+φ
+β
+β
+β
+( ) =
++
+
+
+
++
+
+
+
+
+−
+2
+1
+1
+1
+1
+2
+2
+sin
+sin
+βol
+
+
+
+
+
+
+
+
+
+
+
+	
+(4.60)
+where the group velocity v
+d
+d
+g =
+ω
+β0 is obtained from the dispersion curve. The 
+magnitude of the electric field in the gaps can be shown to be
+	
+E
+x
+A
+g
+x
+B
+A
+x
+g
+e
+o
+,
+cos
+sin
+sin
+cos
+.
+φ
+β
+φ
+β
+φ
+(
+) =
+(
+)
+(
+)+
+(
+)
+(
+)
+
+
+4
+2
+2
+	
+(4.61)
+Figure 4.12 shows how the magnitude of the field on the meander line, whose 
+dimensions are given in [15], varies with x for various values of φ. The phase of 
+the field is constant in each gap and the phase difference between the gaps is φ. The 
+folding of the line means that the curves in Figure 4.12 are reflected about the plane 
+x = 0 in alternate gaps. This property means that the calculation of the space har-
+monics and of the coupling impedance is complicated. For the special case where 
+x = 0 the magnitude of the fundamental space harmonic is obtained from (4.37) as
+	
+E
+E
+g
+g
+g
+p
+g
+0
+0
+0
+0
+0
+2
+2
+,
+,
+sin
+.
+φ
+φ
+β
+β
+(
+) =
+(
+)
+(
+)
+
+
+
+⋅
+	
+(4.62)

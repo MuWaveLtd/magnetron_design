@@ -1,0 +1,69 @@
+External Coupling to Cavities
+123
+123
+supposing that the flux line passing through the centre of a circular loop forms a 
+circle having the same radius as the loop. The flux density at the centre of the loop 
+is then reduced by a factor of π compared with that of the same loop in free space.
+The model described above is implemented in Worksheet 3.4 which can be used to 
+explore the properties of re-​entrant cavities with loop coupling. Figure 3.20 shows 
+the reflection coefficient S11 for a typical cavity if the loop inductance is neglected, 
+and when it is reduced by a factor of π from the value calculated by treating the 
+loop as a short-​circuited two-​wire line. This estimate of the loop inductance gave 
+good agreement with experimental results in a particular case. It can be seen that 
+the effect of the loop inductance is to shift the resonant frequency of the cavity 
+slightly and also to change the magnitude of Zin at resonance. To investigate this 
+effect we assume that the unloaded Q of the cavity is high so that the bandwidth is 
+narrow, and the loop reactance can be assumed to be constant. Figure 3.21 shows 
+the equivalent circuit redrawn with an ideal transformer and constant loop react-
+ance X
+LL
+= ω0
+ connected to a source with impedance RS. This circuit can be put in 
+the form shown in Figure 3.5 by writing
+	
+1
+2
+2
+2
+2
+R
+jB
+k
+R
+jX
+R
+jX
+R
+X
+k
+E
+E
+S
+S
+S
++
+=
++
+(
+)
+=
+−
++
+(
+)
+.	
+(3.92)
+Figure 3.20:  Reflection coefficient of a loop-​coupled cavity Q
+Q
+U
+E
+=
+=
+(
+)
+7800
+330
+,
+:  
+(a) ignoring the loop inductance, and (b) including the loop inductance.
+Figure 3.21:  Equivalent circuit of a loop-​coupled cavity with an external resistance.

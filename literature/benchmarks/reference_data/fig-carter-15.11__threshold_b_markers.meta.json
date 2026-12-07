@@ -1,0 +1,30 @@
+{
+  "figure_id": "fig-carter-15.11",
+  "curve_id": "threshold_b_markers",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "Bz/B0",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "Va/V0 (threshold from eq. 15.44, curve b)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "gridlines x=0..4 at pixel columns 112,361,609.5,858.5,1111.5",
+    "y": "gridlines 0,5,10,15 at pixel rows 830.5,557,285,13",
+    "image": "PDF p614 (printed 579) embedded raster 1134x932"
+  },
+  "fixed_parameters": {
+    "tube": "Litton 4J50 (dimensions not given on the cited pages)"
+  },
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.03
+  },
+  "derived_from_equation": null,
+  "notes": "The + markers on the dashed curve (b) are at Bz/B0 = 1.5,2,2.5,3,3.5."
+}

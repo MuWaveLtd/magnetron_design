@@ -1,0 +1,44 @@
+References
+315
+315
+the cathode, which they strike with non-​zero energy. This explains the simultaneous 
+appearance of anode current and back-​bombardment of the cathode. It follows 
+that while energy and momentum must be conserved for the electron cloud, as a 
+whole, these quantities cannot be conserved for individual electrons [24]. Thus it is 
+impossible for any theory based on the conservation of energy by individual elec-
+trons to explain the experimental results. Three possible causes of energy exchange 
+have been proposed in the literature:
+•	 two-​ or three-​body collisions between electrons [25–​28];
+•	 cumulative effects of random thermal oscillations [25–​26, 29];
+•	 oscillations of the whole electron cloud [7, 17, 21–​22, 24, 27, 30–​33].
+The consensus appears to be that electron collisions are too rare, and random ther-
+mal effects too small, to explain observed phenomena. The importance of collective 
+instabilities is supported by the existence of peaks in the noise spectrum which can 
+be explained in terms of azimuthal space-​charge modes (see also Section 15.2.3). 
+It may be noted that those authors who believe that collisions are important also 
+refer to collective effects. The explanation of the behaviour of cut-​off magnetrons 
+in terms of space-​charge oscillations has been confirmed by PIC simulations [12, 
+32–​33] which also showed the importance of non-​stationary secondary electron 
+emission from the cathode. In a 2D simulation, agreement was obtained with exper-
+imental results to within 10% when the spacing between the cathode and the anode 
+was small compared with their length [15, 33].
+References
+[1]‌	 J. Benford et al., High Power Microwaves. Boca Raton, FL: CRC Press, 2015.
+[2]‌	 I. N. Bronshtein and K. A. Semendyayev, A Guide-​Book to Mathematics. Frankfurt and 
+Zurich: Verlag Harry Deutsch, 1971.
+[3]‌	 A. W. Hull, ‘The effect of a uniform magnetic field on the motion of electrons between 
+coaxial cylinders’, Physical Review, vol. 18, pp. 31–​57, 1921.
+[4]‌	 J. C. Slater, Microwave Electronics. New York: D. van Nostrand, 1950.
+[5]‌	 R. G. E. Hutter, Beam and Wave Electronics in Microwave Tubes. Princeton, NJ: D. van 
+Nostrand, 1960.
+[6]‌	 L. Brillouin, ‘Theory of the magnetron. I’, Physical Review, vol. 60, pp. 385–​396, 1941.
+[7]‌	 O. Buneman, ‘Symmetrical states and their breakup’, in E. Okress, ed., Crossed-​Field 
+Microwave Devices, vol. 1. New York: Academic Press, pp. 209–​233, 1961.
+[8]‌	 R. M. Gilgenbach et al., ‘Crossed-​field devices’, in R. J. Barker et al., Modern Microwave 
+and Millimeter-​wave Power Electronics. Piscataway, NJ: IEEE Press, pp. 289–​342, 2005.
+[9]‌	 Y. Y. Lau et al., ‘Limiting current in a crossed-​field gap’, Physics of Fluids B, vol. 5, 
+pp. 4486–​4489, 1993.
+[10]	 A. H. Falkner, ‘Double stream flow in the smooth-​bore magnetron’, Proceedings of the 
+Institution of Electrical Engineers, vol. 120, pp. 959–​961, 1973.
+[11]	 J. A. Bradshaw, ‘Cutoff characteristics of the static magnetron diode’, in E. Okress, ed., 
+Crossed-​Field Microwave Devices, vol. 1. New York: Academic Press, pp. 261–274, 1961.

@@ -1,0 +1,133 @@
+Resonant Circuits
+97
+97
+This energy is transferred backwards and forwards between the capacitor and the 
+inductor during each cycle and the total stored energy remains constant, provided 
+that the amplitude of the voltage at the terminals is held constant. The mean rate 
+of dissipation of energy through resistive losses is
+	
+P
+V
+R
+L
+c
+=
+0
+2
+2
+.	
+(3.11)
+Eliminating V0 between (3.10) and (3.11) and substituting for RcC in (3.7) gives
+	
+Q
+W
+P
+W
+U
+L
+=
+=
+ω
+π
+0
+2
+∆W ,	
+(3.12)
+where ∆W is the energy dissipated per cycle. The rate of dissipation of energy is 
+therefore
+	
+dW
+dt
+W
+T
+Q W
+U
+= −
+= −
+∆
+0
+0
+ω
+,	
+(3.13)
+where T0 is the resonant period of the circuit. Equation (3.13) can readily be inte-
+grated to show that, when the external excitation is removed, the stored energy 
+decays exponentially with a time constant τ
+ω
+= QU
+0. The physical significance of 
+the parameter R Q is revealed by substituting for PL from (3.11) into (3.12) to give
+	
+R
+Q
+V
+W
+c
+U
+
+
+
+=
+0
+2
+0
+2ω
+.	
+(3.14)
+Thus R Q is a measure of the relationship between the voltage across the terminals 
+of the circuit and the energy stored in it.
+To complete our review of the theory of parallel resonant circuits we must exam-
+ine the phase of Z given by
+	
+∠
+=
+−
+
+
+
+
+
+
+
+
+
+
+Z
+QU
+arctan
+.
+ω
+ω
+ω
+ω
+0
+0
+	
+(3.15)
+Figure 3.4 shows how the phase of the cavity impedance varies with normalised 
+frequency and QU. At resonance the impedance is purely resistive and the phase 
+of Z is zero. At lower frequencies the behaviour of the circuit is dominated by the 
+reactance of the inductor and ∠
+→
+Z
+90. At higher frequencies the capacitor has 
+the greater effect and ∠
+→−
+Z
+90. At the 3 dB points
+	
+ω
+ω
+ω
+ω
+0
+0
+1
+−
+= ± QU
+	
+(3.16)
+and ∠
+=
+Z
+45.

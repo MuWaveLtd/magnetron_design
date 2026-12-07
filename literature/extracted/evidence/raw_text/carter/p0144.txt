@@ -1,0 +1,70 @@
+Pill-Box Cavity Resonators
+109
+109
+in [16] that the difference could be explained by an anomalous skin effect but this 
+conclusion has been challenged by Lucyszyn [4]. 
+From the preceding discussion it can be concluded that the effects of surface 
+roughness may be represented by a modified surface resistance. The nature of the 
+surface roughness and the direction of scratches and machining marks are impor­
+tant and it is not easy to calculate the effective surface resistance in general. When 
+the surface roughness is appreciably greater than the skin depth the effective resis­
+tance can be calculated if the effective path length is known. The unloaded Q fac-
+tor of a cavity resonator therefore depends on the manufacturing process as well 
+as on the material from which it is made. In the case of the pill-​box cavity azi-
+muthal machining marks caused by turning the cavity parts on a lathe would have 
+the greatest effect. The reduction in QU caused by surface roughness is not easy to 
+quantify on theoretical grounds and estimates must be made from previous experi-
+ence. In one case where the surface roughness was comparable with the skin depth 
+at 3.2 GHz it was found that the measured Q was 72% of the theoretical value [18].
+3.3.2	
+Higher-Order Modes
+In addition to the fundamental resonance a pill-​box cavity has an infinite set of 
+higher-order resonances. The circularly symmetrical TM n
+0 0 modes correspond to 
+the solutions of J
+a
+C
+0
+0
+β(
+) =
+ which occur at βCa = 2 405 5 520 8 654
+.
+, .
+, .
+, [2]. When 
+m > 0 the radial variation of the electric field is as J
+r
+m
+C
+β(
+) and the resonances of 
+Table 3.2:  Ratio of measured to calculated surface resistance  
+for copper waveguides at about 10 GHz [12]
+Copper
+R
+R
+r
+s
+Bright electroplate
+1.001
+Electro-​polished
+1.002
+Chemically polished
+1.003
+Precision drawn
+1.012
+Table 3.3:  Ratio of measured to calculated surface resistance 
+for drawn copper waveguides [11, 13, 15]
+Frequency (GHz)
+Rr/Rs
+9.375
+1.034
+24
+1.37
+35
+1.55–​1.57
+70
+1.7–​2.5
+140
+2.1–​2.5

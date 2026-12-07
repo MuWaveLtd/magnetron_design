@@ -1,0 +1,48 @@
+Slow-Wave Structures
+136
+136
+Similar conclusions are obtained when the structure has a planar geometry and the 
+transverse variation of the electric field is a hyperbolic cosine, hyperbolic sine, or 
+exponential function, depending upon the boundary conditions.
+Further insight into the general properties of slow-​wave structures can be 
+obtained from an equivalent uniform transmission line having series induct-
+ance, and shunt capacitance, as shown in Figure 2.2(b). At a given frequency 
+the inductance and capacitance can be chosen so that the phase velocity and 
+the characteristic impedance have the desired values. This is the equivalent 
+circuit of a two-​wire line propagating a TEM wave whose phase velocity is 
+given by
+	
+v
+LC
+c
+p
+r
+=
+=
+1
+ε
+,	
+(4.6)
+where L and C are the inductance and capacitance per unit length and εr is the rela-
+tive permittivity of the dielectric separating the conductors. Although (4.6) shows 
+that this line can have a phase velocity less than the velocity of light it is not useful 
+as a slow-​wave structure because the longitudinal electric field is zero everywhere. 
+The phase velocity can be reduced from that given by (4.6) by increasing the induct-
+ance per unit length. This is achieved most simply by making the inner conductor 
+of a coaxial line in the form of a helical wire. The properties of this important 
+type of slow-​wave structure are considered in detail in Section 4.3. For our present 
+purposes it is sufficient to note that all methods of increasing the series inductance 
+lead to structures in which the current flow has other components besides the axial 
+component. The magnetic field is then no longer purely transverse and the mode is 
+not a TEM  mode.
+The characteristic impedance of the modified line is
+	
+Z
+V
+P
+c =
+2
+2
+,	
+(4.7)
+Figure 4.2:  The Bessel function I0(z).

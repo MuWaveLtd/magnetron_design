@@ -1,0 +1,25 @@
+Engineering Design
+33
+3
+ii)	 Detailed design, involving refinement of the conceptual design by prototyping 
+and advanced modelling, leading to the preparation of the manufacturing data 
+package and the test specification.
+iii)	 Design consolidation, incorporating further refinements suggested by product 
+testing and field experience.
+The costs that are committed, and incurred, increase at each stage. It is therefore 
+desirable to produce a conceptual design which does not require further modifica-
+tion at the detailed design stage; and a detailed design which does not have to be 
+modified as a result of unsatisfactory performance in the field. It should be noted 
+that performance and environmental testing is normally carried out under labora-
+tory conditions, and care must be taken to ensure that tubes which pass these tests 
+do also perform well in the field. Differences between the testing and the real envi­
+ronments, such as the impedances of power supplies and matches of RF compo-
+nents, can affect how a tube performs.
+1.7.1	
+Dimensionless Parameters and Scaling
+Nearly all tubes are developed in organisations in which the design process can be 
+based upon accumulated knowledge and expertise. Many tubes are designed by 
+scaling from existing designs, or by other modifications to them, rather than start-
+ing from a clean sheet of paper. It is, however, important that this process should be 
+underpinned by fundamental understanding.
+Figure 1.17:  Amplification of multiple carriers: (a) input spectrum, and (b) output spectrum.

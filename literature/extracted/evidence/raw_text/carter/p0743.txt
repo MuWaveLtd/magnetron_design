@@ -1,0 +1,34 @@
+Emission and Breakdown Phenomena
+708
+where ρ is the density of the material. The parameter µ ρ
+(
+) is the mass attenuation 
+coefficient and ρx
+(
+) is the mass per unit area of the sheet of material. This form is 
+more convenient for calculations of X-​ray shielding. Tables of the mass attenuation 
+coefficient as a function of photon energy for many materials are given in [49]. It 
+should be noted that in practical cases, it is necessary to consider the spectrum of 
+the X-​rays, and the geometry of the material, when computing the attenuation [50]. 
+The implications of X-​ray generation for the safe operation of tubes are discussed 
+in Section 20.8.
+18.5	
+Thermionic Cathodes
+All the tubes discussed in this book require sources of electrons for their oper-
+ation. In the great majority of cases this source is a thermionic cathode. The 
+cathode is a critical component because failure of emission is one of the chief 
+causes of tube failure. According to (18.6) the current density depends upon the 
+temperature of the cathode and the work function of the surface. The active 
+material of the surface of the cathode is gradually evaporated at a rate which 
+increases with temperature. Thus there is a trade-​off between the current density 
+and the life of the cathode. The normal end of life of a tube is determined by the 
+failure of the cathode emission, which is commonly taken to be a reduction of 
+10% in the current density [51]. The temperature of a cathode is normally meas-
+ured by optical pyrometry in which the brightness of the surface is compared 
+with that of the filament of a standardised lamp. The temperature measured is 
+the brightness temperature. This is the temperature at which the radiation from 
+a black body is as bright as the cathode. The brightness temperature is always 
+lower than the true temperature which must be obtained by applying a conver-
+sion formula [6].
+Figure 18.10:  Comparison between the X-​ray attenuation coefficients of lead, copper, and 
+aluminium.

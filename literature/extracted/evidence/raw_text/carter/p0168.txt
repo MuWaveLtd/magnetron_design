@@ -1,0 +1,51 @@
+References
+133
+13
+[16]	 F. J. Tischer, ‘Excess conduction losses at millimeter wavelengths’, IEEE Transactions on 
+Microwave Theory and Techniques, vol. 24, pp. 853–​858, 1976.
+[17]	 M. P.  Kirley and J. H. Booske,  ‘Terahertz conductivity of copper surfaces’, IEEE 
+Transactions on Terahertz Science and Technology, vol. 5, pp. 1012–​1020, 2015.
+[18]	 F. Horner et al., ‘Resonance methods of dielectric measurement at centimetre wave-
+lengths’, Journal of the Institution of Electrical Engineers –​ Part III: Communication 
+Engineering, including the Proceedings of the Wireless Section of the Institution, vol. 93, 
+pp. 53–​68, 1946.
+[19]	 R. G. Carter et al., ‘Rapid calculation of the properties of klystron cavities’, in 2008 
+IEEE International Vacuum Electronics Conference, pp. 142–​143, 2008.
+[20]	 R. G. Carter et al., ‘Calculation of the properties of reentrant cylindrical cavity resona-
+tors’, IEEE Transactions on Microwave Theory and Techniques, vol. 55, pp. 2531–​2538, 
+December 2007.
+[21]	 R. Taylor, ‘Calculation of resonant frequencies of re-​entrant cylindrical electromagnetic 
+cavities’, Journal of Nuclear Energy, Part C: Plasma Physics, vol. 3, pp. 129–​134, 1961.
+[22]	 K. Fujisawa, ‘General treatment of klystron resonant cavities’, IRE Transactions on 
+Microwave Theory and Techniques, vol. MTT-​6, pp. 344–​358, 1958.
+[23]	 H. G. Kosmahl and G. M. Branch, Jr., ‘Generalized representation of electric fields in 
+interaction gaps of klystrons and traveling-​wave tubes’, IEEE Transactions on Electron 
+Devices, vol. 20, pp. 621–​629, 1973.
+[24]	 C. Hill and R. G. Carter, ‘Investigation of possible multipactor discharge in a klystron 
+input cavity’, in 2006 IEEE International Vacuum Electronics Conference held Jointly 
+with 2006 IEEE International Vacuum Electron Sources, Monterey, CA, pp. 81–​82, 2006.
+[25]	 M. J. Smith and G. Phillips, Power Klystrons Today. Taunton, UK: Research Studies 
+Press, 1995.
+[26]	 K. R. Engala et al., ‘Simple computation of the coupling coefficient for loop-​coupled 
+resonant cavities’, Microwave and Optical Technology Letters, vol. 27, pp. 400–​404, 2000.
+[27]	 H. A. Bethe, ‘Theory of diffraction by small holes’, Physical Review, vol.  66,  pp. 
+163–​182, 1944.
+[28]	 R. E. Collin, Foundations for Microwave Engineering. New York: McGraw-​Hill, 1966.
+[29]	 J. Gao, ‘Analytical formula for the coupling coefficient β of a cavity-​waveguide coupling 
+system’, Nuclear Instruments and Methods in Physics Research Section A: Accelerators, 
+Spectrometers, Detectors and Associated Equipment, vol. 309, pp. 5–​10, 1991.
+[30]	 J. Gao, ‘Analytical formulae for the coupling coefficient β between a waveguide and a 
+travelling wave structure’, in Proceedings of the 1993 Particle Accelerator Conference 
+(PAC 1993), pp. 868–​870, 1993.
+[31]	 S. B. Cohn, ‘Determination of aperture parameters by electrolytic-​tank measurements’, 
+Proceedings of the IRE, vol. 39, pp. 1416–​1421, 1951.
+[32]	 H. A. Wheeler, ‘Coupling holes between resonant cavities or waveguides evaluated in 
+terms of volume ratios’, IEEE Transactions on Microwave Theory and Techniques, vol. 
+12, pp. 231–​244, 1964.
+[33]	 D. Kajfez and E. J. Hwan, ‘Q-​factor measurement with network analyzer’, IEEE 
+Transactions on Microwave Theory and Techniques, vol. 32, pp. 666–​670, 1984.
+[34]	 J. F. Gittins, Power Travelling-​Wave Tubes. London: English Universities Press, 1965.
+[35]	 L. C. Maier, Jr. and J. C. Slater, ‘Field strength measurement in resonant cavities’, 
+Journal of Applied Physics, vol. 31, pp. 68–​77, 1952.
+[36]	 R. G. Carter, ‘Accuracy of microwave cavity perturbation measurements’, IEEE 
+Transactions on Microwave Theory and Techniques, vol. 49, pp. 918–​923, May 2001.

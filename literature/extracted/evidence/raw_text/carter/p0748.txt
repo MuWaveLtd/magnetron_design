@@ -1,0 +1,65 @@
+Voltage Breakdown
+713
+of cathode also lends itself to incorporation in vacuum micro-​electronic devices [8, 
+64]. For further information on this and other types of cold cathode see [12, 13].
+18.7	
+Voltage Breakdown
+Voltage breakdown sets limits to the design of tubes. It may take place either inside, 
+or outside, the vacuum envelope, or through insulators, with both DC and RF 
+voltages. The physical processes involved are discussed below. A  voltage break-
+down dissipates stored energy which may cause damage to the tube, and alter its 
+performance. In extreme cases the damage may be so severe that the tube can no 
+longer operate. For this reason high power tubes are provided with protection cir-
+cuits which are designed to turn the tube off when a breakdown takes place (see 
+Chapter 20). Whenever a tube ‘trips out’ it ceases operation for the time taken to 
+restore normal operating conditions. Thus the objective of the designer is to elimin-
+ate voltage breakdown as far as possible to increase the reliability of a tube.
+18.7.1	
+Voltage Breakdown in Vacuum
+The primary cause of voltage breakdown between metal electrodes in vacuum is 
+field emission from whiskers and from microscopic dielectric inclusions in the sur-
+faces. The latter are sites for triple point emission as described in Section 18.2.3. 
+However, it is found that breakdown occurs at lower voltages than can be explained 
+by field emission alone. The additional emission is believed to be in the form of sec-
+ondary electrons produced by ion bombardment. If it is assumed that the second-
+ary electron emission is linearly proportional to the ion energy then the threshold 
+for breakdown is given by
+	
+WE
+K
+E
+K
+2
+1
+2
+exp
+,
+−
+
+
+
+≤
+	
+(18.29)
+where W is the maximum possible ion energy, E is the electric field on the surface 
+of the negative electrode and K1
+17
+=
+MV m 1
+− and K2
+1 8
+= . MV m
+3
+2
+− are empirical 
+constants. This is Kilpatrick’s criterion, which is commonly used as a guide to DC, 
+pulsed DC, and RF vacuum breakdown [70, 71].
+For DC voltages W is equal to the potential difference between the electrodes. 
+Thus, for example, the breakdown voltage between plane electrodes with a spacing 
+of 10 mm given by (18.29) is 100 kV. When the electrodes are not flat the electric 
+field on the surface of the negative electrode may be increased and the breakdown 
+voltage reduced. The effect of departures of the field from uniformity can be rep-
+resented by field enhancement factors defined as the ratio of the maximum electric 
+field to that between plane electrodes with the same spacing and potential diffe-
+rence [72]. The field enhancement factor may be as high as 10 for typical geometries, 
+but figures up to 100 occur for tiny protuberances on the surfaces. The breakdown 

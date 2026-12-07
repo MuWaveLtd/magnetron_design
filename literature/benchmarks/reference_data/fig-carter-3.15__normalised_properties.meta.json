@@ -1,0 +1,45 @@
+{
+  "figure_id": "fig-carter-3.15",
+  "curve_id": "normalised_properties",
+  "panel": "single (left axis: three parameters; right axis: radius)",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "h/g",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "parameters normalised to pill-box cavity with the same beam hole (h=g); radius = A/A_pillbox",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "source_image": "embedded image xref 4278 on PDF p150",
+    "x_pixels": {
+      "1": 97.5,
+      "10": 1028.1
+    },
+    "y_left_pixels": {
+      "0": 758.0,
+      "8": 161.5
+    },
+    "y_right_pixels": {
+      "0.2": 758.0,
+      "1.0": 10.0
+    },
+    "note": "marker centroids; h/g=1 (all = 1 by definition) and h/g=10 (marker clipped by frame) omitted"
+  },
+  "fixed_parameters": {
+    "f_GHz": 3.0,
+    "g_mm": 5.0,
+    "a_mm": 5.0,
+    "a_prime_mm": 7.0,
+    "copper": true
+  },
+  "estimated_uncertainty": {
+    "x": 0.0,
+    "y_left": 0.05,
+    "y_right": 0.004
+  },
+  "derived_from_equation": null
+}

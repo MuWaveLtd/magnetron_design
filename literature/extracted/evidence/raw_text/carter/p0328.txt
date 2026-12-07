@@ -1,0 +1,147 @@
+Crossed-Field Electron Flow in Planar Geometry
+293
+293
+hence
+	
+J
+e
+m B y
+x
+z
+= −ρ
+0
+.	
+(8.20)
+Substituting for the charge density from (8.16) yields
+	
+J
+e
+m
+B y
+x
+z
+=
+
+
+
+
+ε0
+0
+2
+3 .	
+(8.21)
+Slater has pointed out that the current density can be substantial for quite 
+modest values of the constants [4]. For example, if Bz = 0 1. T and y = 10 mm, 
+then  Jx =
+−
+277 A cm 2 .
+To find the electrostatic potential within the beam we integrate (8.14) with respect 
+to y to give
+	
+V
+e
+m B y
+z
+=
++
+2
+0
+2
+2
+const.	
+(8.22)
+This is identical to (8.11), which applies to all electrons moving parallel to the anode, 
+and therefore the constant of integration is zero. Outside the beam the charge den-
+sity is zero and, therefore, from (8.15) the electric field is constant. Now the electric 
+field is continuous at the edges of the beam so that
+	
+E
+e
+m B d
+y
+d
+y
+z
+= −
+≤
+≤
+(
+)
+0
+2
+1
+1
+0
+	
+(8.23)
+and
+	
+E
+e
+m B d
+d
+y
+h
+y
+z
+= −
+≤
+≤
+(
+)
+0
+2
+.	
+(8.24)
+Therefore the potential of the anode is given by
+	
+V
+e
+m B d
+e
+m B d h
+d
+e
+m B d
+h
+d
+a
+z
+z
+z
+=
++
+−
+(
+)
+=
+−
+
+
+
+
+2
+2
+2
+1
+0
+2
+2
+0
+2
+0
+2
+2
+.
+	
+(8.25)
+We note that this expression is independent of d1 and that it therefore applies to all 
+cases including d1
+0
+= . Thus it is theoretically possible to inject an electron beam 
+into uniform flow in crossed electric and magnetic fields. The method by which 
+this can be accomplished is discussed in the Section 9.6.1. In order for the electron 
+velocity to be close to uniform it is necessary for the beam to be thin. However, it is 
+found that a beam of this kind suffers from an instability known as the diocotron 
+instability [7–​8]. Injected beam crossed-​field devices are therefore not common, and 
+tend to be of low power.

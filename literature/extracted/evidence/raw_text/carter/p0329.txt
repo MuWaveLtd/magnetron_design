@@ -1,0 +1,90 @@
+Electron Flow in Crossed Fields
+294
+294
+The theory in this section can also be applied to devices with an emitting cathode 
+(see Figure 8.1(b)). The potential variation within the beam given by (8.22) with 
+the constant set to zero so that V = 0 when y = 0. Comparing (8.22) with (8.12) we 
+see that the potential on the upper surface of the beam is equal to the Hull cut-​off 
+voltage. Thus it is apparently possible for Brillouin flow to exist in a planar crossed-​
+field device with a space-​charge layer close to the cathode. This raises the question 
+of how this condition can be set up, because the electrons emitted from the cathode 
+do not experience any force in the y direction.
+8.3	
+The Planar Magnetron Diode
+In a planar magnetron diode the whole of the zero-​potential electrode forms the 
+cathode as illustrated in Figure  8.1(b). This resembles the planar space-​charge 
+limited diode, discussed in Chapter 5, with the addition of a uniform transverse 
+magnetic field. We will assume that the problem is one-​dimensional so that all 
+quantities depend only upon y. The properties of the diode should tend to the 
+Child–​Langmuir solution as the magnetic field tends to zero. The difference is that 
+the magnetron diode becomes cut-​off for sufficiently high magnetic fields. Two 
+cases must therefore be examined depending on whether the diode is conducting 
+or cut off.
+8.3.1	
+The Diode Is Conducting
+Poisson’s equation in one dimension is
+	
+d V
+dy
+2
+2
+0
+= −ρ
+ε ,	
+(8.26)
+where the charge density ρ is related to the y component of the current density by
+	
+J
+y
+y = ρ,	
+(8.27)
+provided that y ≥0 everywhere. Because all quantities only vary with y it follows 
+from the continuity equation that Jy is constant. Substituting for V from (8.10), and 
+for ρ from (8.27), in (8.26)
+	
+
+
+
+
+y d
+dy y dy
+dy
+y
+eJ
+m
+c
+y
+
+
+
++
+= −
+ω
+ε
+2
+0
+0
+,	
+(8.28)
+which may be written
+	
+d y
+dt
+y
+eJ
+m
+c
+y
+2
+2
+2
+0
+0
+
+
++
+= −
+ω
+ε
+.	
+(8.29)

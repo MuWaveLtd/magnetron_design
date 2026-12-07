@@ -1,0 +1,263 @@
+Introduction
+143
+143
+which have periodicity p then, by virtue of Floquet’s Theorem [11], the electric field 
+along the wall can be expanded as a Fourier series in space
+	
+E
+z a
+E
+j
+z
+z
+m
+m
+m
+,
+exp
+,
+(
+) =
+−
+(
+)
+= −∞
+∞
+∑
+β
+	
+(4.32)
+where Em is the amplitude of the mth space harmonic of the field and sinusoidal 
+time dependency as exp j t
+ω
+(
+) is assumed. To find the amplitudes of the individual 
+harmonics we multiply both sides of (4.32) by exp j
+z
+n
+β
+(
+) and integrate from −p 2 
+to p 2. The result is
+	
+E
+z a
+j
+z dz
+E
+j
+z dz
+z
+n
+p
+p
+m
+m
+n
+p
+p
+,
+exp
+exp
+(
+)
+(
+)
+=
+−
+−
+(
+)
+(
+)
+
+
+
+
+
+−
+−
+∫
+∫
+β
+β
+β
+2
+2
+2
+2
+
+= −∞
+∞
+∑
+m
+.	
+(4.33)
+Now
+	
+exp
+exp
+−
+−
+(
+)
+(
+) =
+−
+−
+(
+)
+
+
+
+
+j
+z
+j p
+m
+n
+m
+n
+β
+β
+π
+2
+	
+(4.34)
+is zero except when m
+n
+=
+. Then, if E
+z a
+E
+z
+,
+(
+) =
+0 when −
+≤
+≤
+g
+z
+g
+2
+2 and 
+E
+z a
+z
+,
+(
+) = 0 elsewhere, (4.33) becomes
+	
+E
+j
+z dz
+E
+dz
+m
+g
+g
+m
+p
+p
+0
+2
+2
+2
+2
+exp
+,
+β
+(
+)
+=
+−
+−
+∫
+∫
+	
+(4.35)
+which may be integrated to give
+	
+E
+E
+j
+p
+j
+g
+j
+g
+m
+m
+m
+m
+=
+
+
+
+−
+−
+
+
+
+
+
+
+
+
+0
+2
+2
+β
+β
+β
+exp
+exp
+	
+(4.36)
+and rearranged as
+	
+E
+E
+g
+g
+g
+p
+m
+m
+m
+=
+(
+)
+
+
+
+⋅
+0
+2
+2
+sin
+.
+β
+β
+	
+(4.37)
+If we suppose that the gaps are connected to a dispersionless transmission line, 
+then the dispersion diagram of the wave in the gaps is as shown in Figure 4.6. The 
+notation in this figure is consistent with (4.31) but differs from that used by some 
+other authors. The advantage of the notation used here is that the space harmonics 
+of the forward and backward waves having the same index m
+( ) have the same nor-
+malised amplitudes. From Figure 4.6 it is evident that the group velocities ∂
+∂
+(
+)
+ω
+β 
+of all the space harmonics are the same at a given frequency but that their phase 
+velocities ω β
+(
+) differ. The significance of this will become apparent later on. It is 
+important to recognise that the amplitudes of the space harmonics are linked by 
+(4.37) so that they cannot be excited independently of each other. An alternative 
+way of thinking about space harmonics is to note that an electron passing along 

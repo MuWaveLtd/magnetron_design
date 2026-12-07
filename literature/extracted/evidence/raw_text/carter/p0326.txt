@@ -1,0 +1,98 @@
+Crossed-Field Electron Flow in Planar Geometry
+291
+291
+Integrating (8.2) with respect to t gives
+	
+x
+e
+m B y
+y
+z
+c
+= −
+= −
+0
+ω
+,	
+(8.8)
+where it has been assumed that x = 0 when y = 0. It can be seen that x depends only 
+on y and Bz. By the principle of conservation of energy the relationship between the 
+electron velocity and the electric potential with respect to the cathode  V
+( ) is
+	
+V
+m
+e x
+y
+=
++
+(
+)
+0
+2
+2
+2
+
+
+.	
+(8.9)
+Substituting for x from (8.8) gives
+	
+V
+m
+e y
+y
+c
+=
++
+(
+)
+0
+2
+2
+2
+2
+
+ω
+.	
+(8.10)
+When y = 0 the electron is moving parallel to the anode and (8.10) becomes
+	
+V
+m
+e
+y
+c
+=
+0
+2
+2
+2 ω
+.	
+(8.11)
+In particular, when the diode is just cut-​off y
+h
+= , and we obtain the Hull cut-​off 
+voltage VH
+(
+) for a planar diode [3]
+	
+V
+e
+m B h
+H
+z
+= 2
+0
+2
+2.	
+(8.12)
+The derivation of this equation is independent of the space-​charge density.
+In order to use crossed fields to control the flow of electrons in a planar device 
+we envisage an arrangement such as that shown in Figure 8.4. The electrons start 
+from rest at a cathode at zero potential and are injected into a space in which 
+there is a uniform electric field in the negative y direction. The field is provided 
+by a planar anode at potential Va and a parallel electrode at a lower potential. To 
+achieve crossed-​field flow the magnetic field must be in the negative z direction. It is 
+immediately obvious that the electron velocity at x = 0 is not constant because the 
+Figure 8.4:  Injection of a sheet electron beam into crossed-​field flow.

@@ -1,0 +1,72 @@
+Emission and Breakdown Phenomena
+726
+The boundaries of the three lowest multipactor regions in Figure  18.17 were 
+computed using the theory developed above for comparison with the experimental 
+results in Figure 3 of [101] (see Worksheet 18.1). The lowest experimental break-
+down voltages were obtained when the aluminium electrodes had been left at a gas 
+pressure of 2 microns Hg for 24 hours. It is probable that the surfaces were then 
+fully oxidised. In the calculations it was assumed that δm = 3 5. and E pm = 400 V 
+[23]. The electron emission energy was fixed at 2 eV and the secondary electron 
+emission curve was defined by (18.19) with s = 1 65
+.
+. The calculations predict that 
+multipactor can exist in well defined regions with clear gaps between them. In the 
+experiments it was found that discharges existed at all points above the dashed line 
+in Figure 18.17. This discrepancy can be explained by a number of factors which 
+have been ignored in the simple theory: the spread in the secondary electron ener-
+gies; the effect of elastically and inelastically reflected electrons; and the possibility 
+of asymmetric modes in which the value of n differs for the outward and backward 
+motion [102–​106]. All these effects serve to broaden the bands so that they tend to 
+merge. The boundary below which multipactor cannot occur is then a line which 
+is tangential to the bottoms of the theoretical regions shown in Figure 18.17. The 
+points on that line can be found by eliminating V1 between (18.56) and (18.65) and 
+using θ1 from (18.57) to give
+	
+ω
+π
+π
+d n
+v
+v
+n
+v
+v
+n
+i
+i
+( ) =
++
+(
+)
++
+−
+(
+)
+0
+0
+2
+2 	
+(18.67)
+where vi is the minimum impact velocity for which δ = 1. The corresponding values 
+of V n
+1( ) are found by substitution into (18.65).
+In the experiments described in [101] the voltage at which the discharge com-
+menced increased when the electrodes were first subjected to a discharge at a higher 
+pressure for half an hour. This presumably reduced the thickness of the oxide layer, 
+and increased the minimum impact voltage for which the secondary electron emis-
+sion coefficient was unity. The effect can be modelled by reducing the value of δm 
+used in the calculations. This raises the boundary line described above. There is 
+then a distinction between those multipactor discharges which can be eliminated by 
+conditioning, and those which cannot. The properties of two-​surface multipactor 
+discharges between parallel plates can be explored using Worksheet 18.1.
+The assumption of a uniform RF electric field between plane electrodes is neces-
+sarily idealised. The experiments of Hatch and Williams used a pair of circular 
+plates without any kind of compensation for the field concentration at the edges. 
+The assumption of a uniform field is a useful approximation when the discharge is 
+in a rectangular waveguide or in a re-​entrant cavity resonator [92, 107, 108]. It can 
+be seen from Figure 18.17 that, theoretically, the discharge cannot occur if the RF 
+voltage is great enough. That limit is represented by a line which is tangential to 
+the tops of the multipactor regions. However, even if the maximum RF voltage is 
+greater than the upper limit, its spatial variation ensures there is always some point 
+in the waveguide or cavity where multipactor can occur. Thus, in a non-​uniform 
+field the discharge is located at a position where the conditions are favourable.

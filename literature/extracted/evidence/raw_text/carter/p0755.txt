@@ -1,0 +1,29 @@
+Emission and Breakdown Phenomena
+720
+Figure 18.15 shows the curve defined by (18.50). This curve has the same general 
+form as the curves in Figure 18.14, but the prediction that all cases can be repre-
+sented by the same normalised curve is not confirmed. This is a consequence of the 
+simplifying assumptions which were made in the derivation of (18.50). However, 
+the derivation does give insight into the physics of voltage breakdown. To the right 
+of the minimum of the Paschen curve the breakdown voltage increases because the 
+mean free path decreases, and fewer electrons gain sufficient energy to cause ion-
+isation. To the left of the minimum the breakdown voltage increases because the 
+number of molecules available for ionisation decreases. It should be noted that the 
+equations derived above do not agree well with experimental results for breakdown 
+in narrow gaps. This is because the electric field can be high enough to cause field 
+emission, which has been ignored in the derivation.
+18.7.3	
+Voltage Breakdown on Insulators
+Any vacuum tube has one or more insulators which form part of the vacuum 
+envelope. These insulators, which are usually ceramic, include those separating 
+the cathode from the anode, and collector elements from one another and from 
+the tube body. Voltage breakdown on the vacuum side of these insulators occurs 
+at a lower voltage than for an equivalent vacuum gap [79]. This breakdown is ini-
+tiated by the impact of electrons on the surface of the ceramic. These may come 
+from any source but a particular problem is caused by triple junction emission. 
+If the ceramic is attached to the metal of the tube body by brazing, then some 
+of the brazing alloy usually spreads a little way onto the surface of the ceramic, 
+providing a sharp metallic edge. The risk of triple junction emission at that edge 
+can be reduced by shaping the electrodes at the ends of the insulator to shield 
+the brazed joints from the electric field. The aim is to ensure that any breakdown 
+Figure 18.15:  Theoretical Paschen curve.

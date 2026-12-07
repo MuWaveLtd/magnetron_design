@@ -1,0 +1,45 @@
+254 HIGH POWER MICROWAVES
+160 Hz, achieved by firing during the flat period of the pulsed magnetic field coil. The average 
+power was reported to be about 1 kW.
+Five years after the first Tomsk publication, the Physics International (now L-3 Communications—
+Pulse Sciences) group built compact linear induction accelerator (CLIA) to drive a six-vane, 1.1 GHz 
+magnetron;23 a 100 ns version of CLIA without a magnetron is shown in Figure 7.23. The L-band 
+magnetron had produced 3.6 GW in single pulses with a Marx bank/waterline driver, but power was 
+reduced on CLIA due to the mismatch of the 25 Ω magnetron to the 75 Ω output impedance of the 
+driver. The magnetron was modified with the addition of cooling channels 3 mm below the surface 
+and a cryopump to eliminate possible contamination with backstreaming pump oil (base pressure 
+was 4 × 10−6 torr). The performance at four different repetition rates is summarized in Table 7.6. 
+Note that even though the peak power declined with increasing repetition rate, the average power 
+climbed. Note also that even though the 1000 Hz burst was limited to five shots, this repetition rate 
+far exceeded the average-current capability of the system. Pulse-to-pulse reproducibility on this 
+system was remarkable, as was the fact that there was no pulse shortening in this low-frequency, 
+larger magnetron (rc and ra of 1.27 and 3.18 cm vs. 1.3 and 2.1 in the 2.3 GHz π-mode of the A6).
+The L-band magnetron also illustrates another empirical observation: anode erosion appears 
+to worsen with increasing frequency, probably due to the reduced anode dimensions and roughly 
+18 17
+16
+15
+14
+13
+12
+11
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+FIGURE 7.21
+Schematic of the tomsk system for driving a magnetron with a linear induction accelerator: 
+(1) ferromagnetic core, (2) magnetizing turn, (3) strip Blumlein, (4) housing, (5) voltage adder, 
+(6) helical  winding, (7) insulator, (8) protecting shield, (9) magnet system, (10) shunt for operating 
+current of the magnetron, (11) anode unit of the relativistic magnetron, (12) drift tube, (13) cathode, 
+(14) antenna for outlet of microwave radiation, (15) terminal for demagnetizing, (16) total current 
+rogowski loop, (17) multichannel discharge, and (18) input of high voltage for the DFL charge. 
+(From Vasil’yev, V.V. et al., Sov. Tech. Phys. Lett., 13, 762, 1987. With permission.)
+FIGURE 7.22
+photograph of the tomsk linear induction accelerator and magnetron system.

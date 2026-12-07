@@ -1,0 +1,68 @@
+260 HIGH POWER MICROWAVES
+where Ir is the radial portion of the total current I
+I
+I
+r
+z
+=
++
+, and Iz is the axial portion of the current, 
+we can easily show that (see Problem 7.14)
+ 
+η
+η
+µ =
+
+
+
+
+e
+rI
+I
+ 
+(7.19)
+Now, axial current flow arises from parasitic losses off the end of the cathode and from axial drifts 
+that flush electrons from the interaction region. Unfortunately, this loss mechanism is self-enhanc-
+ing, since axial currents increase the azimuthal component of the magnetic field, which in concert 
+with the radial electric field increases the axial E
+B
+r ×
+θ drift of electrons out of the interaction region. 
+The enhanced drop in output power with axial current flow is shown in Figure 7.28.24 As mentioned 
+earlier, research into the use of endcaps, which are usually rounded, as shown in Figure 7.16, to 
+reduce the electric fields and corresponding field emission losses there, has minimized parasitic end 
+losses from the end of the cathode. Nevertheless, the intrinsically high operating currents of relativ-
+istic magnetrons will always create some Bθ and resulting axial electron loss.
+Inverted magnetrons, with anode on the inside and cathode on the outside, eliminate the energy 
+loss due to axial current flow because the axially flowing electrons return to the cathode. Inverted 
+magnetrons were originally studied at MIT,52 Stanford,43 and NRL.70 In general, all groups reported 
+an overall reduction in output power. The MIT group proposed that their radial extraction method, 
+which required extracted radiation to propagate through the electron space-charge layer, fundamen-
+tally limited the efficiency. Ballard proposed that the inverted resonator does not generate RF fields 
+as high as in the normal geometry.71 The Tomsk group, observing that the length of a voltage pulse 
+in a coaxial diode with inverted polarity is three to four times that of an ordinary diode at equal 
+electric fields, operated an inverted magnetron for almost the entire pulse length of the applied volt-
+age72 (Figure 7.29). During the 900 ns pulse, unfortunately the magnetron moved from one mode to 
+another as the voltage changed, in a manner consistent with gap closure. A frequency variation of 
+30% during the pulse was reported. Consequently, this experiment, although producing the longest 
+pulse yet observed, points to the problematic relationship between impedance and voltage control in 
+high-power devices and long-pulse, single-frequency operation.
+Efficiency, particularly the efficiency of microwave generation, ηµ and its electronic compo-
+nent, ηe, is an important factor in device lifetime. Electron kinetic energy not converted into micro-
+wave energy by electrons crossing the gap is deposited in the anode. In contrast to the conventional 
+magnetron, the relativistic magnetron’s high-voltage electrons have penetration depths of a few 
+1.0
+0.75
+Microwave power per waveguide, GW
+0.5
+0.25
+0
+10
+20
+Axial current, kA
+30
+40
+50
+FIGURE 7.28
+reduction in power with increasing axial current loss. (From Benford, J. et al., IEEE Trans. Plasma 
+Sci., 13, 538, 1985. With permission.)

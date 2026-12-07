@@ -1,0 +1,31 @@
+{
+  "figure_id": "fig-carter-15.7",
+  "curve_id": "n3",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "r/rc",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "E_theta(r)/E_theta(ra)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "gridlines r/rc=1,1.2,...,2 at pixel columns 162..1110",
+    "y": "gridlines 0..0.8 at pixel rows 880,706.5,533.5,360,186",
+    "image": "PDF p608 (printed 573) embedded raster 1131x983"
+  },
+  "fixed_parameters": {
+    "Ra": 2,
+    "n": 3
+  },
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.01
+  },
+  "derived_from_equation": null,
+  "notes": "Sampled midway between the marker symbols (markers sit at r/rc = 1.1,1.2,...)."
+}

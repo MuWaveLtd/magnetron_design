@@ -1,0 +1,50 @@
+Magnetron Anodes
+583
+Because the structure is periodic, the field can be expanded as a series of space 
+harmonics. Figure 15.15 shows the possible forward wave modes in the first two 
+Brillouin zones (see Figure  4.6). Thus, the section of each curve in the range 
+π
+φ
+π
+≤
+≤2 represents the m = −1 space harmonic of the backward wave. The reso-
+nances of a transmission line in the form of a circular loop can be represented 
+as linear combinations of modes having azimuthal variations cosnθ and sinnθ. 
+When the transmission line is periodic, as in the case of a magnetron anode, 
+pairs of modes exist in which the relationship between the phase of the mode and 
+the discontinuities in the line are different. In these modes, known as degenerate 
+modes, the nodes and antinodes of the field pattern are exchanged. Figure 15.16 
+shows, as an example, the two possible orientations of the radial field maxima 
+of the degenerate n = 4 modes of a 12-​resonator anode. The differing relation-
+ships between the field patterns, and the positions of the vanes, mean that the 
+two modes have slightly different frequencies. The asymmetry introduced by the 
+output coupler means that one mode of the pair is strongly coupled to the output 
+waveguide and has a low Q factor. The other is weakly coupled and has a high Q 
+factor so that unwanted oscillations may be a problem. When φ
+π
+=
+ the maxima 
+of the tangential electric field coincide with the centres of the gaps between the 
+vanes. This mode cannot be degenerate because the tangential electric field in the 
+alternative orientation is short-​circuited by the vanes. For this reason magnetrons 
+are always designed to operate using the π-​mode field of the anode. Figure 15.15 
+shows that the frequencies of other possible modes are very close to the frequency 
+of the π-​mode. It is therefore important in the design and operation of magnetrons 
+to ensure that the wrong mode is not excited. The most troublesome modes are 
+those for which n
+Nv
+=
+−
+2
+1 and n
+Nv
+=
++
+2
+1. These are known as the π −
+(
+)1 and 
+π +
+(
+)1 modes irrespective of the number of vanes. Because the output coupler has 
+Figure 15.15:  Dispersion curves of 12-​vane magnetron anodes.

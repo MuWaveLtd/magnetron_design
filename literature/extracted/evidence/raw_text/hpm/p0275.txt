@@ -1,0 +1,66 @@
+272 HIGH POWER MICROWAVES
+feasibility of operating relativistic magnetrons at repetition rates of at least a kilohertz has been 
+demonstrated.
+The generation of microwaves in magnetrons depends intrinsically on the radial flow of current 
+to the anode, which in turn creates an axial drift of electrons out of the interaction region. Output 
+power is thus fundamentally limited by a lower bound on magnetron impedance of few tens of 
+ohms. Therefore, further increases in power require either high-voltage operation of single magne-
+trons or the phase-locked operation of multiple magnetrons. Whereas this latter approach is by no 
+means optimized, the principle has been demonstrated at several gigawatts.
+The MILO promises very high power in a simplified configuration that eliminates the compli-
+cation of adding separate magnet coils. In principle, one can scale the power up by building large-
+diameter cathodes, while retaining relatively small anode–cathode spacing. Methodical investigation 
+of the causes of pulse shortening has allowed the extension of pulse lengths to several hundred nano-
+seconds. Recent intensive research, particularly in China, has led to MILO efficiencies in the order of 
+10% with one design using a novel cathode topology achieving 20% in simulation. Extraction is one 
+limiting factor, but, perhaps more importantly, the fact that the insulating magnetic field is generated 
+by current flowing at high voltage—the operating voltage of the device—is a fundamental limitation. 
+Nevertheless, because of its simplicity of construction, robust operating mechanism, low operating 
+impedance, and tolerance to a time-varying voltage source, the MILO is a good match for systems 
+employing energy-rich, low-impedance explosive flux compression generators for their prime power.
+Finally, CFAs have been designed for high power, but none have actually been operated. Future 
+developments in crossed-field devices will probably focus on pushing pulse durations toward a micro-
+second, mode control over the duration of such long pulses, repetitive operation, and phase locking of 
+multiple units. Of course, these will be driven by the applications driving the source requirements.
+20
+D = 0
+D = 6.25 × 10−4 ml/ns
+10
+Anode ion
+emission 
+in collector
+Anode ion
+emission 
+from vanes
+Load power
+Microwave power
+Load power
+Microwave power
+D = 1.88 × 10−3 ml/ns
+Load power
+Microwave
+power (×5)
+P (GW)
+0
+20
+10
+P (GW)
+0
+20
+10
+P (GW)
+0
+(c)
+0
+100
+200
+t (ns)
+(b)
+(a)
+300
+FIGURE 7.38
+the electrical load and microwave radiation output powers (p) are compared for simulations with 
+(a) no cathode plasma formation (D = 0), (b) cathode plasma emission with D = 6.25 × 10−4 ml/ns, 
+and (c) D = 1.88 × 10−3 ml/ns. D is the prescribed rate of desorption of a charge-neutral, ther-
+mal plasma layer from a conducting surface. (From rose, D.V. et al., Phys. Plasmas, 20, 034501, 
+2013. With permission.)

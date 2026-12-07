@@ -1,0 +1,124 @@
+Simple Magnetron Models
+611
+The kinetic energy of the electrons is
+	
+T r
+m
+e r
+r
+, ′
+(
+) =
++
+′
+(
+)
+θ
+θ
+0
+2
+2
+2
+2
+
+
+	
+(15.120)
+and the Hamiltonian for the electron trajectories is
+	
+H
+T
+V
+=
++
+.	
+(15.121)
+This quantity is a constant for the motion of an electron so that the trajectory of an 
+electron which is initially on the surface of the hub at rb, ′
+(
+)
+θ0 is given by
+	
+H r
+H rb
+,
+,
+.
+′
+(
+) =
+′
+(
+)
+θ
+θ0
+	
+(15.122)
+It is found that, typically, T
+U
+∼0 1.
+ so that it can be neglected in the first approxi-
+mation. Then, from (15.119)
+	
+cos
+cos
+n
+V r
+V
+r
+V
+r
+V r
+n
+m
+e
+r
+r
+b
+b
+c
+s
+b
+′
+(
+) =
+( )
+( ) −
+( )+
+( )
+′
+(
+)+
+−
+θ
+θ
+ω ω
+1
+2
+1
+0
+0
+1
+0
+0
+2
+2
+(
+)
+
+
+.	
+(15.123)
+This equation can be used to calculate the trajectories of the guiding centres of 
+the electrons forming the spokes. Figure 15.34 shows a typical set of trajectories in 
+the retarding phase of the tangential electric field. The radius is normalised to the 
+radius of the hub and the trajectories shown intersect the hub at 30° intervals. The 
+electrons move outwards from the hub because the field is retarding. Their initial 
+tangential velocity is greater than the synchronous velocity so that they move for-
+wards in phase. In this example, electrons with initial phases between 0° and 120° 
+can reach the anode, while those with phases in the range 150° to 180° move into the 
+accelerating phase before reaching the anode. The limiting phase is represented by 
+a trajectory which is moving directly outwards when its phase is 180°. Trajectories 
+lying above, and to the right of, this line are non-​physical because they can never 
+Figure 15.34:  Typical guiding centre trajectories which cross the surface of the hub at 30° 
+intervals, and the limiting trajectory (broken line).

@@ -1,0 +1,104 @@
+Pill-Box Cavity Resonators
+107
+107
+manufacturing tolerances and the effects of thermal expansion. The values of QU 
+are high enough to permit the representation of the cavity losses by a shunt resistor.
+3.3.1	
+Effects of Surface Roughness
+The Q factors achieved in practice are commonly less than the theoretical values 
+in Table 3.1 because the effective lengths of the current paths are increased by sur-
+face roughness. This problem has been studied theoretically by considering surfaces 
+in which there are periodic grooves normal to the current flow [6, 7]. If the skin 
+depth is small compared with the surface roughness then the resistance is increased 
+by the ratio of the actual path length to the ideal path length [7]. When the skin 
+depth is comparable to, or greater than, the surface roughness the resistance is less 
+than that calculated from the path length and tends to the theoretical resistance as 
+the skin depth increases. The resistance depends on the shape and the spacing of 
+the grooves. Similar results have been obtained by modelling surfaces with random 
+roughness [8]. It was found that the additional loss depends upon the RMS rough-
+ness, the correlation length and the correlation function. Grooves parallel to the 
+current flow have a similar, but somewhat smaller, effect to those normal to the cur-
+rent flow. The resistance rises rapidly as the skin depth decreases and then reaches 
+a value which is approximately constant [7].
+An empirical formula for the effect of surface roughness is
+	
+R
+R
+r
+s
+= +
+
+
+
+
+
+
+
+
+
+
+
+
+1
+2
+1 4
+2
+π
+δ
+arctan
+.
+,
+∆
+	
+(3.56)
+where Rs is given by (3.50), δ is the skin depth, and Rr is the surface resistance of 
+a surface having RMS roughness ∆[8–​10]. Figure 3.12 shows the variation of nor-
+malised surface resistance with ∆δ given by (3.56). While this figure indicates in 
+general how the surface resistance varies with the surface roughness it is clear from 
+the discussion above that it cannot represent all possible surface conditions.
+Experimental measurements of the losses in copper waveguides at 24 GHz 
+showed normalised loss ranging from 1.09 for a machined surface to 1.8 for an elec-
+troplated surface [11]. It was shown that the loss could be increased by increasing 
+Table 3.1:  Theoretical parameters of copper pill-​box cavity resonators (Worksheet 3.2)  (
+,
+.
+)
+a
+h
+=
+=
+×
+σ
+5 959
+107 S m 1
+−
+Frequency (GHz)
+1.0
+3.0
+10.0
+30.0
+a (mm)
+114.7
+38.25
+11.47
+3.82
+δ (μm)
+2.06
+1.19
+0.65
+0.38
+Rc/​QU (Ω)
+185
+185
+185
+185
+QU
+27,800
+16,100
+8,800
+5,100
+Rc (MΩ)
+5.15
+2.97
+1.63
+0.94

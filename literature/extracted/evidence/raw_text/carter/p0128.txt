@@ -1,0 +1,35 @@
+93
+3	
+Resonators
+3.1	
+Introduction
+Resonant cavities are important components in many microwave tubes because of 
+their frequency selective properties and because they store electromagnetic energy. 
+The purpose of this chapter is to describe the features which are common to all 
+types of microwave resonator and to examine the properties of a few important 
+types in more detail.
+Any closed metal cavity supports an infinite number of electromagnetic reso-
+nances. In each of these the fields satisfy Maxwell’s equations and the boundary 
+conditions on the metal surface. If resistive losses associated with currents in the 
+walls of the cavity are neglected then the electric and magnetic fields are in phase 
+quadrature. The losses in metallic cavity resonators are usually small so that the 
+fields differ very little from those in a loss-​less cavity. The losses can then be cal-
+culated to a good approximation from the currents flowing in the walls when the 
+losses are neglected.
+The cavity resonators used in microwave tubes have simple shapes and are 
+commonly cylindrically symmetrical around the axis of the electron beam. The 
+modes which are chiefly of interest are those having a strong axial component of 
+the electric field in the region of the beam. The simplest example is the pill-​box 
+cavity whose TM010 resonance is illustrated in Figure 3.1. This mode can be derived 
+from the TM01 mode of a circular waveguide by inserting a pair of conducting 
+planes normal to the axis. The resonant frequency for the lowest mode is the cut-​
+off frequency of the waveguide where there is no axial variation of the electric 
+field. Figure 3.1 shows, schematically, the fields, charges and currents in the cavity 
+at intervals of a quarter of the resonant period T0. The properties of this cavity are 
+discussed in detail in Section 3.3.
+For many purposes it is convenient to represent the properties of a cavity resona­
+tor by its equivalent circuit. This can be derived by representing conduction current 
+paths by inductors, and displacement current paths by capacitors, as described in 
+Chapter 2. Figure 3.2a shows the derivation of the equivalent circuit for the TM010 
+mode of a pill-​box cavity. The series resistor r represents the conduction losses in the 
+cavity walls. The analysis of this equivalent circuit is discussed in the next section.

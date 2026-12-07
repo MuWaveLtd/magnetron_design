@@ -1,0 +1,92 @@
+7 Relativistic Magnetrons and MILOs 245
+The impedance Z is the ratio Z
+V I
+=
+, so that one can write
+ 
+P
+V
+Z
+= η
+2
+ 
+(7.12)
+(See Problems 7.1 and 7.12.)
+Experimental evidence from four different magnetrons operating over different frequency 
+ranges between 1.07 and 3.23 GHz, at voltages between 220 and 500 kV, indicates that P scales with 
+magnetron voltage V as V m, with m lying between 2.46 ± 0.35 for one device and 2.74 ± 0.41 for 
+another.35 Thus, for nonrelativistic voltages V < 500 kV, if η is approximately constant, Equation 
+7.11 indicates that in those magnetrons as:
+ 
+I
+KV
+V
+≈
+<
+3 2
+500
+,
+kV 
+(7.13)
+ 
+P
+KV
+V
+≈
+<
+η
+3 2
+500
+,
+kV 
+(7.14)
+This is the form we would expect for a nonrelativistic Child–Langmuir diode (see Section 4.6.1), 
+with K known as the perveance. This result is surprising in that the electron flow in magnetrons 
+is strongly influenced by the magnetic field, whereas the flow in a Child–Langmuir diode, which 
+has no axial magnetic field, is assumed to be purely radial. The data suggest that the radial cur-
+rent transport in a magnetron enabled by the microwave fields is limited by the space-charge in 
+the spokes.
+Let us look more closely at the current flow in a magnetron, which occurs despite the fact 
+that the axial magnetic field lies above the critical Hull field for insulation given by Equation 
+7.5. To see this, compare the normalized I
+Bz
+−
+ plot for the smooth-bore magnetron, which has a 
+constant-radius anode with no cavities, shown in Figure 7.1236 with the plots for current and volt-
+age versus Bz for the A6 shown in Figure 7.13.15 With a smooth anode, the microwave signal level 
+within the A-K gap is very small and the current, which is normalized to the Child–Langmuir 
+value for Bz =0, drops to a negligible level as the magnetic field is increased to B*. The solid 
+curve in Figure 7.12 is a theoretical value, while the data points are drawn from configurations 
+with a number of different gap values, r
+r
+a
+c
+−
+. Qualitatively, the drop in the solid curve and the 
+data as Bz increases is the result of increased travel time across the gap caused by the curving 
+of the electron trajectories by the magnetic field. The deviation of the data from the theory is 
+largely the result of the fact that an axial current flows in the cathode to support the radial cur-
+rent, and this axial current creates an azimuthal magnetic field component that modifies the total 
+magnetic field.
+1.0
+0.8
+0.6
+0.4
+Normalized current I/IL
+0.2
+00
+0.2
+0.4
+Normalized magnetic ﬁeld Bz/B∗
+0.6
+0.8
+1.0
+FIGURE 7.12
+Current normalized to the Child–Langmuir value for B
+I
+z
+L
+= 0, , in a smooth-bore magnetron. 
+the solid curve is a theoretical calculation ignoring the current flow in the cathode, and the data 
+points were taken for a number of different a-K gaps. the dashed curve is a quadratic fit to the 
+data. (From Orzechowski, t.J. and Bekefi, G., Phys. Fluids, 22, 978, 1979. With permission.)

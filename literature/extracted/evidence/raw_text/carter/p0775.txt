@@ -1,0 +1,76 @@
+Magnets
+740
+Figure 19.3 shows a simple magnetic circuit formed by a square iron core with a 
+narrow air gap in it. A coil of N turns of wire is wound on the core and carries cur-
+rent I. To make the problem easy to handle we make some simplifying assumptions. 
+Let us suppose that the magnetic field strength Hi is the same everywhere within the 
+iron, and the magnetic field in the air gap is Ha. Now consider a closed path around 
+the circuit which follows the centre line (shown dotted). Applying the magnetic 
+circuit law (19.6) to this path gives
+	
+LH
+gH
+NI
+i
+a
++
+=
+	
+(19.17)
+where L is the length of the path in iron. If, for the moment, we assume that the 
+cross-​sectional area of the air gap is equal to that of the iron then
+	
+B
+B
+A
+i
+a
+=
+= Φ ,	
+(19.18)
+where Φ is the total flux circulating, and A is the cross-​sectional area of the iron 
+at right angles to the direction of the magnetic field. We have therefore assumed 
+that all the flux due to the coil is contained within the bounds of the iron core and 
+its projection across the air gap. Making use of (19.1) we can write B
+H
+i
+i
+= µ
+ and 
+B
+H
+a
+a
+= µ0
+. Substituting for Hi and Ha in Equation (19.17) in terms of Φ and the 
+various constants gives
+	
+N I
+A
+L
+g
+=
++
+
+
+
+
+1
+0
+µ
+µ
+Φ,	
+(19.19)
+which can be written
+	
+M
+R
+=
+Φ, 	
+(19.20)
+where M is known as the magneto-​motive force and R as the reluctance. Equation 
+(19.20) is analogous to Ohm’s law for electric circuits, but the analogy must not be 
+pressed too far. Unlike an electric current, the magnetic flux in the circuit dissipates 
+no energy, and there are no circulating magnetic charges. Moreover, it cannot be 
+Figure 19.3:  A simple magnetic circuit made up of an iron core with an air gap in it. The flux 
+is supplied by a winding of N turns of wire.

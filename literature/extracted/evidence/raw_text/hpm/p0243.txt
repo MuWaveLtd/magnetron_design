@@ -1,0 +1,88 @@
+240 HIGH POWER MICROWAVES
+we also show the π-mode frequency estimated using Equation 7.3 for those devices that oper-
+ate in that mode (see Problem 7.6). For the noninverted magnetrons (i.e., those with r
+r
+c
+a
+<
+), we 
+can see that rc typically ranges between one-eighth and one-fifth of a wavelength, with the PI 
+L-band  magnetron an outlier at rc = 0 05
+.
+λ; ra ranges from one-sixth to about one-third λ, with 
+the PI X-band magnetron an outlier at the high end and the PI L-band magnetron an outlier at 
+the low end. The estimate of the π-mode operating frequency in Equation 7.3 is always high, by 
+as much as 60% in a couple of the MIT magnetrons to as little as 6% in the PI X-band device. 
+Resonator lengths are typically a fraction of a wavelength, but the length is almost twice λ in the 
+PI X-band device. We also show dimensions for four inverted magnetrons, for which r
+r
+c
+a
+>
+; we 
+shall consider these later.
+Mode competition is a serious issue in all microwave devices because each mode of an oscilla-
+tor grows from the ambient noise of the Brillouin layer. The key to achieving high power is to avoid 
+mode competition, and so to operate in a single mode. (Bosman et al. showed that mode competition 
+can be avoided in the A6 magnetron if the rise time of the voltage pulse is shorter than the cav-
+ity fill time, which is about 8 ns.25) In the A6 magnetron, with only six cavities, the differences in 
+frequency and azimuthal phase velocity, ωn n, are sufficiently large that mode competition can be 
+avoided. Under different circumstances, for example, when more resonator cavities are added, more 
+complex configurations, such as the rising-sun geometry (Figure 7.9),26 create greater frequency 
+separation between the π-mode and other modes, preventing mode competition. (Strapping, while 
+used commonly in conventional magnetrons, might also be useful at high power, particularly for 
+short pulses.27)
+We also note, as pointed out in the reference, that any configuration with alternating cavity 
+characteristics constitutes a rising-sun magnetron, including coupling the output from every other 
+cavity, even if the cavities are nominally of equal length.
+Figure  7.10  is the dispersion relation for a rising-sun magnetron of the type shown in 
+Figure 7.9.26 For this device, rc = 7 3. cm, rc = 9 7. cm, r1
+12 5
+=
+. cm, and r2
+16 2
+=
+. cm and the four-
+teen cavities all have the same angular width of about 10.3°. The dashed line is the dispersion 
+curve for a fourteen-cavity magnetron with equal cavity depths of r
+r
+r
+d =
++
+(
+)
+=
+1
+2
+2
+14 35
+.
+cm. 
+Note the effects of alternating the depths of the cavities. First, the periodicity of the structure 
+is changed, with N = 7 identical pairs of cavities, rather than N =14 identical individual cavi-
+ties. Second, the n = 7 mode can now be regarded as either the π-mode of a fourteen-cavity set 
+(with the fields reversing from one cavity to the next, without regard to its depth) or the 2π-mode 
+of a seven-cavity set (with the fields in phase between cavities of the same depth). Third, the 
+dispersion curve for the N =14 magnetron is now split into two curves for the rising-sun magne-
+tron; as r
+r
+1
+2
+→
+, the two rising-sun curves coalesce to form the single N =14 curve. Simulations 
+showed the upper n = 7 mode to provide the most efficient microwave generation. There is mode 
+competition from the upper n = 6 mode; at large values of r r
+2
+1, competition between the lower 
+n = 3 and n = 4 modes becomes an issue as well. In addition to this mode competition, there 
+is also a zero-azimuthal-harmonic issue, which we will discuss in Section 7.5, which limits the 
+output power.
+FIGURE 7.9
+a rising-sun magnetron geometry with alternating anode cav-
+ity lengths. (From Lemke, r.W. et al., Phys. Plasmas, 7, 706, 
+2000. With permission.)
+ra
+Anode
+rc
+r1
+r2

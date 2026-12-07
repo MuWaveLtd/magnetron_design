@@ -1,0 +1,50 @@
+276 HIGH POWER MICROWAVES
+ 29. Maurya, S., Singh, V.V.p., and Jain, p.K., Characterisation of resonant structure of 
+relativistic magnetron, IET Microw. Antennas Propag., 6, 841, 2012.
+ 30. Lau, Y.Y. et al., a re-examination of the Buneman–hartree condition in a cylindrical 
+smooth-bore relativistic magnetron, Phys. Plasmas, 17, 033102, 2010.
+ 31. Fuks, M.I. and Schamiloglu, e., two-dimensional single-stream electron motion in 
+a coaxial diode with magnetic insulation, Phys. Plasmas, 21, 053102, 2014.
+ 32. Benford, J., relativistic magnetrons, in High-Power Microwave Sources, Granatstein, 
+V.L. and alexeff, I., eds., artech house, Norwood, Ma, 1987, p. 351.
+ 33. prasad, S., Fast Start of Oscillations in a Short-Pulse Magnetron Driven by a 
+Transparent Cathode, phD Dissertation, University of New Mexico, albuquerque, 
+NM, 2010.
+ 34. Leach, C., High Efficiency Axial Diffraction Output Schemes for the A6 Relativistic 
+Magnetron, phD Dissertation, University of New Mexico, albuquerque, NM, 2014.
+ 35. price, D. and Benford, J.N., General scaling of pulse shortening in explosive-emis-
+sion-driven microwave sources, IEEE Trans. Plasma Sci., 26, 256, 1998.
+ 36. Orzechowski, t.J. and Bekefi, G., Microwave emission from pulsed, relativistic 
+e-beam diodes. I. the smooth-bore magnetron, Phys. Fluids, 22, 978, 1979.
+ 37. treado, t.a. et al., high-power, high efficiency, injection-locked, secondary-emis-
+sion magnetron, IEEE Trans. Plasma Sci., 20, 351, 1992.
+ 38. Lopez, M.r. et al., Cathode effects on a relativistic magnetron driven by a micro-
+second e-beam accelerator, IEEE Trans. Plasma Sci., 30, 947, 2002.
+ 39. Craig, G., pettibone, J., and ensley, D., Symmetrically loaded relativistic magne-
+tron, in Abstracts for IEEE International Plasma Science Conference Record, Ieee, 
+Montreal, Canada, 1979.
+ 40. Saveliev, Yu. M. et al., effect of cathode endcaps and a cathode emissive surface 
+on relativistic magnetron operation, IEEE Trans. Plasma Sci., 28, 478, 2000.
+ 41. phelps, D.a. et al., rep-rate crossed-field hpM tube development at general atom-
+ics, in Proceedings of HPM 5, West point, NY, 1990, p. 169.
+ 42. Sze, h. et al., Operating characteristics of a relativistic magnetron with a washer 
+cathode, IEEE Trans. Plasma Sci., pS-15, 327, 1987.
+ 43. Ballard, W.p., Self, S.a., and Crawford, F.W., a relativistic magnetron with a therm-
+ionic cathode, J. Appl. Phys., 53, 7580, 1982.
+ 44. Kovalev, N.F. et al., relativistic magnetron with diffraction coupling, Sov. Tech. 
+Phys. Lett., 3, 430, 1977.
+ 45. Daimon, M. and Jiang, W., Modified configuration of relativistic magnetron with 
+diffraction output for efficiency improvement, Appl. Phys. Lett., 91, 191503, 2007.
+ 46. Fuks, M. and Schamiloglu, e., 70% efficient relativistic magnetron with axial 
+extraction of radiation through a horn antenna, IEEE Trans. Plasma Sci., 38, 1302, 
+2010.
+ 47. Li, W. et al., experimental demonstration of a compact high efficient relativistic 
+magnetron with directly axial radiation, Phys. Plasmas, 19, 013105, 2012.
+ 48. Li, W. et al., effects of the transparent cathode on the performance of a relativis-
+tic magnetron with axial radiation, Rev. Sci. Instrum., 83, 024707, 2012.
+ 49. Li, W. et al., experimental investigations on the relations between configurations 
+and radiation patterns of a relativistic magnetron with diffraction output, J. Appl. 
+Phys., 113, 023304, 2013.
+ 50. Benford, J. and Sze, h., Magnetron research at physics International Company, in 
+Proceedings of the 3rd National Conference on High-Power Microwave Technology for 
+Defense Applications, Kirtland aFB, albuquerque, NM, 1986, p. 44.

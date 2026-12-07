@@ -1,0 +1,49 @@
+Emission and Breakdown Phenomena
+732
+[68]	 D. Whaley et al., ‘High average power field emitter cathode and testbed for X/​Ku-​band 
+cold cathode TWT’, in IEEE International Vacuum Electronics Conference (IVEC), 
+pp. 1–​2, 2013.
+[69]	 C. Spindt et al., ‘11.1: A reliable improved Spindt cathode design for high currents’, in 
+IEEE International Vacuum Electronics Conference (IVEC), pp. 201–​202, 2010.
+[70]	 W. D. Kilpatrick, ‘Criterion for vacuum sparking designed to include both RF and DC’, 
+Rev. Sci. Instrum., vol. 28, pp. 824–​826, 1957.
+[71]	 W. Peter et al., ‘Criteria for vacuum breakdown in RF cavities’, IEEE Transactions on 
+Nuclear Science, vol. 30, pp. 3454–​3456, 1983.
+[72]	 A. S. Gilmour, Jr., Microwave Tubes. Dedham, MA: Artech House, 1986.
+[73]	 G. Faillon, ‘Technical and industrial overview of RF and microwave tubes for fusion’, 
+Fusion Engineering and Design, vol. 46, pp. 371–​381, 1999.
+[74]	 S. Döbert, ‘Gradient limitations for high-​frequency accelerators’, presented at the 
+LINAC 2004, Lübeck, Germany, 2004.
+[75]	 H. H. Braun et al., ‘Frequency and temperature dependence of electrical breakdown at 
+21, 30, and 39 GHz’, Physical Review Letters, vol. 90, p. 224801, 2003.
+[76]	 G. A. Farrall, ‘Vacuum arcs and switching’, Proceedings of the IEEE, vol. 61, 
+pp. 1113–​1136, 1973.
+[77]	 I. I. Beilis, ‘State of the theory of vacuum arcs’, IEEE Transactions on Plasma Science, 
+vol. 29, pp. 657–​670, 2001.
+[78]	 J. D. Cobine, Gaseous Conductors. New York: Dover, 1941.
+[79]	 A. S. Denholm, ‘High voltage technology’, IEEE Transactions on Nuclear Science,  
+vol. 12, pp. 780–​791, June 1965.
+[80]	 D. Xiao, ‘Fundamental Theory of Townsend Discharge’, in Gas Discharge and Gas 
+Insulation. Shanghai: Shanghai Jiao Tong University Press, pp. 47–​88, 2016.
+[81]	 J. Townsend, Electrons in Gases. London; New  York:  Hutchinson’s Scientific and 
+Technical Publications, 1948.
+[82]	 E. Husain and R. S. Nema, ‘Analysis of Paschen curves for air, N2 and SF6 using the 
+Townsend breakdown equation’, IEEE Transactions on Electrical Insulation, vol. EI-​17, 
+pp. 350–​353, 1982.
+[83]	 J. Kuffel et al., High Voltage Engineering Fundamentals. Amsterdam: Newnes, 2000.
+[84]	 R. Arora and W. Mosch, High Voltage and Electrical Insulation Engineering, vol. 69. 
+John Wiley & Sons, 2011.
+[85]	 H. C. Miller, ‘Surface flashover of insulators’, IEEE Transactions on Electrical 
+Insulation, vol. 24, pp. 765–​786, 1989.
+[86]	 J. R.  M. Vaughan, ‘Multipactor’, IEEE Transactions on Electron Devices, vol. 35, 
+pp. 1172–​1180, 1988.
+[87]	 R. Kishek et al., ‘Multipactor discharge on metals and dielectrics: historical review and 
+recent theories’, Physics of Plasmas (1994 –​ present), vol. 5, pp. 2120–​2126, 1998.
+[88]	 S. Riyopoulos, ‘Multipactor saturation due to space-​charge-​induced debunching’, 
+Physics of Plasmas (1994–​present), vol. 4, pp. 1448–​1462, 1997.
+[89]	 C. Hill and R. G. Carter, ‘Investigation of possible multipactor discharge in a 
+klystron input cavity’, in 2006 IEEE International Vacuum Electronics Conference 
+Held Jointly with 2006 IEEE International Vacuum Electron Sources, Monterey, CA, 
+pp. 81–​82, 2006.
+[90]	 J. R. M. Vaughan, ‘Observations of multipactor in magnetrons’, IEEE Transactions on 
+Electron Devices, vol. 15, pp. 883–​889, 1968.

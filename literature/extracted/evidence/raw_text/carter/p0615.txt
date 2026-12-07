@@ -1,0 +1,103 @@
+Magnetrons
+580
+15.2.4	
+Electronic Efficiency
+The electronic efficiency of a magnetron can be estimated by noting that the RF 
+output power is given by
+	
+P
+P
+P
+P
+rf
+dc
+a
+c
+=
+−
+−
+,	
+(15.45)
+where the terms on the right-​hand side are, respectively, the DC input power and 
+the thermal power dissipated on the anode and on the cathode. Thus the electronic 
+efficiency is given by
+	
+ηe
+a
+c
+dc
+P
+P
+P
+= −
++
+1
+.	
+(15.46)
+The power dissipated on the cathode is typically less than 5% of the input power so 
+that it may usually be neglected in the first approximation (though it can be as great 
+as 50% at low output powers) [13]. Since the spokes are stationary in the rotating 
+frame the mean angular velocity of the electrons at the surface of the anode is ωs so 
+that that the tangential energy of the electrons is eV0 from (15.22). If it is assumed 
+that the radial energy of an electron striking the anode is approximately equal to 
+the tangential energy we can write (15.46) as
+	
+ηe
+a
+V
+V
+≈−
+1
+2
+0 . 	
+(15.47)
+Now a magnetron is normally operated at a voltage close to the threshold voltage 
+so setting V
+V
+a
+T
+≈
+	
+ηe
+T
+V
+V
+≈−
+1
+2
+0 .	
+(15.48)
+Substituting for V VT
+0
+ from (15.40) we obtain
+	
+ηe
+z
+z
+B
+B
+B
+B
+≈
+−
+−
+2
+3
+2
+0
+0
+.	
+(15.49)
+The graph of the efficiency given by (15.49) in Figure 15.12 shows that the efficiency 
+increases rapidly with B
+B
+z
+0 and that high efficiency is possible if a high magnetic 
+field is used. The validity of the approximations made in deriving this result can be 
+examined using the theoretical models in Section 15.6.
+15.3	
+Magnetron Anodes
+Figure 15.13(a) shows a plan view of a magnetron anode which incorporates an 
+even number of regularly spaced cavity resonators. The detailed shape of the reso-
+nators may vary but the vane-​type anode illustrated is the most common [14]. This 
+circuit is a modified two-​wire line in which the forward and backward waves are 

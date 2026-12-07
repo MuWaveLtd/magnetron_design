@@ -1,0 +1,113 @@
+Resonators
+130
+130
+may be made on cavities at full scale or scaled up to a larger size for convenience. 
+The cavities may be made of copper or brass. If the cavities are bolted together, 
+rather than being brazed, it is necessary to ensure that there is a good electrical 
+contact on all joints that intercept the current circulating within the cavity. It is 
+therefore important to ensure that the mating surfaces are a close fit to one another. 
+The author has obtained good results using inexpensive aluminium cavities with 
+conducting grease (obtainable from car accessory shops) on the mating surfaces.
+The resonant frequency is measured by coupling into the cavity with small elec-
+tric or magnetic probes and examining either the reflection S11
+(
+) or transmission 
+S21
+(
+) using a vector, or scalar, analyser. The transmission measurement is to be pre-
+ferred because it is easier to detect the frequency of the resonant peak accurately. 
+Probes are readily made from prefabricated lengths of semi-​rigid coaxial cable with 
+SMA connectors at each end. The cable is cut in half and a short length of the outer 
+conductor and the insulation removed to make an electric probe. A magnetic probe 
+is made in a similar manner by exposing a greater length of the central conductor, 
+bending it to form a loop and soldering the free end to the outer conductor of the 
+line. We saw in Section 3.6.1 that the resonant frequency of the cavity is perturbed 
+by external coupling. It is therefore very important to make the coupling as weak 
+as possible to avoid this effect. The positions of the probes are adjusted to give the 
+greatest response for which there is no measurable perturbation of the frequency. If 
+necessary the frequency can be measured as the probes are gradually inserted and 
+the results extrapolated to zero insertion depth.
+The R Q can be determined by measuring the change in frequency when a thin 
+dielectric rod is inserted on the axis of the cavity [34]. This method was originally 
+proposed by Slater [35]. It is assumed that, if the perturbation is small, then the 
+fields in the cavity outside the perturbing rod are unchanged. If a pill-​box cavity of 
+height h is perturbed by a rod having radius r and relative permittivity εr then the 
+change in the capacitance of the cavity caused by the rod is
+	
+∆C
+r
+h
+r
+=
+−
+(
+)
+ε
+ε
+π
+0
+2
+1
+.	
+(3.115)
+The perturbed resonant frequency is then
+	
+ω
+ω
+=
++
+(
+)
+=
+−
+
+
+
+
+1
+1
+2
+0
+L C
+C
+C
+C
+∆
+∆
+.	
+(3.116)
+Now the stored energy in the cavity can be written
+	
+W
+CV
+= 1
+2
+2,	
+(3.117)
+where V is the effective voltage across the cavity. Hence the frequency perturbation 
+can be written
+	
+ω
+ω
+ε
+ε
+π
+ω
+−
+= −
+−
+(
+)
+0
+0
+2
+0
+2
+1
+4
+r
+r
+h
+V
+W .	
+(3.118)

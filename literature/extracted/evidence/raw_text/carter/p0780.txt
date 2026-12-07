@@ -1,0 +1,34 @@
+Magnetic Materials
+745
+the work required to move the working point around it. Thus, narrow loops are 
+needed to minimise the generation of heat through hysteresis loss in transformer 
+cores and other AC applications [14]. Microwave tubes generally use static magnetic 
+fields and hysteresis loss does not occur. The properties of soft magnetic materials 
+can be approximated by their initial magnetisation curves. Figure 19.4 shows two 
+examples. The curves are nearly straight for fields well below saturation, so it is pos-
+sible to make the approximation that the relative permeability is constant. The rela-
+tive permeability decreases with increasing temperature, falling to zero at the Curie 
+temperature Tc
+(
+). Soft magnetic materials are used in vacuum tubes for pole-​pieces, 
+for shaping the magnetic field for electron guns, for yokes for electromagnets, and 
+for magnetic shielding. It is useful to remember that materials such as nickel alloys, 
+which are sometimes used for other purposes in tube construction, are also ferro-
+magnetic and may affect the magnetic field close to them. Typical properties of soft 
+magnetic materials are given in Table 19.1.
+19.4.2	
+Permanent Magnet Materials
+The choice of permanent magnets for use in microwave tubes is based on magnetic 
+strength, operating temperature, corrosion resistance, stability, and cost. The prop-
+erties of these materials can be changed irreversibly by vibration and shock, and by 
+exposure to high temperatures. The available materials fall into four main classes as 
+shown in Table 19.2 [3, 16]. Typical demagnetisation curves are shown in Figures. 
+19.8 and 19.9.
+Ferrite magnets are made from mixed oxides of iron, and certain other metals, 
+sintered at a high temperature to form an insulating ferromagnetic compound. They 
+are inexpensive and have good stability but the energy product and the maximum 
+working temperature are low. Forcing two magnets together in repulsion can cause 
+demagnetisation of up to 10%. Below –​40 °C they suffer from large irreversible 
+Figure 19.7:  Typical curves of Hi and BiHi versus Bi for a permanent magnet material 
+showing the choice of working point at the maximum value of BiHi to make the most 
+efficient use of the material.

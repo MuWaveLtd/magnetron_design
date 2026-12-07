@@ -1,0 +1,102 @@
+Measurement of Cavity Parameters
+131
+131
+Making use of the definition of R Q in (3.14)
+	
+ω
+ω
+ε
+ε
+π
+ω
+−
+= −
+−
+(
+)
+
+
+
+
+0
+0
+2
+0
+2
+1
+2
+r
+r
+h
+R
+Q ,	
+(3.119)
+enabling R Q to be found from a measurement of the frequency perturbation. This 
+measurement requires accurate knowledge of the relative permittivity of the per-
+turbing rod. That can be determined by using the rod to perturb a cavity whose 
+properties are known theoretically. It is obviously important for the frequency shift 
+to be large enough to be measured accurately. There is, therefore, a conflict between 
+the requirements for the perturbation to be small enough for the theory to be valid 
+and for it to be large enough to be measured accurately. Equation (3.118) can be 
+rewritten as
+	
+ω
+ω
+ε
+ω
+π
+ε
+−
+= −
+−
+(
+)
+⋅
+0
+0
+2
+0
+2
+1
+2
+2
+r
+z
+W
+r h
+E 	
+(3.120)
+in which the second term can be recognised as the stored electric energy in the vol-
+ume occupied by the rod. More generally, Slater’s perturbation theorem states that 
+the change in the resonant frequency is proportional to the change in the stored 
+energy and, thus, to the square of the magnitude of the local electric field. That 
+makes it possible for the electric field to be mapped within a cavity by measuring 
+the perturbation caused by a small bead. The electric field components can be mea­
+sured individually by using a bead in the shape of a thin rod. A study of the accu­
+racy of perturbation methods showed that the assumptions on which they are based 
+cease to be valid for quite small perturbing objects [36]. However, the errors from 
+different sources are of opposite signs so that the method gives useful accuracy even 
+when the rod is not very small. The frequency of a pill-​box cavity perturbed by a 
+dielectric rod was calculated exactly and compared with the result from (3.119). It 
+was found that the error in the method was about 0.3% when the ratio of the radius 
+of the rod to that of the cavity was 0.05 and εr = 10. The same paper also examined 
+the perturbation of the frequency of a pill-​box cavity by a small dielectric sphere.
+Higher-order modes can be identified by probing the field of the cavity with a 
+small dielectric rod inserted through holes drilled in the cavity wall. The strength of 
+the perturbation produced by a given depth of insertion of the rod provides an indi-
+cation of the local strength of the electric field. It is therefore possible to detect the 
+zeroes and the maxima of the magnitude of the electric field, and hence to identify 
+the mode for each resonant frequency.
+The loaded and unloaded Q of a cavity resonator can be measured accurately 
+using the methods described by Kajfez [33]. The input impedance of the cavity is 
+determined using a vector analyser with a result similar to that shown in Figure 3.24. 
+The coupling factor is given by
+	
+K
+D
+D
+=
+−
+2
+,	
+(3.121)

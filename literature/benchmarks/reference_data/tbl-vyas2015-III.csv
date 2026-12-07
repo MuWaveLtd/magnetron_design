@@ -1,0 +1,7 @@
+parameter,symbol,unit,synthesised,finalised_by_simulation
+anode_radius,ra,mm,7.73,7.73
+cathode_radius,rc,mm,3.40,3.40
+anode_height,h,mm,11.14,10.56
+vane_length,lv,mm,13.5,12.47
+vane_radius,rv,mm,21.28,20.2
+magnetic_field,B,gauss,1931,1900

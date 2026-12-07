@@ -1,0 +1,16 @@
+Magnetic Circuits
+743
+external field is removed the working point now lies at Q’ on the minor loop RS. 
+This illustration shows that it is necessary to treat permanent magnets carefully if 
+their properties are to be preserved. If the demagnetising field is strong enough for 
+the point R to move into the third quadrant then the magnet may be completely 
+Figure 19.5:  (a) An electromagnet showing the fringing field around the air gap and a typical 
+flux leakage path A
+A
+−
+′, and (b) an alternative arrangement of the coil to minimise the 
+leakage flux.
+Figure 19.6:  The working point for a permanent magnet circuit lies in the second quadrant 
+of the B–​H plot at a point such as Q. A permanent magnet can be stabilised against 
+demagnetisation by external fields by operating it at a point Q’ on a minor loop such 
+as R–​S.

@@ -1,0 +1,23 @@
+Magnetrons
+602
+•	 The pulse top must be flat because, as shown in Figures 15.27 and 15.28, a small 
+voltage swing results in a large current swing, strong frequency pushing, and fre-
+quency modulation during the pulse.
+•	 The voltage pulse should fall fast to VT and must fall fast enough thereafter to 
+ensure that none of the modes beyond the π mode is excited.
+If the output port of the tube is connected to a circulator, then a signal can be 
+injected at the π mode frequency. A signal with an amplitude 40 dB below the final 
+output level has the effect of giving that mode a head start over the competing 
+modes. The result is greater certainty that the correct mode will be excited. The 
+technique, known as Priming, also determines the phase of the oscillation and pro-
+vides pulse-​to-​pulse phase coherence.
+The phase and frequency of an oscillator, such as a magnetron, can be locked 
+by an injected signal [45]. The injection power required increases with the square 
+of the frequency difference between the injected signal and the natural frequency 
+of the oscillator. The bandwidth of a free-​running magnetron is normally so large 
+that the injected signal must be around 10 dB below the output power to achieve 
+locking [46]. However, if the bandwidth can be reduced by suitable selection of the 
+operating conditions, or by an external control loop, the power required is much 
+less [47–​49]. In the same way the frequencies of two or more tubes can be locked to 
+one another [46, 50].
+Figure 15.31:  Typical voltage and current pulses of a magnetron.

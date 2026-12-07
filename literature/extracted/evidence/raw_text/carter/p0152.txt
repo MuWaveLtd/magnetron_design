@@ -1,0 +1,188 @@
+Re-entrant Cavities
+117
+17
+The total charge within one drift tube can be found by finding the total charge on a 
+conducting sheet at z = 0 for r
+a
+≤
+	
+Q
+r E
+r
+dr
+z
+a
+=
+(
+)
+∫
+ε
+π
+0
+0
+2
+0
+,
+.	
+(3.80)
+Substituting for Ez from (3.79) and performing the integration we find that the 
+capacitance in region I is
+	
+C
+aI
+a
+I
+a
+g
+g
+d
+I =
+(
+)
+(
+)
+⋅
+(
+)
+−∞
+∞
+⌠
+⌡
+ε
+β
+β
+β
+β
+β
+β
+0
+1
+0
+2
+2
+sin
+.	
+(3.81)
+It can be shown that this capacitance is the same as that given in Figure 19 of [22]. 
+Since we have assumed that the field in the gap is uniform the capacitance in region 
+II is simply
+	
+C
+a
+a
+g
+II =
+′ −
+(
+)
+ε π
+0
+2
+2
+.	
+(3.82)
+The capacitance in region III is [22]
+	
+C
+a
+e
+A
+a
+h
+g
+III =
+′
+−′
+(
+) +(
+)
+
+
+
+
+
+
+
+
+2
+2
+0
+2
+2
+ε
+ln
+.	
+(3.83)
+Thus the total capacitance is
+	
+C
+C
+C
+C
+I
+II
+III
+=
++
++
+.	
+(3.84)
+The inductance is calculated by assuming that the azimuthal magnetic field is gen-
+erated by a uniform axial current I at r
+a
+=
+′, and is negligible when r
+a
+<
+′, so that
+	
+H
+r
+I
+r
+θ
+π
+( ) = 2
+.	
+(3.85)
+Then the self-​inductance is
+	
+L
+h
+A
+a
+=
+′
+
+
+
+
+µ
+π
+0
+2
+ln
+.	
+(3.86)
+The resonant frequency and the R Q of the cavity can then be calculated using (3.2) 
+and (3.6).
+The stored energy is estimated from the magnetic field
+	
+W
+h I
+A
+a
+=
+′
+
+
+
+
+µ
+π
+0
+2
+4
+ln
+.	
+(3.87)

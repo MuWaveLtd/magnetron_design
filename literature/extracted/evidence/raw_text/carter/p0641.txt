@@ -1,0 +1,103 @@
+Magnetrons
+606
+15.6.1	
+The Space-​Charge Hub
+The conditions affecting the electron emission can be illustrated by a simple discus-
+sion [62]. Let us assume that the total current emitted by the cathode is Ic and that a 
+fraction α of this current returns to the cathode so that the anode current is
+	
+I
+I
+a
+c
+=
+−
+(
+)
+1
+α
+.	
+(15.94)
+If the average secondary electron emission coefficient of the cathode is δ then the 
+available secondary emission current is
+	
+I
+I
+s
+c
+= α δ
+.	
+(15.95)
+McDowell found that α was typically in the range 0.65–​0.75, except when the cur-
+rent was limited by primary emission [56]. Thus if the product αδ is greater than 
+unity the total current will be a self-​balancing combination of primary and second-
+ary emission. The secondary emission dominated state observed by McDowell will 
+only arise if the heating of the cathode by the heater, and by back bombardment, is 
+insufficient to generate enough primary emission. Thus a magnetron model which 
+assumes that the current is uniform and space-​charge limited should correspond 
+to the operating conditions in many magnetrons. However, this kind of model is 
+unable to represent the fluctuating secondary emission from the cathode observed 
+by McDowell when the secondary emission is dominant.
+We saw in Section 8.5 that, theoretically, only zero or first-order trajectories can 
+form a stable hub in a cylindrical magnetron. Either of these may be used as a 
+model for the hub. For a given anode voltage and magnetic field the hub radius 
+rb( ) is obtained by numerical solution of (15.2). The electrostatic potential on the 
+surface of the hub is found by setting r
+rb
+=
+ in (15.1), and the angular velocity of 
+electrons on the surface of the hub is given by (15.4). These calculations assume a 
+zero-order hub but, as was shown in Section 8.5, the properties of a first-order hub 
+are the same to within a few percent.
+In a zero-order (Brillouin) hub the electrons move in circles concentric with the 
+cathode [13, 37, 60, 61]. The electric field at the surface of the cathode is zero, and 
+the space-​charge density at the surface of the hub, obtained from (8.67), is
+	
+ρ
+ε
+ω
+b
+c
+c
+b
+m
+e
+r
+r
+=
++
+
+
+
+
+0
+0
+2
+4
+4
+2
+1
+,	
+(15.96)
+where ωc
+z
+eB
+m
+=
+0 is the cyclotron frequency. It is assumed that the electrons form-
+ing the spokes are drawn from the surface of the space-​charge hub with constant 
+charge density. Since the spokes are synchronous with the field of the anode we 
+assume, from (15.34), that
+	
+dr
+dt
+E
+Bz
+≈
+θ 	
+(15.97)
+at the base of the spoke. The tangential electric field is obtained by setting R
+Rb
+=
+ 
+in (15.19).

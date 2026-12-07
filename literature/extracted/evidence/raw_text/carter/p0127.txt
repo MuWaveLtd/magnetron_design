@@ -1,0 +1,22 @@
+Waveguides
+92
+92
+[65]	 W. R. Fowkes et al., ‘Reduced field TE01 X-​Band travelling wave window’, in Proceedings 
+of the 1995 Particle Accelerator Conference (PAC 1995), pp. 1587–​1589, 1995.
+[66]	 R. S. Symons, ‘Sealed wave guide window’, US Patent 2,958,834, 1960.
+[67]	 O. S. Lamba et al., ‘Design and optimization of asymmetric RF window for 6 MW pulse 
+power S-​band klystron’, in International Conference on Recent Advances in Microwave 
+Theory and Applications (MICROWAVE 2008), pp. 44–​46, 2008.
+[68]	 V. V. P. Singh et al., ‘On the electrical design of pill-​box type high power microwave win-
+dow’, Journal of the IETE, vol. 39, pp. 351–​359, 1993.
+[69]	 H. Arai et  al., ‘An analysis of a vacuum window for lower hybrid heating’, IEEE 
+Transactions on Plasma Science, vol. 14, pp. 947–​954, 1986.
+[70]	 S. Michizono et al., ‘High-​power test of pill-​box and TW-​in-​ceramic type S-​band rf 
+windows’, in LINAC 94, Tsukuba, Japan, pp. 457–​459, 1994.
+[71]	 Y. Otake et al., ‘Design and high-​power test of a TE11 mode X-​band RF window with 
+taper transitions’, in Particle Accelerator Conference (PAC 95), Dallas, TX, vol. 3, 
+pp. 1590–​1592, 1995.
+[72]	 A. E. Barrington and J. T. Hyman, ‘A non-​resonant waveguide window’, Proceedings of 
+the IEE –​ Part B: Radio and Electronic Engineering, vol. 104, pp. 35–​38, 1957.
+[73]	 R. L. Ives and J. Neilson, ‘TE01 windows for high power klystron applications’, in 
+International Electron Devices Meeting (IEDM ‘93) Technical Digest, pp. 161–​164, 1993.

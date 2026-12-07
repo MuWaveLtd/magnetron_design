@@ -1,0 +1,36 @@
+7 Relativistic Magnetrons and MILOs 259
+between the magnetron and the antenna; and (4) the combined efficiency of coupling to, and radiat-
+ing from, the antenna, ηa. Therefore,
+ 
+η
+η η η η
+µ
+=
+ex
+mc
+a 
+(7.18)
+In the absence of a mode converter, we can set ηmc =1.
+Consider ηµ first. Because microwaves are generated only by the radial component of the cur-
+rent, axial current loss reduces the efficiency of microwave generation. In fact, defining ηe
+r
+P VI
+=
+(
+), 
+3.8 ns
+4.4 ns
+5.9 ns
+15.5 ns
+19.6 ns
+3.8 ns
+4.4 ns
+5.9 ns
+3.8 ns
+4.4 ns
+5.9 ns
+15.5 ns
+FIGURE 7.27
+MaGIC particle-in-cell simulations in the r −θ plane for an a6 relativistic magnetron driven by a solid 
+cathode (left), a cathode with six discrete regions emitting (middle), and a six-emitter transparent 
+cathode (right). the parameters are the same for all three cathodes. (Courtesy of Dr. S. prasad.)

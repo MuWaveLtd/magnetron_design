@@ -1,0 +1,120 @@
+264 HIGH POWER MICROWAVES
+Since the total power available, proportional to BRF , is proportional to the square of the separation 
+between the Buneman–Hartree and Hull cutoff fields, this condition indicates that high-power oper-
+ation occurs at the high-field end of the Buneman–Hartree condition, that is, large Bz and voltage. 
+Palevsky and Bekefi15 and Ballard71 have shown that the A6 magnetron operating in the 2π-mode 
+is limited by this condition to an RF electric field of 750 kV/cm, or an operating power of 3 GW.
+Sze et al.42 derived a nonlinear magnetron model that predicts a saturated power level of
+ 
+P
+Q W
+X
+n
+L
+NL
+sat =
+−
+(
+)
+ω
+1
+ 
+(7.23)
+where:
+WNL is the saturation level of wave energy and X
+Q
+n
+L
+=ω
+2
+Ω
+QL is the loaded Q of the magnetron
+Ω is the instability growth rate, taken by Sze et al. to be the magnetron instability growth rate
+ 
+Ω= ωc
+16
+ 
+(7.24)
+with ωc the cyclotron frequency. WNL can be expressed in terms of the RF magnetic field energy 
+integrated over the volume of the interaction region, and thus Sze et al.’s analysis can be compared 
+directly with predictions of Equation 7.22. Sze et al. compared the above analysis with A6 per-
+formance42 and found good agreement between Equation 7.23 and experimental results. Note that 
+Equation 7.23 implies an optimum at QL
+n
+= ω
+Ω. No experimental work to optimize Q values has 
+been attempted other than Sze’s multiple-waveguide extraction experiment. Because P
+B
+V
+RF
+∼(
+)
+,
+2
+res 
+where Vres is the resonator volume, P ∼λ2, which has been verified experimentally.23
+Because there is an apparent upper limit on the RF power from a single magnetron, and because 
+pulse duration limits are not yet fully mastered, the total energy presently extracted from single 
+relativistic magnetrons is typically tens of joules, with the exception of the one experiment of the 
+Tomsk group in the Soviet Union,72 which reported 140 J. For applications requiring large radiated 
+energies, magnetron research will focus on extension of the pulse duration and on grouping magne-
+trons together to radiate in phase.
+7.6.2 Efficiency Limits
+Conventional magnetron efficiency increased steadily from its original development at low efficien-
+cies to contemporary 80%–90% efficiency in optimized designs. The efficiency of the relativistic 
+magnetron at this phase of its development, particularly through the use of novel cathode topologies 
+and the virtual cathode variant described earlier, is gradually approaching these values.
+Ballard estimated an upper limit on the electronic efficiency ηe.43 In arriving at the anode, the 
+portion of the DC potential that has not been converted into RF energy appears as kinetic energy 
+deposited in the anode block. Therefore,
+ 
+η
+γ
+e
+a
+mc
+eV
+= −
+−
+(
+)
+1
+1
+2
+ 
+(7.25)
+with γa the average relativistic factor for electrons striking the anode. Slater provided a conserva-
+tive, nonrelativistic estimate of the kinetic energy of the electrons striking the anode by assuming 
+that in the worst case their velocity on impact was the sum of the E
+B
+×
+ drift velocity and a Larmor 
+rotation velocity component aligned with it,76 arriving at
+ 
+ηe
+nr
+V
+A
+= −
+1
+2
+2
+*
+* 
+(7.26)
+Ballard generalized that expression to relativistic energies, estimating γa to find
+ 
+ηe
+V
+A
+V
+= −
+−
+1
+2
+2
+2
+*
+*
+* 
+(7.27)

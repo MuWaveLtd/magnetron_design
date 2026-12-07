@@ -1,0 +1,33 @@
+250 HIGH POWER MICROWAVES
+to obtain 70% efficiency in particle-in-cell simulations. Researchers from the National University 
+of Defense Technology, Changsha, China (NUDT) were the first to publish recent experimental 
+results47,48,49 for an “optimized” MDO motivated by the Fuks and Schamiloglu design.3 In their 
+experiments, they achieved an efficiency of about 34%. Leach recently at the UNM demonstrated 
+63% experimentally using the MDO shown in Figure 7.19, although the experimental parameters 
+were not optimized.34 These experiments are ongoing.
+Benford and Sze directly compared axial and radial coupling in another X-band magne-
+tron.50 Their six-vane magnetron was about two vacuum wavelengths long and suffered from axial 
+mode competition. Using radial coupling, they were able to obtain reproducible operation when 
+coupling from only one cavity; with coupling from more cavities, the power level was unstable. 
+With axial coupling using a technique similar to that of Kovalev et al., they were able to raise the 
+efficiency from less than 1% with radial coupling to more than 2%, with stable output power in 
+excess of 350 MW.
+4.0
+3.0
+2.0
+1.0
+1
+2
+3
+Number of open vanes
+Microwave power, GW
+4
+5
+6
+Total power
+Power per vane
+FIGURE 7.17
+power extracted from a six-vane a6 magnetron at physics International as a function of the number 
+of vanes. (From Sze, h. et al., IEEE Trans. Plasma Sci., 15, 327, 1987. With permission.)
+FIGURE 7.18
+photograph of an X-band magnetron with diffraction output. (Courtesy of Dr. M.I. Fuks.)

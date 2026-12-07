@@ -1,0 +1,38 @@
+Electron Collectors and Cooling
+372
+10.5.3	
+Liquid Cooling
+At higher power levels it is common to pump a coolant through suitably placed 
+narrow channels, as shown in Figure 10.1. The coolant may be de-​ionised water, 
+but other liquids (e.g. fluorocarbons) have been used. The channels must be small 
+enough to ensure turbulent flow. There is a trade-​off between the power required to 
+pump the liquid around the system and the thermal power which can be removed. 
+It is necessary to avoid cavitation and local boiling since those can cause hot spots. 
+If, for example, the heat is conducted though a copper wall 1 cm thick, cooled 
+by water at a maximum temperature of 100 °C, then the maximum power density 
+is 700 W cm 2
+−. This figure can be increased to 2 kW cm 2
+− by using very small 
+pipes close to the surface to be cooled [4]. In multi-​phase cooling water is pumped 
+through narrow tubes and permitted to boil locally. Power densities up to 2.5 kW 
+cm–2 can be handled in this way [36]. The output water temperature is below 100 °C 
+and the steam generated condenses back into the coolant.
+10.5.4	
+Vapour Phase Cooling
+In vapour phase cooling the part of the tube to be cooled is immersed in a liquid 
+coolant (usually de-​ionised water) which is allowed to boil. The vapour is circu­
+lated by natural convection to a heat exchanger where it is condensed. Figure 10.15 
+shows one possible arrangement. The effective surface area for heat transfer can 
+be increased by arranging a number of large bore cooling channels around the 
+collector. The method has the advantage that the temperature of the tube is kept 
+constant. The power density is up to 150 W cm 2
+− [36, 38].
+In a development of this technique, known as Hypervapotron® cooling, the sur­
+face of the part to be cooled is provided with a large number of narrow bore blind 
+channels into which the liquid flows. At high power densities the heat flux causes 
+explosive local boiling which expels the heated liquid from the channels. Cooler 
+liquid is sucked back in and the process is repeated [4, 38]. Power densities of up to 
+2 kW cm 2
+− are possible.
+Figure 10.15:  Vapour phase cooling of a power gridded tube
+(copyright 1976, EEV, reproduced, with permission of Teledyne e2v, from [39]).

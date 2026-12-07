@@ -1,0 +1,123 @@
+Magnetrons
+618
+diagram in Figure 15.39 where I1θ is the induced current, and I r
+1 is the conduc-
+tion current. The phasor sum of these currents I1
+( ) is the net current flowing into 
+the anode.
+It is difficult to find the induced current directly but, fortunately, this is not neces-
+sary. The conduction current can be approximated by a rectangular pulse of phase 
+duration 2∆ and amplitude π ∆
+(
+)Ia where ∆ is the width of the tip of the spoke. 
+Then, using Fourier analysis, it can be shown that the amplitude of the first har-
+monic of the conduction current is
+	
+I
+I
+r
+a
+1
+2
+=
+sin
+.
+∆
+∆
+	
+(15.135)
+Now, from Figure 15.36 we see that ∆ is typically of the order of 10° so that I
+I
+r
+a
+1
+2
+=
+ 
+to a very good approximation. The power transferred to the travelling voltage wave 
+on the anode by the conduction current is
+	
+P
+I V
+r
+r
+c
+= 1
+2
+1
+1 cos
+.
+φ 	
+(15.136)
+This can also be expressed in terms of the associated component of the current Igr
+(
+) 
+flowing in the anode circuit
+	
+P
+I V
+r
+gr
+g
+c
+= 1
+2
+cosφ 	
+(15.137)
+so that
+	
+I
+I V
+V
+gr
+a
+g
+= 2
+1 ,	
+(15.138)
+where V Vg
+1
+ is given by (15.20). The component of the RF current which is in phase 
+with the gap voltage is
+	
+I
+V
+G
+G
+g
+g
+U
+E
+cos
+.
+φ =
++
+(
+) 	
+(15.139)
+Then, from the phasor diagram in Figure 15.39,
+	
+V
+G
+G
+I
+I
+g
+U
+E
+g
+s
+gr
+s
++
+(
+) =
++
+θ
+φ
+φ
+cos
+sin
+	
+(15.140)
+Figure 15.39:  Phasor diagram for calculating frequency pushing.

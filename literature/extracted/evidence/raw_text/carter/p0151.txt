@@ -1,0 +1,168 @@
+Resonators
+116
+16
+Figure 3.2b. The capacitor is made up of three capacitors in parallel C C
+C
+I
+II
+III
+,
+,
+(
+) 
+which represent the contribution to the capacitance from charge on the inside, the 
+end, and the outside of the drift tube, respectively.
+The capacitance associated with charge on the inside of the drift tube can be cal-
+culated to sufficient accuracy by quasi-​static analysis. To do this we assume that the 
+axial component of the electric field is constant in the gap when r
+a
+=
+. This field can 
+be expressed in terms of an infinite set of components having sinusoidal variation 
+exp j z
+β
+(
+) in the axial direction by taking the Fourier transform of the field at r
+a
+=
+	
+Γ β
+β
+β
+β
+( ) =
+−
+(
+)
+=
+(
+)
+
+
+
+
+−
+⌠
+⌡
+V
+g
+j z dz
+V
+g
+g
+g
+g
+g
+g
+exp
+sin
+,
+2
+2
+2
+2
+	
+(3.78)
+where Vg is the gap voltage. Since we have assumed that the electric field inside 
+the drift tube satisfies Laplace’s equation we know that the radial variation of Ez 
+is as I
+r
+0 β(
+) so that, taking the inverse Fourier Transform, we find that, within the 
+drift tube
+	
+E
+r z
+V
+I
+r
+I
+a
+g
+g
+j z d
+z
+g
+,
+sin
+exp
+.
+(
+) =
+(
+)
+(
+)
+⋅
+(
+)
+−
+(
+)
+−∞
+∞
+⌠
+⌡
+2
+2
+2
+0
+0
+π
+β
+β
+β
+β
+β
+β 	
+(3.79)
+Figure 3.16:  Electric field in a re-​entrant cavity resonator for which h
+g
+= 4 .
+Table 3.5:  Theoretical properties of copper cavities at 3 GHz (u0/c = 0.3)
+Pill-​box
+Pill-​box with beam hole
+Re-​entrant
+a mm
+(
+)
+–​
+5.00
+5.00
+′ (
+)
+a
+mm
+–​
+–​
+7.00
+A mm
+(
+)
+38.25
+38.61
+26.11
+g mm
+(
+)
+5.00
+5.00
+5.00
+h mm
+(
+)
+5.00
+5.00
+20.00
+QU
+3715
+3712
+7959
+Rc/​QU (Ω)
+24.2
+23.5
+103.3
+Rc (kΩ)
+89.9
+87.2
+822.1

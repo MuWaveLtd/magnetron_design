@@ -1,0 +1,102 @@
+Resonators
+128
+128
+The input impedance of this circuit can be found using standard transmission line 
+theory and the perturbed resonant frequency is given by the minimum of S11. The 
+plot of the input impedance on a Smith chart is a perfect circle and the coupling para­
+meter and loaded Q can be found using the method described by Kajfez [33]. When 
+the unloaded Q is computed from these results it is found to be very close to that 
+set in (3.109) so confirming the self-​consistency of the model (see Worksheet 3.6). 
+Figure 3.24 shows a typical plot with markers set to the resonant frequency and to 
+the 3dB points of the loaded resonator.
+We saw in Section 2.4.3 that an inductive iris of any width can be modelled by an 
+equivalent circuit. The normalised shunt reactance of the iris, in ratio of volumes 
+form, is found from (2.103) and (2.104) to be
+	
+x
+ab
+w b
+w
+a
+w
+a
+w
+a
+g
+=
+⋅
+⋅
+−
+(
+)
+(
+)
+1
+4
+4
+4 1
+2
+2
+2
+2
+2
+2
+π
+λ
+π
+π
+π
+sin
+.	
+(3.111)
+Comparing this expression with the first bracket in (3.107) we see that the polarisa-
+bility of a wide aperture which occupies the full height of the waveguide is given by
+	
+α
+π
+π
+π
+m
+w b
+w
+a
+w
+a
+w
+a
+=
+⋅
+−
+(
+)
+⋅
+(
+)
+1
+4 4 1
+2
+2
+2
+2
+2
+2
+sin
+.	
+(3.112)
+When w a << 1 this reduces to
+	
+α
+π
+m
+w b
+=
+⋅
+1
+4
+4
+2
+,	
+(3.113)
+Figure 3.24:  Polar plot (Smith chart) of the reflection coefficient of a rectangular cavity 
+coupled to a waveguide by an inductive iris showing the resonant frequency (♦) and the  
+3 dB points (▲).

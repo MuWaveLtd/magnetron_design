@@ -1,0 +1,25 @@
+6 Beamless Systems 229
+ 42. Giambo, S., pantano, p., and tucci, p., an electrical model for the Korteweg de 
+Vries equation, Am. J. Phys., 52, 238, 1984.
+ 43. Nagashima, h. and amagishi, Y., experiment on the toda lattice using nonlinear 
+transmission lines, J. Phys. Soc. Japan, 45, 680, 1978.
+ 44. toda, M., Wave propagation in anharmonic lattices, J. Phys. Soc. Japan, 23, 501, 
+1967.
+ 45. Washimi, h. and taniuti, t., propagation of ion-acoustic solitary waves of small 
+amplitude, Phys. Rev. Lett., 17, 996, 1966.
+ 46. taniuti, t. and Wei, C.-C., reductive perturbation method in nonlinear waves prop-
+agation I, J. Phys. Soc. Japan, 24, 941, 1968.
+ 47. Gaudet, J., Schamiloglu, e., rossi, J.O., Buchenauer, C.J., and Frost, C., Nonlinear 
+transmission lines for high power microwave applications: a survey, in Proceedings 
+of the IEEE International Power Modulator and High Voltage Conference, Las Vegas, 
+NV, 2008, p. 131.
+ 48. Spikings, C.r., Seddon, N., Ibbotson, r.a., and Dolan, J.e., hpM systems based 
+on NLtL technologies, in Proceedings of High Power RF Technologies, Iet, London, 
+2009, p. O1.3.
+ 49. Yang, F. and rahmat-Samii, Y., Electromagnetic Band Gap Structures in Antenna 
+Engineering, Cambridge University press, New York, 2009.
+ 50. Zucker, O.S.F. and Bostick, W.h., theoretical and practical aspects of energy 
+ storage and compression, in Energy Storage, Compression and Switching, Bostick, 
+W.h., Nardi, V., and Zucker, O.S.F., eds., plenum publishing, New York, 1976, p. 71.
+ 51. Kuek, N.S., Liew, a.C., Schamiloglu, e., and rossi, J.O., rF pulse generator based 
+on a nonlinear hybrid line, IEEE Trans. Plasma Sci., 42, 3268, 2014.

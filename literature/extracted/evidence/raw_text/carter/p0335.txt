@@ -1,0 +1,72 @@
+Electron Flow in Crossed Fields
+300
+30
+2
+4
+2
+π
+π
+π
+,
+,
+,
+
+
+n
+, where n is a positive integer. In each case the maximum value of y 
+is given by (8.12) so the trajectories become flatter with increasing n.
+The charge density is found by substituting for y in (8.27) using (8.35) and the 
+result can be written as
+	
+ω
+ω
+ω
+p
+c
+ct
+2
+2
+1
+=
+−
+(
+)
+cos
+,	
+(8.52)
+which can be compared with (8.17) for Brillouin flow. Using ωct as a parameter 
+in (8.36) we can plot the variation in normalised charge density ω
+ω
+p
+c
+2
+2
+(
+) with Y, 
+for two-​stream flow, as shown in Figure 8.9. The charge is found to be in layers 
+(described as striations by Slater [4]) with a minimum charge density half that of 
+Brillouin flow. The average charge density, found by integrating ρ with respect to 
+y over a whole number of layers, is identical to that for Brillouin flow. It follows 
+that the electric field between the top of the space-​charge layer and the anode is the 
+same in both cases. The fact that the charge density is infinite close to the cathode 
+resembles the situation in a space-​charge limited diode where it is necessary to sup-
+pose that the thermal velocities of the electrons allow them to diffuse away from 
+the cathode.
+The current flowing from the cathode can be calculated in the same way as for a 
+conducting diode. For the first Slater orbit this current is just one half of that for a 
+diode which is just conducting (see Figure 8.5). The results for the first few orbits 
+are given in Table 8.1. Slater suggested that Brillouin flow might be seen as the limit-
+ing case when n →∞ and the current emitted from the cathode falls to zero. Thus, 
+an infinite set of theoretical solutions exists for the electron flow in a cut-​off planar 
+magnetron diode, and it is not apparent which of these is correct in any particular 
+case. We shall see in Section 8.5 that the problems raised by two-​stream flow are 
+resolved when cylindrical geometry is considered.
+Figure 8.9:  Dependence of normalised charge density ω
+ω
+p
+c
+2
+2
+(
+) on normalised position in a 
+cut off planar magnetron diode.

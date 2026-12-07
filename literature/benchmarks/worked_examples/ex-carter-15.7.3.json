@@ -1,0 +1,49 @@
+{
+  "id": "ex-carter-15.7.3",
+  "source": "Carter 2018, Sec. 15.7.3 'Design Case Study', printed pp. 620-624 (PDF 655-659), Tables 15.5 and 15.6 (printed pp. 624-625)",
+  "description": "500 kW, 915 MHz CW magnetron for microwave heating (after Shibata et al. 1991, Worksheet 15.4 not available in the PDF). Step numbers i)-vi) are the book's.",
+  "inputs": {
+    "frequency": {"value": 915e6, "unit": "Hz", "note": "pi-mode frequency (the book says 'a 915 MHz tube')"},
+    "p_out": {"value": 500e3, "unit": "W"},
+    "z_dc": {"value": 2900.0, "unit": "ohm", "note": "chosen 'as low as possible' to keep Va low"},
+    "eta_overall_stated": {"value": 0.80, "unit": "1", "note": "text of step i says 80 %"},
+    "eta_overall_effective": {"value": 0.75, "unit": "1", "note": "value that actually reproduces 44.0 kV, 15.2 A and Bz/B0 = 6.5 with eta_circuit = 0.9 (see erratum note)"},
+    "eta_circuit": {"value": 0.90, "unit": "1"},
+    "va_over_vt": {"value": 1.0, "unit": "1"},
+    "slater_r_prime": {"value": 2.0, "unit": "1", "note": "'about 2' (experience)"},
+    "l_a_over_lambda": {"value": 0.16, "unit": "1", "note": "book quotes La = 53 mm; 0.16 lambda = 52.4 mm"},
+    "vane_thickness": {"value": 0.012, "unit": "m"},
+    "l_th": {"value": 0.010, "unit": "m"},
+    "kappa": {"value": 401.0, "unit": "W m^-1 K^-1"},
+    "t_r": {"value": 293.0, "unit": "K"},
+    "return_fraction": {"value": 0.75, "unit": "1"},
+    "n_vanes": {"value": 14, "unit": "1", "note": "design choice: smallest N_v whose Tv < 773 K"}
+  },
+  "expected": {
+    "v_a": {"value": 44.0e3, "unit": "V", "source_precision": "3 s.f. (step i)"},
+    "i_a": {"value": 15.2, "unit": "A", "source_precision": "3 s.f. (step i)"},
+    "b_over_b0_design": {"value": 6.5, "unit": "1", "source_precision": "2 s.f. (step ii)"},
+    "vt_over_v0_design": {"value": 12.0, "unit": "1", "source_precision": "3 s.f. (step ii)"},
+    "v0": {"value": 3.7e3, "unit": "V", "source_precision": "2 s.f. (step iii); Table 15.5 ra column fits 3.715 kV"},
+    "v_cutoff": {"value": 155e3, "unit": "V", "source_precision": "3 s.f. (step iii)"},
+    "r_a_n14": {"value": 44.0e-3, "unit": "m", "source_precision": "3 s.f. (Table 15.5)"},
+    "r_c_n14": {"value": 31.3e-3, "unit": "m", "source_precision": "3 s.f. (Table 15.5)"},
+    "slater_factor": {"value": 2.0, "unit": "1", "source_precision": "'about 2'"},
+    "j_c_n14": {"value": 0.59e4, "unit": "A m^-2", "source_precision": "2 s.f. (Table 15.5: 0.59 A/cm^2)"},
+    "t_v_n14": {"value": 764.0, "unit": "K", "source_precision": "3 s.f. (Table 15.5)"},
+    "pitch": {"value": 20e-3, "unit": "m", "source_precision": "1 s.f./round (text: 'pitch calculated from (15.146) is 20 mm')"},
+    "b0": {"value": 0.019, "unit": "T", "source_precision": "2 s.f. (step v)"},
+    "b_z": {"value": 0.121, "unit": "T", "source_precision": "3 s.f. (step v; 0.121 follows from Va = VT with V0 = 3.712 kV)"},
+    "omega_c_over_omega": {"value": 3.7, "unit": "1", "source_precision": "2 s.f. (step v)"},
+    "v_threshold_pi_minus_1": {"value": 50.6e3, "unit": "V", "source_precision": "3 s.f. (step vi)"}
+  },
+  "table_15_5_reference": "literature/benchmarks/reference_data/tbl-carter-15.5.csv",
+  "rtol": {
+    "v_a": 0.005, "i_a": 0.005, "b_over_b0_design": 0.002, "vt_over_v0_design": 0.002, "v0": 0.01, "v_cutoff": 0.005,
+    "r_a_n14": 0.01, "r_c_n14": 0.01, "slater_factor": 0.0, "j_c_n14": 0.02, "t_v_n14": 0.003, "pitch": 0.03,
+    "b0": 0.03, "b_z": 0.02, "omega_c_over_omega": 0.02, "v_threshold_pi_minus_1": 0.005,
+    "table_15_5_ra": 0.01, "table_15_5_rc": 0.011, "table_15_5_jc": 0.02, "table_15_5_tv": 0.003
+  },
+  "equations": ["eq-carter-15.22", "eq-carter-15.23", "eq-carter-15.25", "eq-carter-15.40", "eq-carter-15.49", "eq-carter-15.146", "eq-carter-15.154", "eq-carter-15.155", "eq-carter-15.156"],
+  "notes": "Tolerances reflect the book's rounding (2-3 significant figures) and the unstated rounding of V0 and Ia/Pa between steps. The stated 80 % efficiency in step i does NOT reproduce 44.0 kV / 15.2 A (it gives 42.6 kV / 14.7 A); 75 % does, and 75 % = 0.90 x eta_e(Bz/B0 = 6.5) from (15.49), so the printed 80 % is treated as a misprint/inconsistency in the source."
+}

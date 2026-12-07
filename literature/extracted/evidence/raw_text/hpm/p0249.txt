@@ -1,0 +1,72 @@
+246 HIGH POWER MICROWAVES
+The I Bz
+−
+ plot in Figure 7.13 for an A6 magnetron with anode cavities shows the effect of the 
+strong microwave fields in the device. As the magnetic field increases above B*
+.
+.
+=
+(
+)
+4 9
+0 49
+kG 
+ T 
+for the given voltage and gap, the current does not drop to zero, but rather declines continuously 
+with Bz. This is not to say that the constraint B
+B
+z >
+* is irrelevant in a magnetron or CFA, but rather 
+that, during operation, current is carried by the nonequilibrium spoke structures.
+The plot of power versus Bz for the A6 shown in Figure 7.14 shows how sharply the power 
+peaks at the optimum Bz of about 0.76 T, where the output is about 900 MW. The range of operating 
+parameters for the A6 is shown against the Hull and Buneman–Hartree curves in Figure 7.15. The 
+magnetic fields approximately span the region between the Hull cutoff criterion of Equation 7.5 and 
+the Buneman–Hartree condition of Equation 7.8 for the 2π-mode, and the peak power occurs close 
+to the Buneman–Hartree condition. Computer simulations of the A6 indicate that, for the low-
+frequency π-mode, as Bz increases, the most efficient operating voltage shifts upward from the 
+Buneman–Hartree voltage.20 This is because the sheath is too narrow at the Buneman–Hartree 
+voltage and couples poorly to the microwaves; at higher voltages, the sheath becomes thicker and 
+couples more efficiently.
+40
+30
+V
+I
+20
+10
+400
+300
+200
+100
+Current I (kA)
+Voltage V (kV)
+0
+0
+2
+4
+6
+Magnetic ﬁeld Bz (kG)
+8
+10
+12
+0
+FIGURE 7.13
+Current and voltage versus Bz in the MIt a6 magnetron. (From palevsky, a. and Bekefi, G., Phys. 
+Fluids, 22, 986, 1979. With permission.)
+8
+Magnetron A6
+6
+4
+2
+0
+2
+4
+6
+Magnetic ﬁeld Bz (kG)
+8
+10
+12
+Microwave power (relative units)
+FIGURE 7.14
+Output power versus Bz in the MIt a6 magnetron. (From palevsky, a. and Bekefi, G., Phys. Fluids, 
+22, 986, 1979. With permission.)

@@ -1,0 +1,95 @@
+Magnetrons
+620
+the cut-​off curve of the magnetron diode. A scale factor for the current can be 
+defined as the current which flows in a diode when it is just not cut off [9]. We have 
+seen that this current is approximately 0.7 times the Child–​Langmuir current, where 
+the constant is a function only of the ratio r r
+a
+c provided that the emission from 
+the cathode is great enough to ensure that the current is limited by space-​charge 
+(see Section 8.5). The scale factors for power and impedance can then be defined 
+as P
+I V
+0
+0
+0
+=
+ and G
+I
+V
+0
+0
+0
+=
+. The operating point on the performance chart of a 
+tube is uniquely defined by any two of: the magnetic field; the anode voltage; and 
+the anode current. Thus, a universal performance chart can be drawn in terms of 
+dimensionless parameters. This applies to all geometrically similar magnetrons hav-
+ing the same normalised values of G
+G
+E
+0  and G
+G
+U
+0 .
+An alternative set of dimensionless parameters, which assumes geometrical simi-
+larity, is [64]
+	
+v
+V
+r
+a
+a
+s
+= η
+ω
+2
+2 ,	
+(15.143)
+	
+b
+Bz
+s
+c
+s
+=
+=
+η
+ω
+ω
+ω ,	
+(15.144)
+and
+	
+i
+I
+r
+a
+a
+s
+=
+η
+ε
+ω
+0
+3
+3 .	
+(15.145)
+15.7.2	
+Design Parameters
+The basic specification of a magnetron includes the frequency, the power output, 
+and the duty cycle. Because the current in a magnetron does not obey the 3/​2 power 
+law the concept of perveance is not useful. It is usual, instead, to use estimates of 
+the efficiency, and the DC impedance, to find initial figures for the DC current and 
+voltage. Table 15.4 shows typical values for different types of magnetron based on 
+manufacturers’ data sheets. The circuit efficiency is typically 90–​95% at frequencies 
+up to 3 GHz, falling to 70–​80% at 9 GHz, and 50–​60% at 24 GHz.
+15.7.3	
+Design Case Study
+This section illustrates the conceptual design of a 500 kW, 915 MHz, CW magne-
+tron for microwave heating described by Shibata in [66] (see Worksheet 15.4). The 
+principal steps of the design calculation below are not identical to those used by 
+Shibata but the parameters have been chosen to give very nearly the same results.
+	i)	
+Since this is an exceptionally high-​power tube we estimate, conservatively, from 
+Table 15.4 that the efficiency will be 80%. In order to keep the anode voltage as 

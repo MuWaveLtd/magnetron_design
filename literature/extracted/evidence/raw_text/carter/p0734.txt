@@ -1,0 +1,88 @@
+Emission of Electrons from Metal Surfaces
+699
+The emitted current density is given by the Fowler-​Nordheim equation in the 
+form [8]
+	
+J
+aV
+b V
+=
+−
+(
+)
+2 exp
+,	
+(18.11)
+where J is the current density in A cm−2, V is the potential difference between the 
+emitting surface and a distant anode, and a is defined by
+	
+a ≅
+×
+
+
+
+
+−
+1 5 10
+10 4
+6
+2
+.
+exp
+.
+,
+β
+φ
+φ
+	
+(18.12)
+where φ is the work function in eV, b is defined by
+	
+b ≅
+×
+6 44
+107
+3
+2
+.
+.
+φ
+β 	
+(18.13)
+β is a geometric factor which depends on the electrode configuration, such that 
+the electric field over the emitting area is E
+V
+= β . For a given material and geometry 
+the parameters a and b are constants and a plot of ln J V 2
+(
+) against 1 V (a Fowler-​
+Nordheim plot) should be a straight line. It is found that this is generally the case 
+over many orders of magnitude of current. Changes in the operating conditions 
+(temperature, residual gas composition and pressure, and the current being drawn) 
+can produce large changes in the plot. These changes are usually due to changes in 
+the surface conditions and in the shape of the emitter. They may, or may not, be 
+reversible.
+18.2.4	
+Photo-​Electric Emission
+The energy of a photon is hc λ, where λ is its wavelength and h is Planck’s constant. 
+If hc
+e
+λ
+φ
+>
+ then an electron may be ejected from the surface with kinetic energy 
+given by
+	
+1
+2
+0
+2
+m u
+hc
+e
+=
+−
+λ
+φ.	
+(18.14)
+Figure 18.4:  Cold field emission of electrons by tunnelling through the energy barrier.

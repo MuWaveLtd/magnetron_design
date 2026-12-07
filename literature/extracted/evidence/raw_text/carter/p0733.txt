@@ -1,0 +1,67 @@
+Emission and Breakdown Phenomena
+698
+where d is the diode spacing and Va is the anode voltage relative to the cathode, as 
+shown by the solid line in Figure 18.3. The work function is then reduced by
+	
+∆φ
+πε
+=
+eV
+d
+a
+4
+0
+.	
+(18.9)
+It should be noted that the change in the work function has been exaggerated in 
+Figure 18.3 for clarity. In practice the change is small. If the electric field is 1 MV m−​1, 
+for example, then ∆φ = 0 038
+.
+V. For field-​enhanced emission (18.7) becomes
+	
+ln
+ln
+.
+J
+T
+A
+kT
+e
+kT
+eV
+d
+R
+a
+2
+0
+4
+
+
+
+=
+−
++
+φ
+πε
+	
+(18.10)
+A plot of ln J( ) against Va at constant temperature gives a straight line for voltages 
+greater than those for which the emission is space-​charge limited. Extrapolation of 
+the line back to Va = 0 gives the zero field current (the saturation current) at that 
+temperature. If the measurements are repeated at different temperatures then the 
+plot of (18.7) gives the constants AR and φ [6].
+18.2.3	
+Field Emission
+When the external electric field is greater than about 5 MV mm 1
+− it is possible for 
+electrons to pass through the potential barrier by quantum mechanical tunnelling 
+without the need for the surface to be heated (see Figure 18.4) [7, 8]. The pro-
+cess of tunnelling is analogous to the attenuation of waves as they pass through a 
+short section of cut-​off waveguide. Field emission, typically, takes place at sharp 
+points, edges, and surface irregularities, where the electric field is enhanced by the 
+geometry. A special case which is important in vacuum tubes is triple point emis-
+sion. This occurs at the intersection between a metallic surface, a dielectric surface 
+and vacuum where strong enhancement of the electric field is produced by the 
+geometry [9].
+Figure 18.3:  Reduction in the effective work function by an external electric field (the 
+Schottky effect).

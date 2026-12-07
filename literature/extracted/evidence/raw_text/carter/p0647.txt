@@ -1,0 +1,125 @@
+Magnetrons
+612
+be reached by electrons starting from the cathode. The trajectories are plotted in 
+Cartesian coordinates for convenience so that motion to the right corresponds to 
+anticlockwise rotation of the spokes. Setting d
+dt
+′
+=
+θ
+0 in (15.111), substituting for 
+the radial electric field, and setting n ′ =
+θ
+π gives
+	
+e
+m
+B r
+r
+r
+r
+nV
+B r
+r
+r
+r
+r
+z b
+c
+b
+s
+z
+n
+n
+a
+n
+a
+n
+s
+4
+1
+0
+2
+2
+4
+4
+2
+⋅
+−
+
+
+
+−
++
+−
+
+
+
+−
+=
+−
+−
+ω
+0,	
+(15.124)
+which can be solved for the radius r at which n ′ =
+θ
+π. Equation (15.123) can then be 
+solved for ′
+θ2 corresponding to the limiting trajectory which is plotted as a dashed 
+line in Figure 15.34. The conduction angle is usually greater than that assumed in 
+the rigid spoke model. The anode current can be calculated for zero- and first-order 
+hubs using (15.108) and (15.102). The empirical correction made by Riyopoulos, 
+that the charge density in a zero-order hub should be approximately half of that 
+given by (15.96) in order to get agreement with experimental data, has not be used 
+here. An empirical model of the space-​charge in the spokes is described in [60, 61].
+15.6.4	
+Electron Trajectory Model
+The electron trajectories can be calculated directly by numerical integration of 
+the equations of motion (15.30) and (15.31). The trajectories are initially equally 
+spaced on the surface of the space-​charge hub with angular velocities given from 
+(15.1) and (15.4) by
+	
+d
+dt
+r
+r
+c
+c
+b
+s
+′ =
+−
+
+
+
+−
+θ
+ω
+ω
+1
+2
+1
+2
+2
+.	
+(15.125)
+The space-​charge of the spokes, and modification of the hub by the RF fields, are 
+ignored and the integration is continued until the trajectories end on either the 
+cathode or the anode. The fraction of the current returned to the cathode and the 
+limiting initial angles between which trajectories can reach the anode can be deter-
+mined directly.
+Figure  15.35 shows an example of the trajectories calculated together with 
+the RF voltage and the threshold voltage normalised to the anode voltage (see 
+Worksheet 15.3). Figure 15.36 shows a detail of the trajectories in one RF cycle, 
+plotted using Cartesian coordinates for convenience. The spoke assumed by the 
+rigid spoke model, and the spoke calculated from the guiding centre model, are 
+shown, for comparison. These calculations are for the 4J52 magnetron, at the oper-
+ating point shown in Figure 15.27. The DC and RF voltages were computed using 
+the rigid spoke model with a zero-order hub. It can be seen that the spoke calculated 
+by the guiding centre model is similar to the computed trajectories. The difference 
+is attributable to the approximations made in the derivation of the guiding centre 
+model. The phase range within which electrons can reach the anode, and the phase 
+of the tip of the spoke in the rigid spoke model, are similar to those from the guid-
+ing centre model. The principal difference is that the rigid spoke model ignores the 
+initial angular velocity of the electrons at the base of the spoke.

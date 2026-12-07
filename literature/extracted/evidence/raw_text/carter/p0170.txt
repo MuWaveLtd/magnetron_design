@@ -1,0 +1,171 @@
+Introduction
+135
+135
+electromagnetic wave having a z-​component of electric field that is non-​zero on 
+the axis. These requirements are satisfied if the structure supports a TM01 mode. 
+The z component of the electric field in the inner region must then satisfy the wave 
+equation
+	
+∇
+−
+∂
+∂
+=
+2
+2
+2
+2
+1
+0
+E
+c
+E
+t
+z
+z
+.	
+(4.1)
+In cylindrical polar coordinates this becomes
+	
+1
+1
+0
+2
+2
+2
+2
+2
+r
+r r E
+r
+E
+z
+c
+E
+t
+z
+z
+z
+∂
+∂
+∂
+∂
+
+
+
++ ∂
+∂
+−
+∂
+∂
+= 	
+(4.2)
+when azimuthal symmetry is assumed. Now let the electric field on the axis be 
+given by
+	
+E
+E
+j
+t
+z
+z =
+−
+(
+)
+0
+0
+exp
+,
+ω
+β
+	
+(4.3)
+where β
+ω
+0 =
+vp and vp is the phase velocity of the wave. Substituting for Ez in 
+(4.2) gives
+	
+1
+0
+0
+2
+2
+2
+r
+r r E
+r
+c
+E
+z
+z
+∂
+∂
+∂
+∂
+
+
+
+−
+−
+
+
+
+
+=
+β
+ω
+.	
+(4.4)
+This is a form of Bessel’s equation [3] whose solutions are modified Bessel func-
+tions. Thus the electric field within the inner region is given by
+	
+E
+E I
+r
+j
+t
+z
+z =
+(
+)
+−
+(
+)
+0
+0
+0
+0
+γ
+ω
+β
+exp
+,	
+(4.5)
+where γ
+β
+ω
+0
+0
+2
+2
+2
+=
+−
+c is a real quantity because β
+ω
+0 >
+c for a slow wave. The Bessel 
+function I0 increases rapidly as its argument increases, as shown in Figure 4.2. It is 
+therefore necessary for the electron beam to be as close as possible to the surface 
+of the slow-​wave structure to obtain a strong interaction. When the electron beam 
+is a solid cylinder which is coaxial with the structure it is usual to choose γ 0
+1
+a ≤ to 
+minimise the variation of the electric field over the cross-​sectional area of the beam. 
+It can be seen from (4.5) that Ez is non-​zero when r
+a
+=
+ and, therefore, the structure 
+in the outer region must be able to support a longitudinal electric field at its surface. 
+Figure 4.1:  Generic slow-​wave structure.

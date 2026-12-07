@@ -1,0 +1,302 @@
+Magnetrons
+576
+and
+	
+F
+e E
+dr
+dt Bz
+θ
+θ
+= −
+−
+
+
+
+,	
+(15.34)
+where the electric field, which is the superposition of the DC and RF electric fields 
+in the rotating system of coordinates, does not vary with time.
+Substituting for Fr and Fθ in (15.32) we obtain, after simplification,
+	
+−
+
+
+
++
+′
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+d
+dt
+m
+e
+dr
+dt
+r
+d
+dt
+E dr
+d
+r
+0
+2
+2
+2
+2
+θ
+t
+r
+B dr
+dt
+E r d
+dt
+d
+dt
+m
+e
+r
+s
+z
+s
++
++
+′ −
+
+
+
+
+ω
+θ
+ω
+θ
+0
+2
+2
+2
+.	
+(15.35)
+Integration during the time taken for an electron to move from the cathode to the 
+anode gives
+	
+−
+
+
+
++
+′
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+m
+e
+dr
+dt
+r
+d
+dt
+Er
+r
+r
+c
+a
+0
+2
+2
+2
+1
+2
+2
+θ
+∫
+∫
+∫
++
++
+′ −
+
+
+
+′
+′
+dr
+B
+rdr
+rE d
+m
+e
+r
+s
+z
+r
+r
+s
+c
+a
+c
+a
+ω
+θ
+ω
+θ
+θ
+θ
+0
+2
+2
+1
+2
+2
+.	
+(15.36)
+At the cathode dr dt = 0 and d
+dt
+s
+′
+= −
+θ
+ω . To find the threshold condition for 
+oscillation we assume that an electron which just reaches the anode does so with 
+near-​zero radial and tangential velocities in the rotating frame. Substituting these 
+boundary conditions into the left-​hand side of (15.36) gives
+	
+V
+B
+r
+r
+m
+e
+r
+rE d
+T
+s
+z
+a
+c
+s a
+c
+a
+=
+−
+(
+) −
++
+′
+′
+′
+∫
+1
+2
+2
+2
+2
+0
+2
+2
+ω
+ω
+θ
+θ
+θ
+θ
+,	
+(15.37)
+where
+	
+V
+E dr
+T
+r
+r
+r
+c
+a
+= −∫
+.	
+(15.38)
+In the limit of a vanishingly small RF electric field the last term in (15.37) tends to 
+zero and
+	
+V
+B
+r
+r
+m
+e
+r
+T
+s
+z
+a
+c
+s a
+=
+−
+(
+) −
+1
+2
+2
+2
+2
+0
+2
+2
+ω
+ω
+,	
+(15.39)
+where VT is the threshold (or Hartree) voltage. This is the minimum DC voltage at 
+which electrons can reach the anode under the influence of the RF field, for a given 
+magnetic field. The threshold voltage can be given a simple physical explanation [10]. 
+The first term on the right hand side of (15.39) is the voltage induced in the rotating 
+spoke, considered as a conductor. The second term is the kinetic energy in electron 
+volts of a synchronous electron which reaches the anode with zero radial velocity.
+Combining (15.39) with (15.22) and (15.23) we obtain
+	
+V
+V
+B
+B
+T
+z
+0
+0
+2
+1
+=
+−.	
+(15.40)

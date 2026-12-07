@@ -1,0 +1,80 @@
+Simple Magnetron Models
+617
+Thus the phase angle of the current relative to the voltage is given by
+	
+tan
+.
+φ
+ω
+ω
+ω
+ω
+ω
+ω
+=
+−
+
+
+
+≈
+Q
+Q
+L
+L
+0
+0
+0
+2 ∆
+	
+(15.132)
+Frequency pushing arises because the frequency must change to match the phase 
+of the RF anode current so that (15.132) is satisfied. The RF current flowing into 
+the anode comprises two components: the conduction current intercepted by the 
+anode, and the induced current from the transverse motion of the charge in the 
+spokes. Reference to Figure 15.36 shows that, at the moment when the RF voltage 
+is maximum on the vane at θ = 0, the position of the tip of the spoke is θ
+θ
+=
+s and 
+moving in the positive direction of θ. To a first approximation we may assume that 
+this is also the effective position of the spoke for calculating the induced current. 
+The power transferred to the anode by the induced current is maximum when the 
+phase of the spoke coincides with the position at which the tangential electric field 
+is retarding θ
+π
+=
+(
+)
+2n . Thus, the phase of the spoke relative to the tangential field is
+	
+φ
+θ
+π
+s
+s
+n
+=
+−2 .	
+(15.133)
+The power transferred to the anode by the conduction current is maximum when 
+the phase of the spoke coincides with the vane on which the voltage has its greatest 
+negative value θ
+π
+=
+(
+)
+n . Hence the phase of the conduction current is
+	
+φ
+θ
+π
+c
+s
+n
+=
+−.	
+(15.134)
+Comparing (15.134) with (15.133) we see that the conduction current lags the 
+induced current by 90°. Thus the currents can be represented by the phasor 
+Figure 15.38:  Calculated Rieke diagram of the 4J50 magnetron for comparison with 
+Figure 15.29.

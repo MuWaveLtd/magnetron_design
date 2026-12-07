@@ -1,0 +1,144 @@
+External Coupling to Cavities
+125
+125
+convenient to consider the case in which power is transferred from the cavity to the 
+waveguide through the aperture. In the case of the TM010 mode in the cavity shown 
+in Figure 3.22 the only non-​zero field component at the iris is the magnetic field 
+parallel to the broad wall of the waveguide. The magnetic dipole moment is then
+	
+M
+H
+m
+= α
+1,	
+(3.96)
+where H1 is the tangential magnetic field of the cavity at the centre of the aperture 
+and αm is the magnetic polarisability of the aperture that depends only upon its 
+shape and size. Since the hole has been assumed to be small the polarisability can 
+be determined by quasi-​static analysis. Analytical expressions for αm are available 
+for circular and elliptical apertures [30], and graphs for apertures of other shapes 
+have been found experimentally [31]. The amplitude of the transverse magnetic 
+field induced in the waveguide is given by
+	
+H
+ab
+H
+g
+m
+0
+1
+2
+=
+β α
+	
+(3.97)
+if the coupling hole is aligned with the centre of the waveguide [30]. The amplitude 
+of the voltage between the centres of the broad walls of the waveguide is
+	
+V
+E b
+Z H b
+w
+g
+w
+0
+0
+0
+=
+= β
+β
+	
+(3.98)
+from (2.38) where β
+ω
+w
+c
+=
+ and Zw =
+µ
+ε
+0
+0 . Now the coupling factor can be 
+written
+	
+K
+P
+P
+V
+Z P
+E
+L
+g
+L
+=
+=
+0
+2
+2
+,	
+(3.99)
+where PE and PL are the powers dissipated in the external resistance and in the cav-
+ity walls. Then, substituting from (3.97) and (3.98) we obtain
+	
+K
+Z
+Z
+a
+H
+P
+g
+w
+w
+m
+L
+=
+
+
+
+(
+)
+2
+2
+1
+2
+β
+α
+.	
+(3.100)
+Since we are working in terms of power and voltage the appropriate waveguide 
+impedance is ZPV given by
+	
+Z
+b
+a
+Z
+PV
+w
+g
+w
+=
+⋅
+2
+β
+β
+	
+(3.101)
+so that
+	
+K
+ab
+H Z
+P
+g
+w
+w
+L
+m
+=
+⋅
+β β
+α
+1
+2
+2 .	
+(3.102)

@@ -1,0 +1,52 @@
+7
+relativistic Magnetrons 
+and MILOs
+7.1 INTRODUCTION
+Crossed-field devices generate microwave energy by tapping the kinetic energy of  electrons 
+ drifting perpendicularly to electric and magnetic fields that are oriented at right angles to one 
+another (hence the term crossed-field). This arrangement prevents breakdown of the  anode-cathode 
+(A-K) gap, confines the electrons within an interaction region, and aligns the electron velocities 
+with the electromagnetic waves. These devices include the relativistic magnetron, a high-voltage, 
+high-current version of the well-known conventional magnetron; the magnetically insulated line 
+oscillator (MILO), a linear magnetron variant that was invented to take advantage of the very 
+high current capacity of modern pulsed power systems; the crossed-field amplifier (CFA), an 
+amplifying, rather than oscillating, near cousin of the magnetron that has been explored, but not 
+exploited, as a high power source; and the recent entry of the recirculating planar magnetron 
+(RPM).1
+The relativistic magnetron, along with the backward wave oscillator (BWO) and related 
+devices of Chapter 8, is one of the most mature of all high power sources. Its operational mecha-
+nism is robust; it is the most compact HPM source; and it has been operated in the frequency 
+range from just below 1 to about 10 GHz. Its operation is complex and is best understood through 
+virtual prototyping studies (see Chapter 5). Over the years, a number of research teams have 
+explored the full range of operational parameters: single-source output in excess of 4 GW; mul-
+tisource output in a phase-locked configuration of 7 GW total output; repetitive, near-GW peak 
+powers at pulse repetition rates up to 1 kHz; and long-pulse operation with an energy per pulse 
+of about 1200 J. The magnetron is the most tunable HPM source, with a 30% tunable range by 
+mechanical means, and can be tuned while firing repetitively. Theoretically, the basic design 
+process has been understood since the 1940s, but modern virtual prototyping has speeded up 
+the process by which major design changes are incorporated, and systems analysis has clarified 
+the major issues involved in understanding the upper limits of achievable repetition rates and 
+energies per pulse. Practically, the major issues of fielding a magnetron-based system have been 
+addressed in the ORION facility, a transportable outdoor microwave effects test system built in 
+1995 (see Chapter 5).
+Recent advances in the relativistic magnetron have been led by novel cathode topologies,2 the 
+resurgence of the relativistic magnetron with diffraction output (MDO),3 developments in end-cap 
+design,4 and a permanent magnet variant.5
+The MILO has two major attractions. First, its generally low impedance—on the order or 10 Ω, 
+about a tenth of that for a relativistic magnetron—allows for better coupling to compact, low-voltage 
+power sources such as explosive generators. Second, it uses the current flow in a MITL to provide 
+the necessary self-magnetic field, so that no external magnet is required. Powers of 2 GW with pulse 
+energies of about 1 kJ have been obtained, and repetition rates were as high as 100 Hz, with most 
+results obtained in L-band. The drawbacks of this source are its lack of maturity, particularly rela-
+tive to the relativistic magnetron; its lower  efficiencies* of about 10%, due in part to challenges in 
+extracting the output; and its lack of tunability, although dual frequency variants of the MILO have 
+recently appeared (see Chapter 4). Nevertheless, commercial versions have been offered in the 
+United Kingdom.
+*  the true comparison 
+of efficiency, however, 
+should take into 
+account the electrical 
+power demand of both 
+the magnetron itself 
+and its field coil, if it is 
+an electromagnet.

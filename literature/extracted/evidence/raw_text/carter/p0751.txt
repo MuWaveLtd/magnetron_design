@@ -1,0 +1,25 @@
+Emission and Breakdown Phenomena
+716
+gas pressure and the separation of the electrodes. This result is known as Paschen’s 
+Law. Figure 18.14 shows measured Paschen curves for air, nitrogen N2
+(
+) and sul-
+phur hexafluoride SF6
+(
+) for plane electrodes [82]. The results for plane electrodes 
+are a useful guide to other cases, if the field enhancement factor is not too great. For 
+example, the curve for air in Figure 18.14 gives a breakdown voltage of 30 kV for 
+a 1 cm gap at standard pressure (100 kPa). This is close to that commonly quoted 
+for breakdown between spheres in dry air. The breakdown voltage of air is reduced 
+by humidity, and by the presence of dust particles, and it is good practice to use 
+a safety factor of three for design purposes. The DC breakdown voltage may be 
+used as an estimate of the RF breakdown voltage to calculate the maximum power 
+which can be passed down coaxial lines and waveguides (see Section 2.3).
+For typical electrode spacings the minimum of the Paschen curve normally 
+occurs well below atmospheric pressure. In the region of the minimum the break-
+down voltage is particularly affected by the material of the electrodes. To the right 
+of the minimum the breakdown voltage of a fixed gap increases with pressure. This 
+Figure 18.13:  Current –​ voltage characteristics of the Townsend discharge 
+(copyright 1941, Dover Publications, reproduced, with permission, from [78]).
+Figure 18.14:  The Paschen curves for air, nitrogen (N2) and sulphur hexafluoride (SF6) 
+(copyright 1982, IEEE, reproduced, with permission, from [82]).

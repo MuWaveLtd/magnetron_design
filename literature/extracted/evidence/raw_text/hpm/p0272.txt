@@ -1,0 +1,61 @@
+7 Relativistic Magnetrons and MILOs 269
+Observation of current loss in the choke section led to the most important change: moving the left end 
+of the cathode taper in Figure 7.34 to the right until it was located under the transition from the choke 
+section to the MILO section. This improvement, in combination with three others made at the out-
+set, resulted in an increase in power to almost 2 GW and in pulse length to about 175 ns, which was 
+the length of the available power pulse, after factoring in the turn-on time of the device. However, 
+experiments with the improved device showed that the pulse length and power were not acceptably 
+repeatable, and further computer simulation of the improved design with a shorter cathode showed 
+that the problem was breakdown on the quarter-wavelength supporting stubs for the extractor and 
+loss at the MILO end of the extractor. Further simulations pointed to a new design for the extractor 
+supports and the velvet–metallic interface at the ends of the cathode; a shortening of the length of the 
+cathode within the MITL load region to the minimum necessary to support the magnetic insulation 
+current; a decrease in the inner diameter of the coaxial extractor to 19.30 cm; and an increase in the 
+gap between the last MILO vane and the entrance to the coaxial region. In the absence of experiment, 
+simulations pointed to a further power increase of 3.2 GW.
+Subsequent increase of the pulsed power duration from 300 to 600 ns revealed new issues in 
+the generation of long pulses. Microwave emission would interrupt during the longer pulse, and 
+then turn back on. Using a mix of experimental data and simulation, the problem was traced to a 
+loss of insulation near the transition between the choke and MILO regions, even when the current 
+exceeded the magnetic insulation threshold.81,82 The magnetic insulation current is defined for uni-
+polar electron flow, however, and simulations showed that the formation of anode plasma allowed 
+the observed loss of insulation. The suggested fix was to shape the end of the cathode near the 
+affected region to reduce the electric fields and electron flow there, thus reducing anode plasma 
+formation.80
+The other major thrust for MILO development has been motivated by a desire to address two 
+fundamental MILO shortcomings: the energy lost to establishing the insulation current and the 
+difficulty in extracting energy from the device when it operates in the π-mode with an axial group 
+velocity that vanishes. In the first attempt to address this latter problem, a two-section device was 
+designed, with an upstream section running in the π-mode, establishing the frequency and bunching 
+the electrons appropriately, while the downstream section was an amplifier running in the π/2-mode 
+with a positive group velocity.83 Unfortunately, the improvements with this design were modest, 
+first because the group velocity even for the π/2-mode was still rather small, and second because 
+the downstream π/2-mode section was prone to break into oscillation at the somewhat different 
+frequency of its own π-mode. The proposed improvement was the tapered MILO of Figure 7.36.84
+The tapered MILO in the figure features an upstream three-cavity driver section that runs in its 
+π-mode to bunch the electron flow and establish the operating frequency. In the reference, though, 
+it was emphasized that the driver section is not just a prebuncher for the downstream tapered sec-
+tions, since there is considerable additional electron emission from these sections. The group veloc-
+ity in the gentle and sharp taper sections is increasing to propagate more microwave energy out 
+of the device, without increasing the group velocity so quickly that the coupling between the 
+drifting electrons and the structure is compromised. Placing the load diode within the device 
+itself makes it possible to extract additional energy from the electron flow; tapping the energetic 
+electron jets downstream of the gap contributes significantly to the output microwave power. 
+Generator
+Driver
+section
+Gentle
+taper
+Sharp
+taper
+Coaxial
+output
+Antenna
+Inductive
+surface
+Anode
+Cathode
+FIGURE 7.36
+tapered MILO. the central anode in this coaxial cylindrical geometry would be attached to 
+the outer conductor by inductive posts. (From eastwood, J.W. et al., IEEE Trans. Plasma Sci., 26, 
+698, 1998. With permission.)

@@ -1,0 +1,56 @@
+Magnets
+742
+density in the air gap and, hence, the reluctance of the gap. A second difficulty in 
+calculating the flux in the air gap is that some of the flux simply takes a short cut 
+such as A-​A´ and never reaches the gap at all. This flux is known as leakage flux. 
+It exists because, although iron conducts flux better than air, the air is a poor mag-
+netic insulator. If we wish to pursue the analogy with electric circuits it is neces-
+sary to think of the material surrounding the conductor as being a poor conductor 
+rather than an insulator. Fortunately, in most cases, a very crude estimate of the 
+leakage flux is adequate to provide a satisfactory value for the flux in the air gap. 
+The flux leakage can be minimised by placing the source of the magneto-​motive 
+force as close to the air gap as possible. Thus, the magnetising coil can be replaced 
+by a pair of coils close to the air gap, as shown in Figure 19.5(b). It can be seen 
+that the leakage flux is then greatly reduced. Estimates of the fringing and leak-
+age fluxes can be made using formulae to be found in the literature [7–​9] (see also 
+Section 19.7.1). These methods are only suitable for the creating an initial design 
+and computational magnetics software must be used to obtain accurate results [10]. 
+Figure 19.5 and similar images in this chapter were produced using Gemini 1.2 [11].
+19.3.1	
+Circuits Including Permanent Magnets
+We have already noted that hard magnetic materials can be magnetised so that they 
+produce a substantial magnetic flux even when the magnetising field is removed. 
+These materials are used for making permanent magnets which are used especially 
+in magnetrons, CFAs, and PPM focused TWTs. Figure 19.6 shows a portion of a 
+typical B–​H plot for a permanent magnet material. This curve, which is the part of 
+the hysteresis loop lying in the second quadrant, is known as the demagnetisation 
+curve of the material.
+Suppose that the circuit shown in Figure 19.5 is made of this material and mag-
+netised to saturation by passing a current through the coil when the air gap is 
+bridged by a piece of soft iron. When the current in the coil is reduced to zero the 
+working point will be at P in Figure 19.6. If the soft iron is removed from the gap, I 
+is set to zero in (19.22), and fringing and leakage fluxes are neglected, we have
+	
+B
+L
+g
+H
+i
+i
+= −
+
+
+
+µ0
+.	
+(19.24)
+This load line passes through the origin and has negative slope. It is plotted in 
+Figure 19.6 as the line OQ. The effect of opening the gap is therefore to demagnet-
+ise the magnet to some extent. For this reason it is common to speak of the demag-
+netising field of the air gap.
+If the piece of soft iron is reinserted in the air gap, the operating point of the 
+magnet moves along a minor loop (or recoil line) to the point P’. In this state the 
+magnet is largely immune to the effects of external fields. For this reason it is usual 
+to store a permanent magnet with the air gaps bridged by a piece of soft iron which 
+is known as a ‘keeper’. If the keeper is absent, and the magnet is exposed to an 
+external demagnetising field, then the working point might move to R. When the 

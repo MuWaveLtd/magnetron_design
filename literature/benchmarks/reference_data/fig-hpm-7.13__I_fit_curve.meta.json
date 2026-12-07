@@ -1,0 +1,33 @@
+{
+  "figure_id": "fig-hpm-7.13",
+  "curve_id": "I_fit_curve",
+  "panel": "single",
+  "method": "vector-extracted",
+  "x": {
+    "quantity": "axial magnetic field Bz",
+    "unit": "kG",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "current",
+    "unit": "kA",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "x=279.64 pt -> 0 kG, 448.71 pt -> 12 kG",
+    "y_left": "y=216.66 pt -> 0 kA, 73.15 pt -> 40 kA",
+    "y_right": "y=216.66 pt -> 0 kV, 73.15 pt -> 400 kV"
+  },
+  "fixed_parameters": {
+    "device": "MIT A6",
+    "N": 6,
+    "r_c_cm": 1.58,
+    "r_a_cm": 2.11
+  },
+  "estimated_uncertainty": {
+    "x": "~0.02 kG",
+    "y": "~0.1 kA / ~1 kV (marker size 2 pt = 0.56 kA)"
+  },
+  "derived_from_equation": null,
+  "notes": "Pixel data of the author's plotted curve; smooth curve through the current data (single cubic Bezier sampled at 40 points)"
+}

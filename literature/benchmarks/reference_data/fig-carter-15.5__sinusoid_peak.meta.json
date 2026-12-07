@@ -1,0 +1,31 @@
+{
+  "figure_id": "fig-carter-15.5",
+  "curve_id": "sinusoid_peak",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "x/p",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "V/Vg",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "gridlines x/p=0,2,4,6 at pixel columns 147.5,591.5,1038.5,1484.5",
+    "y": "gridlines V/Vg=+-1,+-0.5,0 at pixel rows 5.5,129.5,252,375.5,498",
+    "image": "PDF p606 (printed 571) embedded raster 1508x618"
+  },
+  "fixed_parameters": {
+    "p_over_w": 2,
+    "note": "w/p = 0.5 deduced from the flat-top width 0.53 of the piecewise wave"
+  },
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.01
+  },
+  "derived_from_equation": null,
+  "notes": "Only the part of the thin sinusoid that rises above the +0.5 flat of the piecewise-linear wave (near its crests at x/p=2,4) is separable from the thick curve."
+}

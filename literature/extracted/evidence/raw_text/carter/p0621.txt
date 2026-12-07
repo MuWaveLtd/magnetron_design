@@ -1,0 +1,67 @@
+Magnetrons
+586
+To find a lower bound we assume that the flux lines between the anode and the 
+cathode are confined to wedge-​shaped volumes which terminate on the tips of the 
+vanes so that
+	
+C
+L
+r r
+t
+r
+L
+a
+a
+c
+a
+=
+(
+)
+⋅
+ε0
+ln
+.	
+(15.67)
+Finally C0 is taken to be the geometric mean of these two bounds so that
+	
+C
+C C
+L
+U
+0 =
+.	
+(15.68)
+Note that this calculation assumes that the cathode is a cylinder. In continuous 
+wave magnetrons the cathode commonly takes the form of a helical wire and the 
+capacitance calculated from (15.68) would need to be reduced to allow for this. We 
+have seen that the dispersion diagram is not strongly dependent on C0 for typical 
+values so this estimate is sufficiently accurate for our purposes. Further informa-
+tion about the calculation of equivalent circuit parameters for resonators of other 
+shapes and about the effects of the fringing fields at the ends of the anode can be 
+found in [14].
+The simple anode structure which has been discussed in this section suffers from 
+the disadvantage that the mode frequencies are too close together to ensure that the 
+π-​mode alone is excited, without contamination from the adjacent modes. It is evi-
+dent that the problem gets more difficult as the number of resonators in the anode 
+is increased. A variety of solutions to this problem have been found in which the 
+properties of the anode are modified by changes in its design. These are discussed 
+in the sections which follow. In addition it has been found that the introduction of 
+Nv 2-​fold azimuthal periodicity into the magnetic field, the properties of the cath-
+ode, or the shape of the anode, can help to ensure that the oscillations start in the 
+π-​mode [18–​21].
+The output from a conventional cavity magnetron is generally made through a 
+slot in the outer wall of one of the resonators or by connecting the inner conductor 
+of a coaxial line to one, or more, of the vanes [3, 14]. In either case the coupling 
+is made into a rectangular waveguide through a vacuum window. Although the 
+magnetron is a fixed-​frequency oscillator, it is possible to vary the frequency over 
+a limited range by including metallic tuning elements that can be moved relative 
+to the anode block. Metal bellows are used to take the motion through the vac-
+uum envelope. The tuning elements can perturb the capacitance, the inductance, 
+or both, of the resonant cavities. Pins inserted near the tips of the vanes alter the 
+cavity capacitance, while those inserted near the outer edge of the cavity alter the 
+inductance [3, 22–​24]. The frequency can be changed by up to 10% by a mechani-
+cal tuner and various methods have been used to vary the frequency from pulse to 
+pulse [3]. Electronic tuning which can vary the frequency by a few percent can be 
+achieved using ferrites, diode switches or multipactor discharges [3, 25]. A greater 
+tuning range can be achieved by coupling the anode to a high Q external cavity as 
+described in Section 15.3.3.

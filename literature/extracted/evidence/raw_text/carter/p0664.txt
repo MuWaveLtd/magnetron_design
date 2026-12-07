@@ -1,0 +1,34 @@
+16	 Crossed-​Field Amplifiers
+16.1	
+Introduction
+Broad-​band crossed-​field amplifiers (CFAs), based on electron flow in crossed 
+fields, are analogous to travelling-​wave tubes. In essence, a CFA is a magnetron in 
+which the slow-​wave structure is not a closed loop but has been broken so that the 
+two ends can be connected to external waveguides. CFAs share with the magnetron 
+the advantages of small size, low weight, and high efficiency. However they have 
+the disadvantages of low gain, high noise levels and non-​linearity compared with 
+TWTs. The applications of CFAs are mainly in military radar systems. For this rea-
+son the available literature is sparse.
+In theory many possible types of crossed-​field tube exist, but not all of these have 
+been found to be practical devices. The different types can be classified by consid-
+ering the options for the tube geometry and for the type of beam and slow-​wave 
+structure used. The slow-​wave structure fulfils the same role as the anode in a mag-
+netron1. The geometry may be either linear or circular, and the electron beam may 
+be emitted from the whole area of the cathode, as in a magnetron, or injected from 
+an electron gun (see Figure 8.1). Cylindrical geometry has the advantage of com-
+pactness and better use of the permanent magnet material. Planar geometry offers 
+the possibility of greater interaction length and gain, but it has only been used in 
+experimental tubes [1–​4]. Figure 16.1 shows the arrangements of circular emitting 
+cathode, and injected beam, CFAs.
+The slow-​wave structure, like that in a TWT, can have either forward-​wave or 
+backward-​wave characteristics, as shown in Figure  16.2. With a forward-​wave 
+structure the interaction takes place instantaneously over a band of frequencies. 
+With a backward-​wave structure the interaction is narrow band, and can be tuned 
+over a range of frequencies by changing the electron drift velocity. It should be 
+noted that the drift velocity corresponds to the voltage on the surface of the elec-
+tron hub, which is normally around an order of magnitude less than the anode 
+voltage. Because the slow-​wave structure is periodic it has forward and backward-​
+wave characteristics in successive Brillouin zones. Thus, the same tube can be 
+operated as either a forward-​wave or a backward-​wave amplifier by changing the 
+anode voltage, and the magnetic field, to achieve synchronism with the appropriate 
+1	 In the older literature the cathode and the slow-​wave structure are called the sole, and the line, respectively.

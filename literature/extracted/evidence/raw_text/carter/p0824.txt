@@ -1,0 +1,34 @@
+Appendix: Mathcad Worksheets
+Available online at www.cambridge.org/9780521198622
+WS 1.1 Coupled Modes
+WS 1.2 Modulation
+WS 1.3 Linearity
+WS 2.1 Ridged Waveguides
+WS 2.2 Waveguide Capacitive Iris
+WS 2.3 Waveguide Inductive Iris
+WS 3.1 Resonant Circuits
+WS 3.2 Cavity Resonators
+WS 3.3 Re-​entrant with Beam Hole
+WS 3.4 Fujisawa’s model
+WS 3.5 Gap Field
+WS 3.6 Iris-​Coupled Cavity
+WS 4.1 Capacitance of a Planar Grid
+WS 4.2 Meander Line
+WS 4.3 Sheath Helix
+WS 4.4 Capacitance of a Cylindrical Grid
+WS 4.5 Tape Helix Model
+WS 4.6 Ring-​Bar Structure
+WS 4.7 Folded Waveguide
+WS 4.8 Space-​Harmonic Structure
+WS 5.1 Planar Diode
+WS 5.2 Cylindrical Diode, Relativistic Effects
+WS 5.3 Spherical Diode, Relativistic Effects
+WS 5.4 Planar Diode with Initial Velocity
+WS 6.1 Electrostatic Triode with Island Formation
+WS 6.2 Effective Diode Spacing
+WS 6.3 Tetrode Fields
+WS 7.1 Calculation of Beam Parameters
+WS 7.2 Solenoid Focusing
+WS 7.3 Beam Spreading Curves
+WS 7.4 PPM Focusing (Mean Radius)
+WS 7.5 Periodic Electrostatic Focusing

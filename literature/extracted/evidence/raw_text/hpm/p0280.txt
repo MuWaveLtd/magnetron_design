@@ -1,0 +1,51 @@
+7 Relativistic Magnetrons and MILOs 277
+ 51. Fuks, M.I. et al., Mode conversion in a magnetron with axial extraction of  radiation, 
+IEEE Trans. Plasma Sci., 34, 620, 2006.
+ 52. Close, r.a., palevsky, a., and Bekefi, G., radiation measurements from an inverted 
+relativistic magnetron, J. Appl. Phys., 54, 7, 1983.
+ 53. Smith, r.r. et  al., Direct experimental observation of π-mode operation in a 
+ relativistic magnetron, IEEE Trans. Plasma Sci., 16, 234, 1988.
+ 54. Spang, S.t. et  al., relativistic magnetron repetitively pulsed portable hpM 
+ transmitter, IEEE Trans. Plasma Sci., 18, 586, 1990.
+ 55. Levine, J.S., harteneck, B.D., and price, h.D., Frequency agile relativistic 
+ magnetrons, Proc. SPIE, 2557, 74, 1995.
+ 56. arter, W. and eastwood, J.W., Improving the performance of relativistic mag-
+netrons, in Digest of Technical Papers: International Workshop on High-Power 
+Microwave Generation and Pulse Shortening, Defence evaluation and research 
+agency, Malvern, 1997, p. 283.
+ 57. Fan, Y.-W. et  al., a tunable magnetically insulated transmission line oscillator, 
+Chin. Phys. B, 24, 035203, 2015.
+ 58. Li, W. et al., Frequency agile characteristics of a dielectric filled relativistic magne-
+tron with diffraction output, Appl. Phys. Lett., 101, 223506, 2012.
+ 59. phelps, D.a. et  al., Observations of a repeatable rep-rate IreB-hpM tube, in 
+Proceedings of the 7th International Conference on High-Power Particle Beams, 
+1988, p. 1347.
+ 60. Vasil’yev, V.V. et al., relativistic magnetron operating in the mode of a train of 
+pulses, Sov. Tech. Phys. Lett., 13, 762, 1987.
+ 61. ashby, S. et al., high peak and average power with an L-band relativistic magne-
+tron on CLIa, IEEE Trans. Plasma Sci., 20, 344, 1992.
+ 62. Chen, S.C., Bekefi, G., and temkin, r., Injection locking of a long-pulse relativistic 
+magnetron, Proc. SPIE, 1407, 67, 1991.
+ 63. Chen, S.C., Growth and frequency pushing effects on relativistic magnetron 
+phase-locking, IEEE Trans. Plasma Sci., 18, 570, 1990.
+ 64. Benford, J. et al., phase locking of relativistic magnetrons, Phys. Rev. Lett., 62, 
+969, 1989.
+ 65. Woo, W. et al., phase locking of high power microwave oscillators, J. Appl. Phys., 
+65, 861, 1989.
+ 66. Levine, J., aiello, N., and Benford, J., Design of a compact phase-locked module 
+of relativistic magnetrons, Proc. SPIE, 1226, 60, 1990.
+ 
+  
+Levine, J. et al., Operational characteristics of a phase-locked module of rela-
+tivistic magnetrons, Proc. SPIE, 1407, 74, 1991.
+ 67. Fuks, M. and Schamiloglu, e., rapid start of oscillations in a magnetron with a 
+“transparent” cathode, Phys. Rev. Lett., 96, 205101, 2005.
+ 68. Fuks, M. and Schamiloglu, e., Magnetron with virtual cathode, in Abstracts for 
+IEEE International Plasma Science Conference Record, Ieee, San Francisco, Ca, 
+2013.
+ 69. Fuks, M. and Schamiloglu, e., high efficiency relativistic magnetron with diffrac-
+tion output operating with a virtual cathode, in Abstracts for IEEE International 
+Plasma Science Conference Record, Ieee, Belek, antalya, turkey, 2015.
+ 70. Black, W.M. et al., a hybrid inverted coaxial magnetron to generate gigawatts of 
+pulsed microwave power, in Technical Digest, 1979 International Electron Devices 
+Meeting, Washington, DC, 1979, p. 175.

@@ -1,0 +1,88 @@
+Overview
+36
+36
+In this case there are five parameters and three independent dimensions: M
+[
+], V
+[ ] 
+and LT 1
+−
+[
+] so that the problem is completely described by the two dimensionless 
+groups which have been formed. Note that in this case the dimensions L
+[ ] and T
+[ ] 
+do not occur separately so that the number of independent dimensions is reduced 
+by one. It follows that we can write
+	
+Π
+Ψ Π
+1
+2
+=
+(
+),	
+(1.66)
+where Ψ is an unknown function which can be determined empirically, even if its 
+form cannot be found by mathematical analysis. The value of the reduction of the 
+description of a problem to the form in (1.63) is greater than just that of scaling. If 
+the form of the function Ψ is known, even over a limited range of variation of the 
+variables then it can be used to explore the effects of design choices on Π1. In cases 
+where geometrical similarity is not maintained then one, or more, of the ratios r are 
+added as dimensionless variables. Examples of the application of this method to 
+particular problems in tube design are given later in this book.
+1.7.2	
+Modelling
+The trend in tube design is towards achieving near-​ideal RF performance coupled 
+with high reliability and low cost of ownership. For this reason, the design of a state-​
+of-​the-​art vacuum tube is a complex business which involves considerable use of 
+computer simulations to achieve right-​first-​time design [55, 56]. The advanced com-
+puter codes used for detailed design can take many hours to run, even on the most 
+powerful computers available. They are invaluable tools for accurate modelling, but 
+are not well-​suited to the conceptual design stage which is the focus of this book. For 
+that, the engineers must have a sound understanding of the theory of vacuum tubes, 
+together with simple computer models which can be used for rapid design iterations.
+Table 1.8:  Examples of the formation of dimensionless groups
+Variable
+Normalising quantity
+Dimensionless 
+group
+Dimension (d)
+Wavelength  λ( )
+Propagation constant β( )
+d
+λ or βd
+Velocity (u)
+Velocity of light (c)
+Phase velocity vp
+( )
+u
+c or u
+vp
+Voltage (V)
+Rest energy of the electron in eV V
+m c
+e
+0
+0
+2
+=
+(
+)
+eV
+m c
+0
+2
+Electron plasma frequency  ω p
+(
+)
+Electron cyclotron frequency ωc
+(
+)
+Frequency ω
+( )
+ω
+ω
+p and ω
+ω
+c

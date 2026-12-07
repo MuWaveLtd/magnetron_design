@@ -1,0 +1,186 @@
+Thermionic Diodes
+210
+210
+where
+	
+k
+I
+cVR
+2
+0
+4
+=
+−
+πε
+.	
+(5.82)
+Equation (5.81) can be integrated by numerical methods with the initial conditions 
+U = 0 and dU dR = 0 when R = 1.
+A power series solution for the non-​relativistic case can be found by setting
+	
+γ = lnR	
+(5.83)
+and assuming that the current obeys the 3/​2 power law so that (in SI units)
+	
+I
+e m
+V
+=
+(
+) ⋅
+16
+2
+9
+0
+0
+3
+2
+2
+πε
+α ,	
+(5.84)
+where α is a function of R [13]. The following series expansion for α was found:
+	
+α
+γ
+γ
+γ
+γ
+γ
+γ
+=
+−
++
+−
++
+−
++
+0 3
+0 075
+0 0143182
+0 0021609
+0 00026791
+2
+3
+4
+5
+6
+.
+.
+.
+.
+.
+
+(5.85)
+Equation (5.84) can be written like (5.75) as
+	
+U
+a
+=
+α
+4
+3 ,	
+(5.86)
+where
+	
+a
+k
+3
+2
+2
+81
+32
+=
+.	
+(5.87)
+Comparison between (5.86) and the results of direct integration shows excellent 
+agreement when 0 2
+5
+. <
+<
+R
+ (see Worksheet 5.3). For values of R outside this range 
+Langmuir used direct integration.
+Acton [8] obtained power series solutions in a similar manner. For the 
+non-​relativistic case
+	
+U
+a
+=
+−
++
++
+
+
+
+
+γ
+γ
+γ
+4
+3
+2
+1
+2
+5
+3
+25
+.	
+(5.88)
+And, for the relativistic case when U < 2
+	
+U
+a
+a
+=
+−
++
+×
++
+
+
+
++
+−
++
+×
++
+
+
+
+
+γ
+γ
+γ
+γ
+γ
+4
+3
+2
+2
+8
+3
+1
+2
+5
+417
+25 144
+1
+14
+5
+7
+72
+
+.	
+(5.89)
+Here the first term on the right-​hand side is similar, but not identical, to that in 
+equation (5.88) so it appears that it is not permissible to regard the second term 
+as a relativistic correction. These series do not contain enough terms to give good 
+accuracy outside the range 0 5
+2
+. <
+<
+R
+.
+Figure 5.10 shows, as an example, comparisons between the relativistic and non-​
+relativistic solutions when a = 1 with the anode outside, and inside, the cathode. As 

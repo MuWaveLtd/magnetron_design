@@ -1,0 +1,147 @@
+Resonators
+110
+10
+the TMmn0 modes are the zeroes of J
+a
+m
+C
+β(
+). The electric field of these modes is 
+weak close to the axis and therefore they do not interact strongly with an electron 
+beam located there. Other higher-order modes (TMmnp and TEmnp with p ≥1) exist 
+in which E has components other than Ez but these modes are not usually excited. 
+However, because a modulated electron beam has currents which are harmonics 
+of the signal frequency it is necessary to check that the cavities do not have higher-
+order resonances at these frequencies.
+3.4	
+Rectangular Cavity Resonators
+A rectangular cavity resonator can be developed from a rectangular waveguide as 
+shown in Figure 3.13. The lowest TM mode in a rectangular waveguide is the TM11 
+mode shown in Figure 2.6. The z component of the electric field of the TM110 res-
+onance of the cavity is
+	
+E
+E
+x
+a
+y
+b
+j t
+z =
+
+
+
+
+
+
+
+
+(
+)
+0 sin
+sin
+exp
+.
+π
+π
+ω
+	
+(3.57)
+Substituting this expression in (2.36) we obtain
+	
+β
+π
+π
+C
+a
+b
+2
+2
+2
+= 
+
+
++ 
+
+
+.	
+(3.58)
+The components of the magnetic field in an empty waveguide are found from 
+(2.20) to be
+	
+H
+j
+a
+a
+b
+E
+x
+a
+y
+b
+j t
+x =
++
+
+
+
+
+
+
+
+
+(
+)
+ε
+µ
+π
+π
+ω
+0
+0
+2
+2
+0 sin
+cos
+exp
+	
+(3.59)
+	
+H
+j
+b
+a
+b
+E
+x
+a
+y
+b
+j t
+y = −
++
+
+
+
+
+
+
+
+
+(
+)
+ε
+µ
+π
+π
+ω
+0
+0
+2
+2
+0 cos
+sin
+exp
+.	
+(3.60)
+Figure 3.13:  Arrangement of a rectangular cavity resonator.

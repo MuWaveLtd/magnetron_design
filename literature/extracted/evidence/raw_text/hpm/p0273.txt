@@ -1,0 +1,91 @@
+270 HIGH POWER MICROWAVES
+Computer simulations and experiments indicate power levels in excess of 1 GW at efficiencies of 
+4%–5%, although simulations also point to possible efficiencies well in excess of 10%.
+The advantage of the MILO is its ability to operate at low impedance, so that high power can be 
+achieved at relatively low voltage, particularly in large systems with anode and cathode radii that are 
+close in value (a and b in the geometric factor G of Equation 7.34). MILOs thus couple effectively 
+to low-impedance pulsed power drivers such as waterlines or explosive flux compression genera-
+tors. Clark and coworkers at Sandia National Laboratories have operated MILOs at 0.72, 1.4, and 
+2.6 GHz.85 Power levels in excess of a gigawatt and pulse lengths of hundreds of nanoseconds have 
+been achieved. Breakdown and plasma generation leading to bipolar current loss from the SWSs, as 
+well as cathode jetting, have limited the pulse lengths. System design and construction are simpli-
+fied by the fact that no external magnetic field coils are required.
+The fundamental limitation of MILOs is their low efficiency, which can be traced to two factors. 
+One is intrinsic to the system: the current that provides the insulating magnetic field is generated at 
+high voltages, essentially equal to the operating voltage of the device. Thus, the penalty one pays 
+for design simplicity in not having to provide separate magnetic field coils is the power required to 
+generate the field with a high-voltage, high-current diode, since magnetic field is proportional to cur-
+rent, while power is equal to the product of current and voltage. The second factor contributing to 
+low efficiency is the rather poor extraction efficiency for these devices. In part, this traces to the dif-
+ficulty of axially extracting power from a device that tends to operate in the π-mode, where the group 
+velocity vanishes. Radial extraction has been tried, but the results have been disappointing to date.
+MILO conversion efficiency can be written as86
+ 
+ηc
+cr
+t
+I
+I
+=
+−(
+)
+
+×
+0 32 1
+100
+.
+ 
+(7.36)
+where:
+ 
+I
+mc
+e
+b a
+cr =
+−
+(
+)
+4
+1
+3
+2
+π
+γ
+ln
+ 
+(7.37)
+and It is the total (anode) current. Total efficiency can then be calculated by multiplying the conver-
+sion efficiency and the extraction efficiency ηe to obtain
+ 
+η
+η η
+T
+c
+e
+=
+ 
+(7.38)
+The tapered MILO of Eastwood et al. in Figure 7.36 is designed to vary the group velocity at the 
+end of the device to improve extraction. The location of the load diode within the MILO region itself 
+is also aimed at recovering some of the energy in the magnetically insulated flow along the line.
+Unfortunately, while Eastwood et al. estimate that as much as 40% of the input power is avail-
+able to be converted to microwaves, and while simulations predict efficiencies in excess of 10%, 
+experimentally measured efficiencies continue to be in the order of a few percent. Nevertheless, if 
+one uses an energy-rich prime and pulsed power system based on explosive flux compression gen-
+erators (see Chapters 2 and 5)—providing adequate voltage and acceptably short rise times—the 
+simplicity versus efficiency trade may be acceptable. We note that the chemical energy density in 
+high explosives is in the order of 4 MJ/kg.
+During the past decade, MILO research has expanded dramatically in China, at NUDT, the 
+Northwest Institute of Nuclear Technology (NINT), Xi’an, and the Institute of Applied Electronics 
+(IAE), Chinese Academy of Engineering Physics (CAEP), Mianyang. Their studies seek to increase 
+MILO efficiency,87,88 generate dual  frequencies (see Chapter 4),89 achieve frequency agility,57,88 scale to 
+X-band,90 incorporate novel  cathodes,87,91–93 increase pulse repetition rate,94 and study HEM11 output 
+mode generation.95 Despite the intensive activities ongoing, the electronic efficiency of the MILOs 
+are routinely in the order of 10%. One notable exception is the work at NINT that, in simula-
+tions using a novel topology cathode shown in Figure 7.37, reported 20% efficiency.93 Experimental 
+results are yet to be reported.
+Finally, perhaps a path forward to achieving higher efficiency MILO performance is to incor-
+porate realistic surface physics models in particle-in-cell simulations. Rose et al. have begun to do 
+so in their LSP code study of a MILO.96 As shown in Figure 7.38, the effects of plasma emission on 
+output microwave power and duration are dramatic.

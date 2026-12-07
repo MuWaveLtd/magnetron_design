@@ -1,0 +1,146 @@
+The Cylindrical Space-Charge Limited Diode
+207
+207
+where
+	
+k
+I r
+cV
+L c
+R
+1
+0
+2
+=
+−
+πε
+.	
+(5.68)
+Equation (5.67) can be integrated by numerical methods with the initial conditions 
+U = 0 and dU dR = 0 when R = 1.
+A power series solution for the non-​relativistic case can be derived by setting
+	
+γ = lnR	
+(5.69)
+and assuming that the current obeys the 3/​2 power law so that (in SI units)
+	
+I
+e m
+V
+r
+L =
+(
+) ⋅(
+)
+8
+2
+9
+0
+0
+3
+2
+2
+πε
+β
+.	
+(5.70)
+Where V is the potential at radius r relative to the cathode, and β is a function of R 
+[12]. Two series expansions for β have been found:
+	
+β
+γ
+=
+=
+∞
+∑An
+n
+n 0
+	
+(5.71)
+and
+	
+β
+γ
+γ
+=
+−
+
+
+
+⋅
+=
+∞
+∑
+exp
+,
+2
+0
+Bn
+n
+n
+	
+(5.72)
+where the coefficients are given in Table 5.2. The second series generally converges 
+faster than the first except when R < 0 05
+.
+ when γ is negative and the exponential 
+function in (5.72) becomes very large.
+Acton [8] obtained the following power series solution for the non-​relativistic case:
+	
+U
+a
+=
++
++
++
++
++
+(
+)
+γ
+γ
+γ
+γ
+γ
+4
+3
+2
+3
+4
+1
+0 1333
+0 02444
+0 0039236
+0 00052966
+.
+.
+.
+.
+,
+	
+(5.73)
+Table 5.2:  Coefficients for equations (5.71) and (5.72)
+n
+An
+Bn
+0
+0.0
+0.0
+1
++1.0
++1.0
+2
+−0.40
++0.10
+3
++0.916667
++0.016667
+4
+−0.014242
++0.002424
+5
++0.001679
++0.000266
+6
+−0.000161
++0.000026

@@ -1,0 +1,48 @@
+References
+373
+References
+[1]‌	 C. Shibata et al., ‘High-​power (500 kW) c.w. magnetron for industrial heating’, Electrical 
+Engineering in Japan, vol. 111, pp. 94–​100, 1991.
+[2]‌	 W. P. Bennett, ‘Large-​power-​tube design, processing and testing’, in R. S. Burnap, ed., 
+Electron Tube Design. Harrison, NJ: RCA, pp. 763–​791, 1962.
+[3]‌	 A. S. Gilmour, Jr., Klystrons, Traveling Wave Tubes, Magnetrons, Crossed-​Field 
+Amplifiers and Gyrotrons. Norwood, MA: Artech House, 2011.
+[4]‌	 G. Faillon, ‘Technical and industrial overview of RF and microwave tubes for fusion’, 
+Fusion Engineering and Design, vol. 46, pp. 371–​381, 1999.
+[5]‌	 L. Sivan, Microwave Tube Transmitters. London: Chapman and Hall, 1994.
+[6]‌	 Varian, Technical Manual:  Installation, Operation, Maintenance, Care and Handling 
+Instructions, General: Microwave Tubes, Magnetron Tubes, Electron Tubes, Publication 
+no. T.0.00-​25-​251, 1 October 1979.
+[7]‌	 F. Sterzer, ‘Improvement of traveling-​wave tube efficiency through collector potential 
+depression’, IRE Transactions on Electron Devices, vol. 5, pp. 300–​305, 1958.
+[8]‌	 H. J. Wolkstein, ‘Effect of collector potential on the efficiency of traveling-​wave tubes’, 
+RCA Review, vol. 19, pp. 259–​282, 1958.
+[9]‌	 T. G. Mihran and W. Neugebauer, ‘Analytical study of a depressed collector for linear 
+beam microwave amplifiers’, NASA Lewis Research Center, Cleveland, OH, 1970.
+[10]	 H. G. Kosmahl, ‘How to quickly predict the overall TWT and the multistage 
+depressed  collector efficiency’, IEEE Transactions on Electron Devices, vol. 27, 
+pp. 526–​529, 1980.
+[11]	 D. S. Komm et al., ‘Advances in space TWT efficiencies’, IEEE Transactions on Electron 
+Devices, vol. 48, pp. 174–​176, 2001.
+[12]	 T. Okoshi et al., ‘The tilted electric field soft-​landing collector and its application to a 
+traveling-​wave tube’, IEEE Transactions on Electron Devices, vol. 19, pp. 104–​110, 1972.
+[13]	 W. Neugebauer and T. G. Mihran, ‘A ten-​stage electrostatic depressed collector 
+for improving klystron efficiency’, IEEE Transactions on Electron Devices, vol. 19, 
+pp. 111–​121, 1972.
+[14]	 H. G. Kosmahl and P. Ramins, ‘Small-​size 81-​ to 83.5-​percent efficient 2-​ and 
+4-​stage depressed collectors for octave-​bandwidth high-​performance TWT’s’, IEEE 
+Transactions on Electron Devices, vol. 24, pp. 36–​44, 1977.
+[15]	 P. Ramins and T. A. Fox, ‘90-​ to 93-​percent efficient collector for operation of a dual-​
+mode traveling-​wave tube in the linear region’, IEEE Transactions on Electron Devices, 
+vol. 26, pp. 1662–​1664, 1979.
+[16]	 G. Faillon et al., ‘Microwave tubes’, in J. A. Eichmeier and M. K. Thumm, eds, Vacuum 
+Electronics: Components and Devices. Berlin: Springer-​Verlag, pp. 1–​84, 2008.
+[17]	 H. G. Kosmahl, ‘Modern multistage depressed collectors –​ a review’, Proceedings of the 
+IEEE, vol. 70, pp. 1325–​1334, 1982.
+[18]	 H. G. Kosmahl, ‘A novel, axisymmetric, electrostatic collector for linear beam micro­
+wave tubes’, NASA Lewis Research Center, Cleveland, OH, 1971.
+[19]	 J. A. Dayton, Jr. et al., ‘Experimental verification of a computational procedure for 
+the design of TWT-​refocuser-​MDC systems’, IEEE Transactions on Electron Devices, 
+vol. 28, pp. 1480–​1489, 1981.
+[20]	 J. R. Hechtel, ‘A novel electrostatic-​focusing depressed collector for linear beam tubes’, 
+IEEE Transactions on Electron Devices, vol. 24, pp. 45–​52, 1977.

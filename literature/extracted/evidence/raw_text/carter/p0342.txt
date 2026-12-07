@@ -1,0 +1,87 @@
+The Cylindrical Magnetron Diode
+307
+307
+(8.84) has no solutions when Ra < 2 01
+.
+. This is the condition which normally exists 
+in magnetron oscillators. Figure 8.12 shows the solutions of (8.84) for first-​order 
+orbits, that is, those where the radial component of the velocity is only zero on the 
+surface of the anode (see Worksheet 8.3). Higher-​order solutions can exist to the 
+left of the dashed envelope curve but these exist only for values of Ra greater than 
+those usually found in magnetron oscillators [10]. This analysis suggests that the 
+electrons in the space-​charge layer of a cut-​off cylindrical diode follow first-order 
+Slater orbits, and that the electric field on the surface of the cathode is greater than 
+zero. Numerical modelling of magnetrons supports this conclusion [12]. We saw, 
+in Section 8.3.2, that the average charge density is the same for both zero-order, 
+and first-order, space-​charge layers in a planar diode. A comparison between the 
+charge per unit length in the space-​charge hub of a cylindrical diode shows that 
+they are the same to within ±5% in the range 1 2
+2 0
+.
+.
+≤
+≤
+r r
+a
+c
+ (see Worksheet 8.3).
+The current in a smooth bore magnetron diode is provided by thermionic emis-
+sion. In a magnetron oscillator there is usually a combination of thermionic and 
+secondary electron emission. In either case, provided that the available current is 
+great enough, we expect that the operating point lies on the dashed envelope shown 
+in Figure 8.12. It is interesting to compare the current density injected from the 
+cathode with that in a diode obeying the Child–​Langmuir Law where the current 
+per unit length is given by (5.69)
+	
+I
+e m
+V
+r
+C
+a
+a
+=
+(
+) ⋅(
+)
+8
+2
+9
+0
+0
+3
+2
+2
+πε
+β
+,	
+(8.85)
+where β is a function of Ra. Using the same normalisations as before, and noting 
+that the anode voltage is given by (8.68), we obtain
+	
+′ = −
+⋅
+−
+
+
+
+
+J
+R
+R
+C
+a
+a
+4
+9
+1
+1
+2
+2
+2
+3
+β
+.	
+(8.86)
+Figure 8.13:  Ratio of the injected current, for first-order Slater orbits, to the Child–​Langmuir 
+current in a cylindrical magnetron diode which is just cut off.

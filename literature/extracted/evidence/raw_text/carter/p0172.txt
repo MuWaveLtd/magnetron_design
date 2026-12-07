@@ -1,0 +1,118 @@
+Introduction
+137
+137
+where V is the voltage between the conductors and P is the power flow along the 
+line. In general, the inductance and capacitance per unit length of the modified line 
+depend on frequency so that the line is dispersive. In that case
+	
+Z
+V
+Wv
+c
+g
+=
+2
+2
+,	
+(4.8)
+where W is the stored energy per unit length and vg is the group velocity. The char-
+acteristic impedance can then be written
+	
+Z
+v
+v
+V
+Wv
+v
+v
+L
+C
+v
+v Z
+c
+p
+g
+p
+p
+g
+p
+g
+c
+=
+⋅
+=
+=
+2
+0
+2
+,	
+(4.9)
+where vp is the phase velocity and Zc0 is the characteristic impedance of a non-​
+dispersive line having the same inductance and capacitance per unit length. From 
+(4.9) it can be seen that it is desirable for the characteristic impedance to be as high 
+as possible because that gives a larger voltage for a given power flow. Hence it is 
+best to modify the line by increasing the inductance while keeping the capacitance 
+small. That, in turn, means that the relative permittivity of the dielectric should 
+also be small.
+It is commonly stated that the axial electric field on the surface of the slow-​wave 
+structure is given by [4, 5]
+	
+E
+a
+V
+z
+j
+V
+z ( ) = −∂
+∂
+= β0
+.	
+(4.10)
+However, this equation cannot be correct as it stands, because the axial component 
+of the electric field is zero in the unmodified structure. The reason is that (4.10) does 
+not include the contribution to the electric field from the time-​varying magnetic 
+field. When this is taken in to account we find that
+	
+E
+a
+V
+z
+A
+t
+z
+z
+( ) = −∂
+∂
+−∂
+∂
+,	
+(4.11)
+where Az is the magnetic vector potential which is related to the axial compo-
+nent of the current [6]. The magnetic vector potential also satisfies the Lorentz 
+condition
+	
+∇⋅
+= −
+∂
+∂
+A
+εµ V
+t .	
+(4.12)
+Now the components of A are associated with components of the current density in 
+the same directions. If the radial component of the current density is zero and the 
+mode of propagation is azimuthally symmetric then (4.12) becomes
+	
+∂
+∂
+= −
+∂
+∂
+A
+z
+V
+t
+z
+εµ
+.	
+(4.13)

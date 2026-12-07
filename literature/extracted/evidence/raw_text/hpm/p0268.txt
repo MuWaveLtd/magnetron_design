@@ -1,0 +1,83 @@
+7 Relativistic Magnetrons and MILOs 265
+where:
+ 
+V
+eV
+mc
+A
+eB
+mc d
+z
+e
+*
+*
+,
+=
+=
+2
+ 
+(7.28)
+Comparing Equations 7.26 and 7.27 shows that the maximum possible efficiency is always larger in 
+the nonrelativistic case.
+Ballard’s expression, Equation 7.27, is compared to the experimental data21 in Figure 7.33. 
+Clearly, experimental efficiencies are lower than the theoretical maximum, typically by a factor of 
+two or more. Within the magnetron itself, one of the major issues is the axial loss of electrons, as 
+described in Equation 7.19. Loss from the cathode tip can be minimized, but when the axial cur-
+rent in the magnetron is large, there is a substantial E
+B
+r ×
+θ drift in the axial direction that flushes 
+electrons from the resonator before they can produce high power. The condition that guarantees that 
+electrons have sufficient time to interact with the anode structure before drifting axially out of the 
+anode block is
+ 
+τ
+τ
+θ ≤
+z 
+(7.29)
+with τθ as the circumferential transit time and τz as the longitudinal transit time. Since both drifts 
+are due to E
+B
+×
+ forces, this relation becomes, in practical units,
+ 
+I
+B
+h
+z
+kA
+T
+cm
+(
+) ≤
+( ) (
+)
+0 08
+.
+ 
+(7.30)
+with h as the axial length of the magnetron. For example, in the A6 magnetron, at 0.45 T, the pre-
+dicted threshold is 24 kA, and the threshold observed by Benford et al.24 is 15–20 kA. The rapid 
+drop in power with increasing axial current at fixed magnetic field shown in Figure 7.28 illustrates 
++
+η theoretical
+0%
+20%
+40%
+60%
+80%
+100%
+η experimental
+0%
+20%
+40%
+60%
+80%
+100%
+FIGURE 7.33
+Comparison of theoretical efficiency, from equation 7.27, and experimentally observed  efficiencies. 
+(Some data from treado, t., Generation and Diagnosis of Long- and Short-Pulse, High-Power 
+Microwave Radiation from Relativistic Rising-Sun and A6 Magnetrons, phD thesis, University of North 
+Carolina, Chapel hill, NC, 1989 [circles]. With permission. the two points marked with “+” are from 
+the University of New Mexico, Courtesy of Dr. S. prasad.)

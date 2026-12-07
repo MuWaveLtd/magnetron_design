@@ -1,0 +1,83 @@
+Planar Slow-Wave Structures
+147
+147
+It is convenient to define the effective relative permittivity by
+	
+ε
+φ
+φ
+φ
+eff
+K
+C
+C
+( ) =
+( )
+( )
+.	
+(4.47)
+The effective permittivity calculated in this way with N = 2 agrees closely with that 
+computed by Weiss [15] if it is assumed that there is a symmetry boundary at y
+h
+=
+2 
+(see Worksheet 4.2).
+The inductance per unit length is not changed by the presence of the dielectric so 
+the phase velocity of waves on the line with dielectric loading is
+	
+v
+L
+C
+c
+pe
+K
+eff
+φ
+φ
+φ
+ε
+φ
+( ) =
+( )
+( )
+=
+( )
+1
+,	
+(4.48)
+the propagation constant in the x direction is
+	
+β
+φ
+ω
+φ
+x
+pe
+v
+( ) =
+( )
+,	
+(4.49)
+and the characteristic impedance is
+	
+Z
+L
+C
+c
+K
+φ
+φ
+φ
+( ) =
+( )
+( )
+.	
+(4.50)
+The results of this calculation also agree closely with those given by Weiss [15].
+This basic formulation can be used to find the properties of several of different 
+types of planar slow-​wave structures [14]. The procedure is to consider a length 
+l of the lines in the x direction and to apply boundary conditions as illustrated 
+in Figure 4.9. In all practical cases the lines must be enclosed by a metal bound-
+ary. The region above the line may be terminated by a conducting plane, or two 
+identical lines may be placed opposite one another. The electrons which interact 
+Figure 4.8:  Equivalent circuit for the capacitance of one line in the microstrip array.

@@ -1,0 +1,29 @@
+Magnetron Properties
+601
+this tendency. Twinning is one of those phenomena, known to, and frustrating to, 
+all tube engineers that may appear or disappear between batches of tubes as a result 
+of minute changes in the production process. The instability appears to be corre-
+lated with Gauss line discontinuities. A survey of a wide range of different types of 
+magnetrons showed that twinning is most likely to occur when the ratio of the elec-
+tron cyclotron frequency to the operating frequency lies in the range 0.75 to 1.25.
+15.4.5	
+Mode Selection, Priming, and Locking
+The typical characteristic curves of a magnetron oscillator, in Figure 15.27, show 
+that for a given magnetic field the current remains low until the threshold voltage is 
+reached. It then rises rapidly over a small change of variation of the anode voltage, 
+and settles at an operating point determined by the load line of the power supply. 
+When the magnetron is pulsed the shape of the pulse must be designed to ensure 
+that the correct mode is excited [43, 44]. Figure 15.31 shows typical pulse wave-
+forms for the anode voltage and anode current. For a discussion of pulse modula-
+tors see Section 20.3.
+The important features of the voltage pulse are:
+•	 The rate of rise of the voltage can be fast as far as VT but must thereafter be slow 
+enough to ensure that the oscillation is fully established in the π mode before the 
+threshold voltage of the π −1 mode is reached. Typically this takes of the order of 
+50–​100 RF cycles. During the initial rise of the pulse the current consists mainly 
+of the charging current of the capacitance between the anode and the cathode. If 
+the oscillation is not fully established by the time the voltage reaches VT then the 
+anode current is low, the magnetron impedance is high, the voltage overshoots 
+and π −1 mode oscillation is probable.
+Figure 15.30:  Spectrum of a magnetron showing twinning.
+(copyright 2000, IEEE, reproduced, with permission, from [42]).

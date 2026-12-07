@@ -1,0 +1,27 @@
+DC Power Supplies
+769
+Figure 20.3:  Comparison between the static characteristics of typical tubes: linear-​beam 
+K
+RL
+=
+≈
+(
+)
+1
+4
+µperv, 
+kΩ and crossed-​field  V
+R
+T
+L
+=
+=
+(
+)
+20
+100
+kV,
+Ω.
+Figure 20.4:  Generic single phase bridge converter.
+Figure 20.5:  Single-​phase diode bridge rectifier: (a) circuit diagram, (b) unsmoothed output 
+waveform showing the mean voltage.

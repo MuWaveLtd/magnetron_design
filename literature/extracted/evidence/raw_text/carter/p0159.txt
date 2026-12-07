@@ -1,0 +1,77 @@
+Resonators
+124
+124
+so that
+	
+R
+R
+X
+k R
+E
+S
+S
+=
++
+(
+)
+2
+2
+2
+	
+(3.93)
+and
+	
+B
+k X
+R
+X
+E
+S
+= −
++
+(
+)
+2
+2
+2 .	
+(3.94)
+The external Q of the cavity and the coupling factor K can then be found from 
+(3.18) and (3.19). The condition for resonance is that the sum of the reactances 
+should be zero. Thus the resonant frequency of the cavity with external loading is 
+the solution of
+	
+ω
+ω
+C
+L
+k X
+R
+X
+c
+c
+S
+−
+−
++
+(
+)
+=
+1
+0
+2
+2
+2
+.	
+(3.95)
+3.6.2	
+Iris Coupling
+Figure 3.22 shows the arrangement of a cavity coupled to a rectangular waveguide 
+through an iris. The width of the waveguide is normally that of a standard wave-
+guide, but the height may be reduced. The coupling factor is generally adjusted by 
+changing the width of the aperture to obtain the desired external Q.
+The coupling between a waveguide and a cavity can be modelled using the the-
+ory of coupling by small holes [27–​30]. In this theory the effect of a small hole is 
+represented by an electric dipole whose magnitude is proportional to the normal 
+component of the electric field on the iris, and by two magnetic dipoles whose mag-
+nitudes are proportional to the transverse components of the magnetic field. It is 
+Figure 3.22:  Arrangement of an iris-​coupled cavity.

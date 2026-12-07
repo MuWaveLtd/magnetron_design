@@ -1,0 +1,44 @@
+Overview
+12
+12
+•	 Resonant (standing wave) structures in which the RF electric field profile is time-​
+varying but fixed in space (Chapter 3).
+•	 Slow-​wave structures which employ the field of a travelling electromagnetic wave 
+whose phase velocity is less than the velocity of light (Chapter 4).
+The bandwidth of a tube using a resonant structure is typically restricted to a few 
+percent by the loaded Q of the resonance (see Section 3.2.2). If the higher-order 
+modes of the structure do not coincide with harmonics of the input frequency then 
+the harmonic output of the tube is small.
+The bandwidths of tubes using travelling-​wave structures can be broad because 
+the phase velocity and the impedance presented to the electron current by the struc-
+ture vary slowly with frequency. The interaction is distributed so that the bunch-
+ing section and the output section of the tube are effectively combined. For useful 
+interaction to take place the mean electron velocity must be approximately syn-
+chronous with the phase velocity of the wave. There may be interaction at harmon-
+ics of the input frequency leading to appreciable output power at the second and 
+higher harmonics as shown in Figure 1.4.
+1.3.8	
+Coupled-​Mode Theory
+Useful insights into the properties of travelling-​wave structures and their inter-
+actions with electron streams under small-​signal (linear) conditions are given by 
+coupled-​mode theory [24–​28]. For this purpose the small-​signal modulation of the 
+electron stream is described by a pair of normal modes whose impedances have 
+opposite signs. The properties of space-​charge waves on electron beams are dis-
+cussed in detail in Chapter 11.
+The properties of a wave propagating as exp j
+t
+z
+ω
+β
+−
+(
+) are the solutions to the 
+dispersion equation
+	
+D ω β
+,
+,
+(
+) = 0 	
+(1.23)
+Figure 1.6:  Typical graph of the output power of an RF amplifier plotted against frequency.

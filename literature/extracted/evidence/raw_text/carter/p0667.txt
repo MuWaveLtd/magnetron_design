@@ -1,0 +1,18 @@
+Crossed-Field Amplifiers
+632
+and output power. Figure 16.3 shows the efficiencies of emitting cathode CFAs, as 
+far as they can be ascertained from published data. For this purpose the efficiency 
+has been defined as the ratio of the RF output power to the DC input power. The 
+state of the art of the peak power of emitting cathode CFAs is shown in Figure 16.4.
+The signal to noise ratio of a CFA is typically −45 to −55 dBc/​MHz, which is 
+comparable with that of a TWT [12]. This noise is thought to arise from turbulence 
+within the space-​charge hub. It has been reported that the noise level can be reduced 
+by shaping the magnetic field, or by incorporating a slow-​wave structure in the cath-
+ode (see Section 16.2.3), but no modern CFAs use these techniques [13].
+An emitting-​cathode CFA in which the electrons are collected at the end of the 
+interaction region, in either a linear or a circular tube, is known by the proprietary 
+name DEMATRON [1, 14]. Although such an amplifier has theoretical attractions, 
+it has been found that gain is lower than expected because of the variation in the 
+electron velocity caused by the space-​charge in the spokes. This can be compensated 
+Figure 16.3:  Efficiencies of emitting cathode CFAs.
+Figure 16.4:  Peak power output of emitting cathode CFAs.

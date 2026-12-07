@@ -1,0 +1,49 @@
+References
+729
+[5]‌	 W. H. Kohl, Handbook of Materials and Techniques for Vacuum Devices. New York: 
+American Institute of Physics, 1995.
+[6]‌	 J. L. Cronin, ‘Modern dispenser cathodes’, IEE Proceedings I: Solid-​State and Electron 
+Devices, vol. 128, pp. 19–​32, 1981.
+[7]‌	 R. H. Fowler and L. Nordheim, ‘Electron emission in intense electric fields’, Proceedings 
+of the Royal Society of London. Series A, Containing Papers of a Mathematical and 
+Physical Character, vol. 119, pp. 173–​181, 1928.
+[8]‌	 I. Brodie and P. R. Schwoebel, ‘Vacuum microelectronic devices’, Proceedings of the 
+IEEE, vol. 82, pp. 1006–​1034, 1994.
+[9]‌	 N. M. Jordan et al., ‘Electric field and electron orbits near a triple point’, Journal of 
+Applied Physics, vol. 102, p. 033301, 2007.
+[10]	 J. A. Eichmeier, ‘Radiation sensitive vacuum electronic components and devices’, in 
+J. A. Eichmeier and M. Thumm, eds, Vacuum Electronics: Components and Devices. 
+Berlin: Springer, pp. 127–​154, 2008.
+[11]	 J. W. Gewartowski and H. A. Watson, Principles of Electron Tubes. Princeton, NJ: D. van 
+Nostrand, 1965.
+[12]	 J. A. Nation et al., ‘Advances in cold cathode physics and technology’, Proceedings of 
+the IEEE, vol. 87, pp. 865–​889, 1999.
+[13]	 R. J. Umstattd, ‘Advanced electron-​beam sources’, in R. J. Barker et al., eds, Modern 
+Microwave and Millimetre-​Wave Power Electronics. Piscataway, NJ:  IEEE Press, 
+pp. 393–​443, 2005.
+[14]	 E. Sternglass, ‘Theory of secondary electron emission by high-​speed ions’, Physical 
+Review, vol. 108, pp. 1–12, 1957.
+[15]	 J. J. Scholtz et al., ‘Secondary electron emission properties’, Philips Journal of Research, 
+vol. 50, pp. 375–​389, 1996.
+[16]	 E. Rudberg, ‘Inelastic scattering of electrons from solids’, Physical Review, vol. 50, 
+pp. 138–​150, 1936.
+[17]	 A. Shih et al., ‘Secondary electron emission properties of oxidized beryllium CFA cath-
+odes’, IEEE Transactions on Electron Devices, vol. 41, pp. 2448–​2454, 1994.
+[18]	 M. A. Furman and M. T. F. Pivi, ‘Probabilistic model for the simulation of second-
+ary electron emission’, Physical Review Special Topics –​ Accelerators and Beams, vol. 5, 
+p. 124404, 2002.
+[19]	 D. Chernin et al., ‘A model of secondary emission for use in computer simulation of vac-
+uum electronic devices’, in International Electron Devices Meeting, pp. 773–​776, 1993.
+[20]	 H. Seiler, ‘Secondary electron emission in the scanning electron microscope’, Journal of 
+Applied Physics, vol. 54, pp. R1–​R18, 1983.
+[21]	 V. Baglin et al., ‘A summary of main experimental results concerning the secondary 
+electron emission of copper’, CERN, Geneva, 2001.
+[22]	 B. Henrist et al., ‘Secondary electron emission data for the simulation of electron cloud’, 
+in Proc. Mini Workshop on Electron Cloud Simulations for Proton and Positron Beams 
+(ECLOUD’02), pp. 75–​78, 2002.
+[23]	 Y. Lin and D. C. Joy, ‘A new examination of secondary electron yield data’, Surface and 
+Interface Analysis, vol. 37, pp. 895–​900, 2005.
+[24]	 P. Tolias, ‘On secondary electron emission and its semi-​empirical description’, Plasma 
+Physics and Controlled Fusion, vol. 56, p. 123002, 2014.
+[25]	 V. Baglin et al., ‘The secondary electron yield of technical materials and its variation 
+with surface treatments’, in EPAC 2000, Vienna, Austria, pp. 217–​221, 2000.

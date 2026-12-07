@@ -1,0 +1,203 @@
+Resonators
+100
+10
+frequency is the resonant frequency of the circuit, and the source is connected to 
+the circuit at t = 0, is
+	
+V
+I R
+t
+I R
+Q
+t
+t
+I R
+L
+=
+−
+′
+(
+)+
+′
+(
+)
+
+
+
+
+−
+
+
+
++
+′
+0
+0
+0
+0
+0
+2
+cos
+sin
+exp
+cos
+ω
+ω
+τ
+ω0t
+(
+),	
+(3.24)
+where
+	
+τ
+ω
+ω
+=
++
+(
+)
+=
+2
+1
+2
+0
+0
+Q
+K
+Q
+U
+L .	
+(3.25)
+The derivation of this equation has assumed that QL
+2
+1
+. The loaded Q fac-
+tors of microwave resonators are typically greater than 100 so that (3.24) can be 
+approximated as
+	
+V
+I R
+t
+t
+=
+′
+−
+−
+
+
+
+
+
+
+
+
+(
+)
+0
+0
+1
+exp
+cos
+.
+τ
+ω
+	
+(3.26)
+We note that, if QL 1, the voltage is in phase with the current.
+The energy stored in the circuit is equal to the maximum energy stored in the 
+capacitor, namely
+	
+W t
+C V
+C I R
+t
+( ) =
+=
+′
+(
+)
+−
+−
+
+
+
+
+
+
+
+
+1
+2
+1
+2
+1
+2
+0
+2
+2
+exp
+.
+τ
+	
+(3.27)
+When the source is delivering power into a matched load, the forward power is
+	
+P
+I RS
++ = 1
+8
+0
+2
+,	
+(3.28)
+so that, making use of (3.7), (3.19) and (3.28), we can write (3.27) as
+	
+W t
+P Q
+K
+K
+t
+U
+( ) =
++
+(
+)
+−
+−
+
+
+
+
+
+
+
+
++ ω
+τ
+0
+2
+2
+4
+1
+1
+exp
+.	
+(3.29)
+This expression is maximum when K = 1 (i.e. R
+R
+c
+S
+=
+) so that the resonator is 
+matched to the source. It is then said to be critically coupled to the source and the 
+final stored energy is
+	
+W
+P QU
+0
+0
+=
++ ω .	
+(3.30)
+Figure 3.6:  Equivalent circuit of a resonator connected to a source.

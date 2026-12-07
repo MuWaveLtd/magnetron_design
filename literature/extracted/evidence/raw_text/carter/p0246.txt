@@ -1,0 +1,56 @@
+Transit-Time Effects in a Planar Diode
+211
+21
+before, the effect of relativity is to increase U. Thus, for a given geometry and 
+applied voltage, the current is reduced by relativistic effects. It is found that U 
+decreases when a decreases so that relativistic effects only become important for 
+more extreme values of R.
+5.7	
+Transit-​Time Effects in a Planar Diode
+The analyses of the properties of space-​charge-​limited diodes in the preceding sec-
+tions have assumed that the diodes are in the steady state. When the voltage across 
+a diode varies with time this will no longer be the case if the transit time of an 
+electron is comparable with the time during which the voltage changes. The high-​
+frequency properties of a space-​charge limited diode, when a small high-​frequency 
+voltage is superimposed upon a large DC voltage, are described by the Llewellyn-​
+Peterson equations [14]. This can be important for low-​power diodes but these are 
+now of limited importance. High power diodes, however, are generally operated in 
+the large-​signal regime and it is usual to employ their static characteristics in design 
+calculations. It is therefore important to know the conditions under which the static 
+characteristics are a valid approximation to the dynamic behaviour.
+It can be shown [15] that, when an electron current is flowing in a region with a 
+number of electrodes,
+	
+V i
+t
+dv
+k k
+k
+n
+=
++
+∂
+∂
+
+
+
+⋅
+⌠
+⌡⌠
+⌡⌠
+⌡
+=∑
+ρ
+ε
+v
+E
+E
+0
+1
+,	
+(5.90)
+where Vk is the potential of the kth electrode, ik is the current flowing to it from the 
+external circuit and the integral is taken over the whole volume occupied by the field 
+Figure 5.10:  Comparisons between the relativistic and non-​relativistic solutions for a 
+spherical space-​charge-​limited diode when a = 1 and the anode is: (a) outside, and 
+(b) inside, the cathode.

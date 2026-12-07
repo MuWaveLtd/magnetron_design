@@ -1,0 +1,33 @@
+Resonators
+108
+108
+the roughness of the surface. Waveguide measurements at 9.4 GHz were made by 
+Benson and his co-​workers, who also made measurements of the surface roughness 
+of the experimental samples [12–​14]. It was found that the effects of surface rough-
+ness could be reduced by electro-​polishing or chemical polishing. Table 3.2 shows 
+the normalised surface resistance of copper waveguides. Formulae were derived 
+for waveguide losses which included the effects of surface roughness defined by 
+the ratio of the actual length of the surface to the ideal length. Three different fac-
+tors were included to account for the differences in the roughness of the walls of 
+the waveguide normal to each component of the current flow. The values of these 
+factors were measured for the waveguides studied and it was concluded that the 
+increased loss could be explained solely by the increased path length when the skin 
+depth was small compared with the roughness. For example a 3 GHz brass wave-
+guide in which the surface roughness was about an order of magnitude greater than 
+the skin depth was found to have normalised path lengths in the range 1.10 to 1.73 
+with an average value of 1.34.
+Measurements at different frequencies made using copper waveguides are sum-
+marised in Table 3.3 [13, 15]. The theoretical surface resistance was calculated from 
+measured values of the bulk DC conductivity. The effects of surface roughness 
+were calculated and it was concluded that the additional loss could be explained 
+in this way at 10 GHz but not at 35 GHz. It seems likely that the difference is to be 
+explained by the neglect of factors other than the additional path length in the cal-
+culated values. It was found that the surface resistance could be reduced by anneal-
+ing and this was explained in terms of the modification of the conductivity of a 
+surface layer of material which had been work-​hardened during manufacture [15].
+Measurements of conduction losses have been made using resonators with arti-
+ficially roughened surfaces at 35 GHz [16], and between 0.4 and 0.85 THz [17]. The 
+variation of surface resistance with RMS surface roughness can be described by 
+(3.56) if Δ/δ ≥ 1. The asymptotic value corresponds to the increase in the surface 
+area as expected. When Δ/δ < 1 the agreement with theory is poor. It was suggested 
+Figure 3.12:  Empirical relationship between surface resistance and surface roughness.

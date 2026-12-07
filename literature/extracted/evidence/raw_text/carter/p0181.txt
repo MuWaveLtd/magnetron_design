@@ -1,0 +1,159 @@
+Slow-Wave Structures
+146
+146
+where the summation is taken to include as many terms as are needed to ensure 
+good accuracy. The coefficients of capacitance can readily be found from finite dif-
+ference solutions of Laplace’s equation (see Worksheet 4.1). The use of quasi-​static 
+analysis is justified because the phase velocity of propagation in the z direction is 
+normally much less than the velocity of light. In practice it is found that satisfac-
+tory results can normally be obtained with N = 2.
+The effective inductance per unit length can be found in a similar way. The mag-
+netic flux linked to one line is
+	
+Λ =
++
+(
+)+
+−
+(
+)
+(
+)
+=∑
+L i
+M i
+jn
+jn
+s
+n
+n
+N
+exp
+exp
+,
+φ
+φ
+1
+	
+(4.40)
+where i is the magnitude of the current in each line, Ls is the self-​inductance per unit 
+length of the line, and Mn are the mutual inductances coupling it to the other lines 
+in the array. Thus the effective inductance per unit length is
+	
+L
+L
+M
+n
+s
+n
+n
+N
+φ
+φ
+( ) =
++
+(
+)
+=∑2
+1
+cos
+.	
+(4.41)
+Now let L0 be the inductance per unit length when φ = 0. Then (4.41) can be written
+	
+L
+L
+M
+n
+n
+n
+N
+φ
+φ
+( ) =
+−
+−
+(
+)
+(
+)
+=∑
+0
+1
+2
+1
+cos
+.	
+(4.42)
+It is not necessary to find explicit expressions for the coefficients of inductance 
+because the line supports a TEM wave with phase velocity c so that
+	
+L
+c C
+φ
+φ
+( ) =
+( )
+1
+2
+.	
+(4.43)
+However we shall find (4.42) useful in understanding the difference between the 
+properties of different types of slow-​wave structure.
+When there is a dielectric substrate present with relative permittivity ε2 the effect-
+ive capacitance per unit length is
+	
+C
+C
+C
+n
+K
+K
+Kn
+n
+N
+φ
+φ
+( ) =
++
+−
+(
+)
+(
+)
+=∑
+0
+1
+2
+1
+cos
+,	
+(4.44)
+where the coefficients of capacitance can be found using finite difference calcula-
+tions as before. This method can be used when the strip conductors have finite 
+thickness, whereas analytical methods are restricted to strips having zero thickness 
+[13, 14]. We note that, approximately
+	
+C
+C
+K 0
+2
+0
+= ε
+	
+(4.45)
+and
+	
+C
+C
+Kn
+n
+=
++
+(
+)
+1
+2 1
+2ε
+.	
+(4.46)

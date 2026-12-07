@@ -1,0 +1,65 @@
+The Planar Magnetron Diode
+297
+297
+the anode voltage rises above the cut-​off voltage. It then increases with increasing 
+anode voltage and tends to the Child-​Langmuir limit.
+To find an electron trajectory we substitute for y in (8.8) using (8.36) to give
+	
+x
+eJ
+m
+t
+t
+y
+c
+c
+c
+= −
+(
+) −
+(
+)
+ε
+ω
+ω
+ω
+0
+0
+2 sin
+.	
+(8.45)
+Integrating with respect to t gives
+	
+x
+eJ
+m
+t
+t
+y
+c
+c
+c
+=
+(
+) −+
+
+
+
+
+ε
+ω
+ω
+ω
+0
+0
+3
+2 2
+1
+1
+2
+cos
+,	
+(8.46)
+Figure 8.5:  Variation of current with magnetic field in a planar crossed-​field diode 
+(copyright 1993, IEEE, reproduced, with permission, from [9]).
+Figure 8.6:  Variation of current with applied voltage in a planar crossed-​field diode.

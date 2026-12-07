@@ -1,0 +1,245 @@
+Electron Flow in Crossed Fields
+302
+302
+This equation can be integrated with respect to time to give
+	
+m r
+eB r
+z
+0
+2
+2
+1
+2
+θ =
++ const. 	
+(8.55)
+If it is assumed that the electrons have zero angular velocity as they leave the 
+cathode then
+	
+θ
+ω
+=
+−
+
+
+
+
+1
+2
+1
+2
+2
+c
+cr
+r
+,	
+(8.56)
+where rc is the cathode radius. Using the principle of conservation of energy, the 
+relationship between the electron velocity and the electric potential with respect to 
+the cathode is
+	
+V
+m
+e r
+r
+=
++
+(
+)
+0
+2
+2
+2
+2
+
+θ
+. 	
+(8.57)
+Substituting for θ from (8.56) gives
+	
+V
+m
+e
+r
+r
+r
+r
+c
+c
+=
++
+−
+
+
+
+
+
+
+
+
+0
+2
+2
+2
+2
+2
+2
+2
+1
+4
+1
+
+ω
+.	
+(8.58)
+When the diode is just cut off the electrons have zero radial velocity as they reach 
+the anode. Then the relationship between the anode potential at cut-​off VH
+(
+) and 
+the magnetic field is
+	
+V
+e
+m B r
+r
+r
+H
+z a
+c
+a
+=
+−
+
+
+
+
+8
+1
+0
+2
+2
+2
+2
+2
+.	
+(8.59)
+This is the Hull cut-​off equation for a cylindrical diode (compare (8.12) for the 
+planar diode). Note that the derivation of this equation is similarly unchanged by 
+the presence of space charge.
+To find the electron trajectories we note that, in the absence of space-​charge,
+	
+E
+V
+r
+r r
+r
+a
+a
+c
+= −
+(
+)
+ln
+.	
+(8.60)
+Substituting for Er and for θ from (8.56) in (8.53) gives
+	
+d r
+dt
+e
+m
+V
+r
+r r
+r
+r
+r
+a
+a
+c
+c
+c
+2
+2
+0
+2
+4
+4
+1
+4
+1
+=
+⋅
+(
+)
++
+−
+
+
+
+
+ln
+.
+ω
+	
+(8.61)
+Now, if we define the normalised variables R
+r r
+A
+r r
+t
+c
+a
+c
+c
+=
+=
+=
+,
+, α
+ω and 
+U
+V V
+a
+H
+=
+, then (8.61) and (8.56) can be written
+	
+d R
+d
+A U
+A
+A
+R
+R R
+2
+2
+2
+2
+2
+4
+1
+8
+1
+1
+1
+1
+4
+1
+1
+α
+=
+( )
+−
+
+
+
+
++
+−
+
+
+ln
+	
+(8.62)

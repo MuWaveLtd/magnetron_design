@@ -1,0 +1,45 @@
+Resonators
+104
+104
+k = 0 the response is identical to that shown in Figure 3.3, as would be expected. 
+As k is increased the peak of the curve first flattens and then divides into two 
+peaks. When the resonators are critically coupled the curve resembles a Tchebychev 
+response. The bandwidth is then increased in comparison with a single resonator 
+having the same maximum impedance. The phase of the input impedance of the 
+coupled resonators is shown in Figure 3.11. When k is close to zero the curve is very 
+similar to that for a single resonator with a single frequency at which the phase is 
+zero. This continues as k increases until there is a point of inflection when k
+QU
+= 1
+. 
+For greater values of k there are three points at which the phase is zero. The behav-
+iour of resonators which are coupled in other ways is similar to that shown here.
+3.3	
+Pill-​Box Cavity Resonators
+The resonant circuits used at frequencies greater than about 100 MHz are invariably 
+cavity resonators. These resonators can take many forms but all support an infinite 
+number of resonant modes. The simplest resonant cavities are formed by placing a 
+pair of metallic walls across a metal waveguide having a uniform cross-​section. These 
+reflect the propagating modes in the waveguide and create resonances whenever there 
+is a standing wave. This is illustrated in this section for cavities based on circular 
+waveguides and in the following section for those based on rectangular waveguides.
+Figure 3.1 shows schematically the TM010 mode of a resonator based on a cir-
+cular waveguide. The possible resonant modes are derived from the TE and TM 
+modes of the waveguide by applying the appropriate boundary conditions in the z 
+direction. The TM
+n
+0, modes are of greatest interest because they have a longitudinal 
+component of the electric field on the axis that can interact with an electron beam. 
+The tangential component of the electric field must be zero on all the metal surfaces 
+and the resonant condition is therefore
+	
+β
+π
+m nh
+p
+,
+,
+=
+	
+(3.41)
+Figure 3.11:  Phase response of two identical resonators coupled by a mutual inductance.

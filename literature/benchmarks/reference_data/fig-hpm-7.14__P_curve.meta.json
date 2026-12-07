@@ -1,0 +1,30 @@
+{
+  "figure_id": "fig-hpm-7.14",
+  "curve_id": "P_curve",
+  "panel": "single",
+  "method": "vector-extracted",
+  "x": {
+    "quantity": "axial magnetic field Bz",
+    "unit": "kG",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "microwave power",
+    "unit": "relative units",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "x=295.47 pt -> 2 kG, 463.71 pt -> 12 kG",
+    "y": "y=672.66 pt -> 0, 533.98 pt -> 8 (relative power units)"
+  },
+  "fixed_parameters": {
+    "device": "MIT A6",
+    "note": "relative units; peak ~0.9 GW at Bz~0.76 T per text p. 246"
+  },
+  "estimated_uncertainty": {
+    "x": "~0.02 kG",
+    "y": "~0.1 (relative units)"
+  },
+  "derived_from_equation": null,
+  "notes": "Pixel data of the author's plotted curve; smooth curve drawn through the data (7 cubic Bezier segments sampled)"
+}

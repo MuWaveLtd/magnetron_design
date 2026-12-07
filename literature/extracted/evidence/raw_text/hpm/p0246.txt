@@ -1,0 +1,69 @@
+7 Relativistic Magnetrons and MILOs 243
+Lau et al.30 re-examined the Buneman–Hartree condition in a cylindrical, smooth-bore, rela-
+tivistic magnetron using both the conventional single particle model, and the Brillouin flow model. 
+These two models yield the same result for the Buneman–Hartree condition only in the limit of a 
+planar magnetron. When r r
+a
+c = 1 3. , the difference in the two models becomes significant. When 
+r r
+a
+c = 4, the difference is acute and the Buneman–Hartree magnetic field at a given voltage in 
+the Brillouin flow model exceeds four times that in the single particle model. Such a difference is 
+always present, whether the voltage is relativistic or not.
+Finally, Fuks and Schamiloglu31 described a single-stream state in a cylindrical, smooth-
+bore, relativistic magnetron in which electrons not only move in the azimuthal direction, but also 
+along the axial direction, which is useful for consideration of relativistic magnetrons, MILOs, and 
+coaxial transmission lines. Relations were derived for the conditions of magnetic insulation for 
+two-dimensional (2D) electron motion, for one-dimensional azimuthal and axial motion, and for 
+synchronism of these streams with the operating waves of M-type microwave sources. Relations 
+were also provided for the threshold of generation in magnetrons with 2D electron motion. The 
+relations indicate that thicker electron hubs require stronger magnetic fields than thinner hubs to 
+maintain insulation when 2D electron motion is included. It was also shown that these relations 
+reduced to the familiar Hull cutoff in the absence of axial current, and to the Buneman–Hartree 
+condition at nonrelativistic voltages.
+7.3.3 Characteristics of Magnetrons
+During operation, the interaction between the electrons and the microwave fields is highly  nonlinear. 
+The important parameters, which can be either determined empirically or predicted using computer 
+simulation, are (1) the actual operating frequency; (2) the output power P; (3) the efficiency η, relat-
+ing the pulsed power electrical input, P
+VI
+PP =
+, to the microwave output, P; and (4) the parameter 
+relating the operating current I to the voltage V.
+To understand these and other magnetron parameters, consider Table 7.2, with a representative 
+set of parameter values for operating relativistic magnetrons.21,23,32–34 Note that most of the magne-
+trons in the table are truly relativistic, with operating voltages above 500 kV. The operating current 
+spans a broad range, with associated impedances running from just over 10 Ω to several hundred 
+ohms. Similarly, the applied magnetic fields span a broad range, from 0.2 T to about 1 T or slightly 
+higher. Several of the devices generate output power at the level of several gigawatts. Efficiencies 
+of about 30% were routinely reached in the early experiments. However, efficiencies exceeding 60% 
+were recently demonstrated in the A6 MDO driven by a transparent cathode.34 Some of the magne-
+trons are inverted, with r
+r
+a
+c
+<
+. The NRL magnetron is an outlier with respect to size, being much 
+larger than the other devices.
+The use of particle-in-cell simulation tools has advanced the field of HPM tremendously. This 
+is referred to as virtual prototyping (see Chapter 5). Table 7.3 summarizes a comparison of simula-
+tion and experiment from the University of New Mexico (UNM) A6 magnetron and MDO driven 
+by a transparent cathode. The experimental data for the UNM A6 magnetron in both Tables 7.2 and 
+7.3 are different from the ideal simulation results. The reason is that the interaction cavity was dis-
+torted (with cross section slightly elliptical due to the welding of flanges). When this distortion was 
+included in the simulations, the results matched the experiment.
+The actual operating frequency will be somewhat lower than the cold-structure frequency dis-
+cussed in Section 7.3.1. A good example is the MIT A6 magnetron,15 for which the calculated and 
+measured cold frequencies for the π- and 2π-modes were compared to the hot frequency with elec-
+trons, as shown in Table 7.4. The agreement between the calculated and measured cold frequencies 
+is better than 3%, consistent with the fact that the anode length of 7.2 cm is somewhat longer than the 
+free-space wavelength of the 2π-mode, and more than half that of the π-mode, so that the underlying 
+assumption of an infinitely long anode holds.
+The microwave output power P scales with the electrical power into the device, which is the 
+product of the voltage, V, and the current, I, with the efficiency η the proportionality constant:
+ 
+P
+VI
+= η
+ 
+(7.11)

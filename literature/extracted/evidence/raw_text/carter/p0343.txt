@@ -1,0 +1,35 @@
+Electron Flow in Crossed Fields
+308
+308
+Figure 8.13 shows the ratio J
+JC
++
+, plotted against the normalised anode radius, 
+for a diode which is just cut off (see Worksheet 8.3). When Ra →1 the current ratio 
+tends to the value 0.358 obtained for a planar diode (see Section 8.3.2). It can be 
+seen that the current ratio varies by less than 10% over the whole range of Ra which 
+has been plotted. If the diode is more strongly cut off then Ra is replaced by the 
+normalised radius of the space-​charge layer Rb. When the diode is just conducting 
+then the current is doubled, as it is in a planar diode, with results very similar to 
+those in Figure 8.6 [11].
+Early numerical simulations by Hartree suggested that two-​stream flow would 
+tend to Brillouin flow within a short time [7]. More recent simulations show that 
+two-​stream flow is unstable, when subject to small perturbations, leading to a flow 
+similar to Brillouin flow but with some turbulence [13]. Agafonov showed that 
+Brillouin flow could be seen as the limiting case of two-​stream flow [14]. These 
+conclusions, however, cannot explain key features of the experimental behaviour 
+of cut-​off magnetron diodes, which are reviewed in the next section. We shall see 
+that the experimental results mean that the principle of conservation of energy can-
+not apply to individual electrons and, therefore, that neither the Brillouin nor the 
+two-​stream model can be correct. However, it should be noted that these models 
+are still of value in throwing light on the problem and also because the results are 
+found to be useful for modelling magnetron oscillators and emitting sole CFAs (see 
+Chapters 15 and 16).
+8.6	
+Experimental Behaviour of Magnetron Diodes
+When a magnetron diode is conducting the current is space-​charge-​limited, provided 
+that the cathode emission is sufficient, and it decreases as cut-​off is approached, as 
+predicted by theory [9, 11]. When the diode is cut-​off, however, it is found that 
+there are major effects which cannot be explained by the theories discussed in the 
+Figure 8.14:  Dependence of the current in a magnetron diode on the applied voltage, with 
+the curve from Figure 8.6 (dashed) for comparison.

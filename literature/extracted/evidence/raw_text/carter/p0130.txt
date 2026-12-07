@@ -1,0 +1,141 @@
+Resonant Circuits
+95
+95
+3.2.1	
+The Properties of Resonant Circuits
+The equivalent circuit shown in Figure 3.2(a) is derived from the physics of the res-
+onator. Analysis of this circuit shows that the input impedance is given by
+	
+Z
+rQ
+j
+Q
+Q
+j
+U
+U
+U
+=
+−
+
+
+
+
++
+−
+
+
+
+
+1
+1
+0
+0
+0
+ω
+ω
+ω
+ω
+ω
+ω
+,	
+(3.1)
+where the resonant frequency is
+	
+ω0
+1
+=
+LC
+,	
+(3.2)
+the unloaded Q factor is
+	
+Q
+rC
+L
+r
+U =
+=
+1
+0
+0
+ω
+ω
+,	
+(3.3)
+and
+	
+rQ
+L
+C
+U =
+.	
+(3.4)
+Microwave resonators commonly have unloaded Q factors of at least 1000. They 
+can be made with values as high as 30,000 by careful design and manufacture. The 
+second term in the numerator of (3.1) is therefore small compared with unity and 
+can be neglected without serious error. The equation which results is then identical 
+to that for the parallel resonant circuit shown in Figure 3.2(b).
+	
+Z
+R Q
+Q
+j
+c
+U
+U
+=
++
+−
+
+
+
+
+1
+0
+0
+ω
+ω
+ω
+ω
+,	
+(3.5)
+where the ‘R over Q’ R Q
+(
+) is defined by
+	
+R
+Q
+L
+C
+rQ
+c
+U
+U
+=
+=
+	
+(3.6)
+and
+	
+Q
+R
+L
+R C
+U
+c
+c
+=
+=
+ω
+ω
+0
+0
+.	
+(3.7)
+The parallel resonant circuit is generally used in preference to that in Figure 3.2(a) 
+because it is simpler to analyse. At microwave frequencies it is difficult to assign 
+meanings to the circuit parameters C, L and Rc and it is usual to use the parameters 
+ω0, R Q
+c
+U and QU to describe the resonator. Equations (3.2), (3.6) and (3.7) enable 

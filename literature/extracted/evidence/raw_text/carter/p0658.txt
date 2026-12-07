@@ -1,0 +1,79 @@
+Magnetron Design
+623
+Experience suggests that ′
+R should have a value of about 2 for a wide range of 
+designs. Making use of (15.146) and (15.154) we can tabulate the anode and 
+cathode radii for a range of values of Nv. We recall that the length of the anode 
+should be small, compared with the free-​space wavelength, to avoid the excita-
+tion of longitudinal modes. Since this is an exceptionally high-​powered tube we 
+choose La =
+=
+0 16
+53
+.
+λ
+mm. Then the ratio of the anode current to the surface 
+area of the cathode can be calculated. If it is assumed that 75% of the electrons 
+are returned to the cathode then the cathode current is four times the anode 
+current so that the cathode current density can be calculated. The results of this 
+calculation are shown in Table 15.5.
+In a very high power CW magnetron the design is limited by the maximum 
+temperature of the vane tips rather than by the cathode current density. If the 
+power dissipated on the cathode is neglected the power dissipated by the is 
+anode is given by
+	
+P
+P
+P
+a
+dc
+rf
+=
+−
+,	
+(15.155)
+and the vane tip temperature is
+	
+T
+P L
+A
+T
+v
+a
+th
+v
+r
+=
++
+κ
+,	
+(15.156)
+where Lth is the thermal path distance to the cooling channel, κ is the thermal 
+conductivity of copper (401 W m−​1 K−​1),Av is the total cross-​sectional area of 
+the vanes normal to the heat flow, and Tr is temperature of the cooling channel. 
+The thickness of the vanes t( ) is chosen to that the ratio of the thickness to the 
+pitch is approximately 0.5. The pitch calculated from (15.146) is 20 mm, so let 
+us choose the vane thickness to be 12 mm. To cool the anode effectively water 
+cooling channels must be embedded in the vanes. Let us suppose that the effec-
+tive thermal path is 10 mm. The vane tip temperatures calculated assuming that 
+Tr = 293 K are shown in Table 15.5.
+All the numbers of vanes considered result in cathode currents which are com-
+fortably within the capability of thoriated tungsten [66, 68]. This is the preferred 
+choice of cathode material because a back-​bombardment power of around 14 kW 
+is anticipated. The experimental tube used a pure tungsten wire cathode which 
+was pre-​heated to 1870 °C and operated at 2100 °C. The cathode terminals were 
+water-​cooled to reduce the heating by back-​bombardment. The maximum anode 
+temperature must be less than 700 °C to avoid re-​crystallisation of the oxygen-​
+free high-​conductivity copper of which it is made. To allow a safety margin to 
+cover local hot-​spots the maximum temperature should be 500 °C (773 °K). It 
+is desirable to keep the number of vanes as small as possible to reduce problems 
+with excitation of the π −1 mode. Therefore we choose a 14-​vane anode.
+	v)	 Once the cathode and anode radii have been determined, the characteristic field 
+can be found from (15.23) and, hence, the magnetic flux density required. The 
+results are: B0
+0 019
+= .
+T and Bz = 0 121
+.
+T. We note that Bz is well below the sat-
+uration flux density for soft iron (see Section 19.4.1), and therefore no problems 

@@ -1,0 +1,128 @@
+Magnetrons
+582
+where C0 is the capacitance between the tip of a vane and the cathode and φ is the 
+phase difference between adjacent cavities. The resonant frequency of the cavity, 
+modified by the admittance of the inner space is given by
+	
+Y
+Y
+a
+k
+ω
+ω φ
+( )+
+(
+) =
+,
+.0 	
+(15.52)
+Substituting into this equation from (15.50) and (15.51) we obtain, after a little 
+rearrangement,
+	
+cos
+.
+φ
+ω
+ω
+= −
+⋅
+−
+(
+)
+1
+2
+1
+1
+0
+1
+1
+2
+2
+C
+C
+	
+(15.53)
+This is a low-​pass filter characteristic such that ω = 0 when φ = 0 and
+	
+ω
+ω
+ωπ
+=
++
+=
+1
+0
+1
+1
+4
+C
+C
+,	
+(15.54)
+when φ
+π
+=
+. Normally the capacitance between an anode vane and the cathode C0
+(
+) 
+is small compared with the capacitance between the vanes C1
+(
+) so that ωπ is slightly 
+less than ω1. Because the slow-​wave structure forms a closed circuit the only pos-
+sible values of φ are those for which there are an integral number of wavelengths 
+around the circuit. Thus
+	
+φ
+π
+n
+v
+v
+n
+N
+n
+N
+=
+=
+2
+0 1
+2
+;
+,
+,
+
+	
+(15.55)
+where Nv is the number of vanes in the anode and n is the mode number. Equation 
+(15.53) can be rearranged as
+	
+ω
+ω
+φ
+1
+0
+1
+1
+2
+1
+2
+1
+1
+=
++
+⋅−
+
+
+
+
+−
+C
+C
+cos
+,	
+(15.56)
+from which the dispersion curve can be calculated. Figure 15.15 shows examples of 
+dispersion curves calculated for a 12-​vane anode for two values of the ratio C
+C
+0
+1.
+Figure 15.14:  Equivalent circuit of one cavity of a magnetron anode.

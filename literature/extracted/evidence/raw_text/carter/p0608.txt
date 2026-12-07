@@ -1,0 +1,118 @@
+Basic Principles
+573
+and
+	
+E
+r
+V
+nV
+Rr
+R
+R
+R
+R
+n
+s
+c
+n
+n
+a
+n
+a
+n
+θ
+θ
+θ
+= −
+∂
+∂
+=
+−
+−
+
+
+
+
+(
+)
+−
+−
+1
+sin
+	
+(15.19)
+Figure 15.7 shows the variation of the tangential electric field between the cathode 
+and the anode for n = 3 4 5
+, , when Ra = 2. It can be seen that the tangential field falls 
+off rapidly with increasing distance from the surface of the anode and that the rate 
+of change increases with n. Figure 15.8 shows the arrow plot of the π-​mode field, for 
+one quadrant of an anode with 12 resonators, obtained from (15.18) and (15.19).
+When the phase shift per cavity is π the standing-​wave field is the sum of equal 
+forward and backward space-​harmonics as in the planar case. The amplitude of the 
+standing potential wave on the surface of the anode is related to the RF gap voltage 
+by (15.9) where p
+r N
+a
+v
+= 2π
+, Nv is the number of vanes and the gap between the 
+vane tips w
+p
+t
+=
+−. The amplitudes of the travelling waves are then
+	
+V
+wN
+r
+wN
+r
+V
+v
+a
+v
+a
+g
+1
+1
+4
+4
+=
+(
+)
+
+
+
+
+π
+sin
+.	
+(15.20)
+15.2.3	
+Threshold Condition for Oscillations
+The threshold voltage can be calculated by considering the conditions under which 
+electrons can just reach the anode. The RF field of a cylindrical anode is decom-
+posed into a pair of equal waves propagating in opposite directions whose tan-
+gential electric fields vary as exp j
+t
+n
+ω
+θ
+±
+(
+) where n (an integer) is the number of 
+wavelengths around the anode. The condition for constant phase is
+	
+d
+dt
+n
+s
+θ
+ω
+ω
+= ±
+= ±
+	
+(15.21)
+Figure 15.7:  Variation of the tangential electric field between the cathode and the anode 
+when Ra = 2 for three values of n.

@@ -1,0 +1,177 @@
+Pill-Box Cavity Resonators
+105
+105
+where p = 0 1 2
+, ,
+ and βm n
+, is the propagation constant of the TMm n
+, mode of the 
+circular waveguide found using (2.11) and (2.85). The resonant mode which satisfies 
+(3.41) is the TMm n p
+, , mode of the cavity. The z component of the magnetic field is 
+zero for all these modes and the field patterns can be deduced from Figure 2.15 by 
+placing the end walls of the cavity at planes where the transverse component of the 
+electric field is zero.
+The lowest mode is the TM010 mode where the frequency is equal to the cut-​off 
+frequency of the TM01 circular waveguide mode, and the electric field has only a z 
+component that does not vary with z. The field components are
+	
+E
+E J
+r
+j t
+z
+C
+=
+(
+)
+(
+)
+0
+0 β
+ω
+exp
+	
+(3.42)
+and, from (2.20),
+	
+H
+j
+E J
+r
+j t
+C
+θ
+ε
+µ
+β
+ω
+=
+(
+)
+(
+)
+0
+0
+0
+1
+exp
+,	
+(3.43)
+where βCa = 2 405
+.
+. Thus the resonant frequency is
+	
+ω0
+2 405
+= .
+.
+c
+a 	
+(3.44)
+The stored energy in the cavity can be calculated from the maximum values of 
+either the electric or magnetic field. Thus
+	
+W
+rhE dr
+z
+a
+=
+∫
+ε
+π
+0
+2
+0
+2
+2
+.	
+(3.45)
+Substituting for Ez from (3.42) gives
+	
+W
+h
+E
+J
+r r dr
+C
+a
+=
+(
+)
+∫
+π ε
+β
+0
+0
+2
+0
+2
+0
+.	
+(3.46)
+Evaluating the integral gives [2]
+	
+W
+ha E
+J
+ha E
+= (
+)⋅
+(
+) =
+ε
+π
+ε
+0
+2
+0
+2
+1
+2
+0
+2
+0
+2
+2
+2 405
+0 423
+.
+.
+.	
+(3.47)
+If the terminals of the equivalent circuit are chosen to be at the centres of the two 
+flat faces then the voltage across the cavity is
+	
+V
+E h
+0
+0
+=
+,	
+(3.48)
+so that, from (3.14), (3.44), (3.47), and (3.48)
+	
+R
+Q
+h
+a
+h
+a
+c
+U
+
+
+
+=
+=
+0 491
+185
+0
+0
+.
+.
+µ
+ε
+Ω	
+(3.49)

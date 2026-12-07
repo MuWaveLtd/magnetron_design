@@ -1,0 +1,156 @@
+Basic Principles
+569
+important to realise that the actual behaviour of the electrons is much more com-
+plex than is assumed in this simple model. We saw in Chapter 8 that, in practice, 
+the electrons execute complex cycloidal motions about guiding centres which are in 
+uniform motion. However, this motion is usually rapid compared with the drift of 
+the guiding centres so that it is effectively averaged out and does not play a major 
+role in the interaction. This is the justification for using a uniform hub as a model. 
+It is assumed that the RF field of the anode does not act on the electrons within 
+the hub. Its properties are therefore unchanged when electrons are drawn from it to 
+form the spokes. A more detailed discussion of the interaction in a magnetron can 
+be found in Section 15.6.
+15.2.1	
+Hub Model
+The DC potential within the space-​charge hub is given by (8.68)
+	
+V r
+e
+m B r
+r
+r
+z
+c
+( ) =
+−
+
+
+
+
+8
+1
+0
+2
+2
+2
+2
+2
+.	
+(15.1)
+We recall that this equation does not depend on any assumptions made about the 
+space-​charge distribution. The potential at the surface of the hub Vb
+(
+) is found by 
+setting r
+rb
+=
+ in this equation. Outside the hub the potential is given by (8.72)
+	
+V r
+e
+m B r
+r
+r
+r
+r
+e
+m B r
+r
+r
+z b
+c
+b
+b
+z b
+c
+( ) =
+−
+
+
+
+⋅
+
+
+
++
+−
+4
+1
+8
+1
+0
+2
+2
+4
+4
+0
+2
+2
+2
+ln
+b
+2
+2
+
+
+
+.	
+(15.2)
+Then the radial component of the DC electric field outside the hub is
+	
+E
+e
+m B r
+r
+r
+r
+z b
+c
+b
+0
+0
+2
+2
+4
+4
+4
+1
+1
+= −
+−
+
+
+
+
+.	
+(15.3)
+The radius of the hub can be determined in any particular case by numerical solu-
+tion of (15.2) when V
+Va
+=
+ at r
+ra
+=
+. The potential on the surface of the hub is then 
+found by substitution into (15.1). The angular velocity of an electron on the surface 
+of the hub is found to be
+	
+ωb
+b
+b
+e m V
+r
+=
+(
+)
+2
+0
+	
+(15.4)
+by using the principle of conservation of energy. It should be noted that this angu-
+lar velocity is not normally equal to the angular velocity of the travelling electro-
+magnetic wave on the anode.
+15.2.2	
+Interaction Field
+Although practical magnetrons have cylindrical geometry, it is helpful to examine 
+first the planar geometry shown in Figure 15.4 because that is sometimes used as an 

@@ -1,0 +1,185 @@
+Magnetrons
+572
+Figure 15.6 shows the electric field of two adjacent cavities when the cavity pitch 
+is equal to the distance between the cathode and the anode. It should be noted that 
+the x component of the field is strongest close to the surface of the anode and that 
+it decays rapidly with increasing distance towards the cathode. This justifies the use 
+of a single term in the expansion of the field.
+The analysis for circular geometry follows the same approach. Laplace’s equation 
+takes the form
+	
+1
+1
+0
+2
+2
+2
+r
+r r V
+r
+r
+V
+∂
+∂
+∂
+∂
+
+
+
++
+∂
+∂
+=
+θ
+.	
+(15.13)
+If there are n wavelengths around the anode then, separating the variables, the 
+potential takes the form
+	
+V r
+V r
+n
+r
+,
+cos
+.
+θ
+θ
+(
+) =
+( )
+(
+) 	
+(15.14)
+Substituting for V in (15.13) gives
+	
+1
+0
+2
+2
+r
+r r V
+r
+n
+r V
+r
+r
+∂
+∂
+∂
+∂
+
+
+
+−
+= .	
+(15.15)
+It can be shown by substitution that the general solution of this equation is
+	
+V
+Ar
+B r
+r
+n
+n
+=
++
+−	
+(15.16)
+where A and B are constants. The relationship between the constants is found by 
+applying the boundary conditions V = 0 when r
+rc
+=
+, and V
+V
+n
+s
+=
+(
+)
+cos
+θ when r
+ra
+=
+. 
+Substitution into (15.14) gives
+	
+V r
+V
+R
+R
+R
+R
+n
+s
+n
+n
+a
+n
+a
+n
+,
+cos
+θ
+θ
+(
+) =
+−
+−
+
+
+
+
+(
+)
+−
+−
+	
+(15.17)
+where R
+r rc
+=
+ and R
+r r
+a
+a
+c
+=
+. Then
+	
+E
+V
+r
+nV
+Rr
+R
+R
+R
+R
+n
+r
+s
+c
+n
+n
+a
+n
+a
+n
+= −∂
+∂
+= −
++
+−
+
+
+
+
+(
+)
+−
+−
+cos
+θ 	
+(15.18)
+Figure 15.6:  R.F. electric field of the π-​mode of a planar magnetron.

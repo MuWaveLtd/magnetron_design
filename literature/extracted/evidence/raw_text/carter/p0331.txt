@@ -1,0 +1,216 @@
+Electron Flow in Crossed Fields
+296
+296
+Substituting for t in (8.38) and then for y in (8.10) we recover the Child–​Langmuir 
+Law (5.16) which can be written in the form
+	
+eJ
+m
+h
+e
+m
+V
+h
+C
+c
+a
+c
+ε
+ω
+ω
+0
+0
+3
+0
+2
+2
+3
+2
+2
+9
+2
+= −
+⋅
+
+
+
+,	
+(8.39)
+where JC is the Child–​Langmuir current density in a planar diode in the absence of 
+a magnetic field and h is the distance between the cathode and the anode. It is not 
+possible to find an explicit solution of this kind for the magnetron diode. However, 
+eliminating Jy from (8.35) using (8.36), gives
+	
+y
+y
+t
+t
+t
+c
+c
+c
+c
+ω
+ω
+ω
+ω
+=
+−
+(
+)
+−
+(
+)
+1
+cos
+sin
+	
+(8.40)
+and, substituting for y
+y
+c
+ω
+(
+) from (8.10), we find that
+	
+2
+1
+1
+0
+2
+2
+2
+e
+m
+V
+h
+t
+t
+t
+a
+c
+c a
+c a
+c a
+⋅
+=
+−
+(
+)
+−
+(
+)
+
+
+
++
+ω
+ω
+ω
+ω
+cos
+sin
+,	
+(8.41)
+where ta is the transit time. Also, from (8.36) we find that
+	
+eJ
+m
+h
+t
+t
+y
+c
+c a
+c a
+ε
+ω
+ω
+ω
+0
+0
+3
+1
+= −
+−
+(
+)
+sin
+.	
+(8.42)
+Thus, from (8.42), (8.39), and (8.41) we can compute the ratio J
+J
+y
+C as a function 
+of the normalised transit time ωc at . At the Hull cut-​off condition y = 0 so that, from 
+(8.40), ω
+π
+c at = 2 when y
+h
+=  and J
+J
+y
+C →
+=
+9 4
+0 716
+π
+.
+.
+The ratio of the magnetic field to the cut-​off field BH
+(
+) at constant anode poten-
+tial Va
+(
+) can be written, using (8.12), as
+	
+B
+B
+eV
+m
+h
+H
+a
+c
+2
+2
+0
+2
+2
+1
+2
+= 
+
+
+
+−
+ω
+,	
+(8.43)
+which can be computed as a function of the normalised transit angle. We can there-
+fore plot the normalised current against the normalised magnetic field as shown in 
+Figure 8.5. At cut-​off the curve has infinite slope as the current drops abruptly to 
+zero [9] (see Worksheet 8.2).
+It is also interesting to enquire how the current varies with anode voltage at con-
+stant magnetic field. From (8.10)
+	
+V
+V
+y
+h
+a
+H
+a
+c
+= + 
+
+
+
+1
+2
+
+ω
+,	
+(8.44)
+so that, using (8.40) we can plot the normalised current against the normalised 
+voltage, with ωc at as a parameter, as shown in Figure 8.6. The current is zero until 

@@ -1,0 +1,41 @@
+Cooling
+371
+10.5	
+Cooling
+The greatest part of the heat generated in a tube is in the collector of a linear-​
+beam tube or gyrotron, or in the anode of a magnetron or gridded tube. The 
+body of the tube is heated by interception of electrons, and by RF losses in the 
+interaction structure. Thus attention must be paid to adequate cooling of all 
+parts of a tube. The different parts of the tube may be cooled by conduction, by 
+natural or forced convection of air or liquid, or by boiling liquid. These meth­
+ods are reviewed briefly below. All are ways of transferring heat from the very 
+high power density at the tube surface to some surface where the surface area is 
+larger, the power density is lower, and the heat can be dissipated more readily. It 
+is necessary to take care that the efficiency of the cooling system is not reduced 
+by the accumulation of dust, by contamination of coolants, or by corrosion of 
+the surfaces. It is also necessary to consider the ambient temperature conditions 
+in which the equipment will be stored and used. If the ambient temperatures fall 
+below freezing then it is necessary to ensure that liquid coolants do not freeze, 
+and have low enough viscosities for the cooling system to work properly when it 
+is started up. If the ambient temperatures are high then the efficiency of air cool­
+ing systems is reduced and there is a risk that liquid coolants may boil, or that 
+parts of the collector may overheat. General information about cooling systems 
+is to be found in [5–​6, 36].
+10.5.1	
+Conduction Cooling
+Low power tubes, such as helix TWTs, which generate not more than a few hundred 
+watts of heat can be cooled by conduction from the tube to a suitable heat sink. In 
+some mobile applications the heat sink can be the external surface of the vehicle 
+(e.g. an aircraft or a ship). In spacecraft the heat must be radiated into space and 
+heat pipes may be used to convey the heat from the tube to the radiating surface 
+[37]. Alternatively, radiating fins can be mounted directly on the outside of the col­
+lector. The tube is then mounted so that these fins are on the outside of the space­
+craft and can radiate directly into space.
+10.5.2	
+Air Cooling
+Natural, or forced, convection of air can be used to cool regions of a tube where 
+the power density is not too high. The usual method is to use an array of cooling 
+fins through which air can flow, or can be forced by a fan. This has the advantage 
+that it is not necessary to provide liquid coolants. It is important that the air intake 
+is fitted with an effective filter to prevent the accumulation of dust on the cooling 
+surfaces.

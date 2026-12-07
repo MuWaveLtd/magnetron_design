@@ -1,0 +1,68 @@
+Helix Slow-Wave Structures
+153
+153
+stability at high temperatures. It is important to maintain good thermal contact 
+between the support rods and the helix. This can be achieved by using assembly 
+methods which ensure that the rods exert a compressive force on the helix, or by 
+brazing the helix to the rods [4, 28]. The thermal analysis of rod supported helix 
+slow-​wave structures is discussed in [29, 30].
+The basic properties of the helix slow-​wave structure can be understood using 
+the methods of the previous section. Figure 4.14 shows two adjacent strips from a 
+developed (opened out) helix. From the geometry of the structure the pitch angle 
+ψ is given by
+	
+tan
+.
+ψ
+π
+=
+p
+a
+2
+	
+(4.65)
+The boundary conditions are now just
+	
+V l
+V
+l
+I
+l
+I
+l
+1
+2
+1
+2
+2
+2
+2
+2
+(
+) =
+−
+(
+)
+(
+) =
+−
+(
+)
+
+
+
+	
+(4.66)
+and the structure supports an azimuthal TEM wave whose phase velocity is deter-
+mined by the effective permittivity. If the helix is supported by a material whose 
+relative permittivity is unity then the axial phase velocity is expected to be
+	
+v
+c
+p =
+sin
+.
+ψ 	
+(4.67)
+It is found that this is not quite accurate for reasons which are explored below.
+Figure 4.14:  The geometry of the helix slow-​wave structure.

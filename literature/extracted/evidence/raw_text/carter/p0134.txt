@@ -1,0 +1,128 @@
+Resonant Circuits
+99
+9
+loss were that provided by the external resistance. If the external resistance is equal 
+the resistance of the circuit at resonance then Q
+Q
+L
+U
+=
+2.
+We may define a coupling factor K by
+	
+K
+R
+R
+Q
+Q
+c
+E
+U
+E
+=
+=
+	
+(3.19)
+so that
+	
+Q
+Q
+K
+U
+L
+=
++
+(
+)
+1
+.	
+(3.20)
+This effect is important in klystrons because both the beam loading and the exter-
+nal loading increase the bandwidths of the cavities and, therefore, of the tube. In 
+addition we shall see that variation of the external match presented to the output 
+of a klystron has an important effect upon the output gap voltage and on the effi-
+ciency of the tube. In magnetrons, changes in the match of the load lead to changes 
+in the frequency of oscillation, and of the output power, through frequency pulling.
+3.2.3	
+Excitation of Resonant Circuits
+Figure 3.6 shows the equivalent circuit of a resonator connected to a source whose 
+resistance is RS. The rate of change with time of the current drawn from the source is
+	
+dI
+dt
+C d V
+dt
+R
+dV
+dt
+V
+L
+=
++
+′
++
+2
+2
+1
+,	
+(3.21)
+where ′
+R represents the parallel combination of Rc with RS so that
+	
+1
+1
+1
+1
+′ =
++
+=
++
+R
+R
+R
+K
+KR
+c
+S
+S
+,	
+(3.22)
+where K is defined by (3.19). The voltage across the terminals of the resonant circuit 
+therefore obeys the differential equation
+	
+d V
+dt
+Q
+dV
+dt
+V
+R
+Q
+I
+t
+L
+L
+2
+2
+0
+0
+2
+0
+0
++
++
+= −
+′
+(
+)
+ω
+ω
+ω
+ω
+ω
+sin
+	
+(3.23)
+in which the equivalent circuit parameters have been replaced by their microwave 
+equivalents. The general solution of this equation for the case where the source 
+Figure 3.5:  Parallel resonant circuit with an external load.

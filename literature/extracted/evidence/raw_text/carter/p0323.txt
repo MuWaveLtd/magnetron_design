@@ -1,0 +1,27 @@
+Electron Flow in Crossed Fields
+288
+28
+Crossed-​field tubes include magnetron oscillators (see Chapter 15), and crossed-​
+field amplifiers and oscillators (see Chapter 16). In the older literature they are 
+sometimes referred to as ‘M-​type’ tubes, from their description in French as ‘Tubes 
+a Ondes Magnetique’. All tubes which are of continuing importance are of the 
+cylindrical, emitting cathode, type. Planar geometry has only been used in a few 
+experimental devices because cylindrical tubes are smaller, and lighter, for the same 
+performance. Injected beams, which tend to be unstable, were used in some low 
+power devices but are now, largely, obsolete.
+8.2	
+Crossed-​Field Electron Flow in Planar Geometry
+Electron flow in planar geometry is considered in this section, and the following 
+one, because it provides useful insights into the properties of electrons in crossed-​
+field flow. The cylindrical case, which is of greater practical importance is discussed 
+in Sections 8.4 and 8.5. Figure 8.2 shows a planar magnetron diode immersed in a 
+uniform magnetic field normal to the plane of the paper. An electron emitted from 
+the cathode is accelerated towards the anode by the electric field but the effect of the 
+magnetic field is to bend the trajectory as shown. As the magnetic field is increased, 
+at constant anode voltage, a point is reached where the electron can no longer reach 
+the anode. The current through the diode is then zero and it is said to be cut-​off or 
+magnetically insulated. Alternatively, the current ceases to flow if the anode voltage 
+is reduced, at constant magnetic field. Then the electron just grazes the surface of 
+the anode at the cut-​off potential Vc.
+Figure 8.1:  Types of crossed-​field device: (a) Planar injected beam, (b) Planar emitting 
+cathode, (c) Cylindrical injected beam, and (d) Cylindrical emitting cathode.

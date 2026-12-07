@@ -1,0 +1,33 @@
+Magnets
+754
+19.7	
+Permanent Magnet Design
+A permanent magnet system comprises one, or more, permanent magnets and may 
+include a soft iron yoke and pole-​pieces. The pole-​pieces may concentrate the flux 
+so that the flux density in the air gap is greater than the maximum which can be 
+achieved in the magnets. For initial design purposes it is possible to neglect the 
+reluctance of the soft iron parts of the circuit. The permanent magnets are then 
+designed to provide the magneto-​motive force required to produce the desired flux 
+in the air space, as described in Section 19.3.1. If the air space is between soft iron 
+pole-​pieces, which are not saturated, then its reluctance can be calculated using a 
+numerical solution of Laplace’s equation. It is usually important to minimise some 
+combination of the size, cost, and weight of the magnet.
+19.7.1	
+Permanent Magnets for Magnetrons and CFAs
+Early conventional magnetrons and CFAs employed Alnico magnets. The rela-
+tively low energy products and low remanence of these materials required the 
+use of large and heavy magnets, as shown in Figure 19.19(a) [2]. The higher 
+energy products of ferrite, and rare earth, materials allow the use of smaller 
+magnets, as shown in Figure 19.19(b). In some cases there may be iron pole-​
+pieces between the permanent magnets and the gap. Alternative versions of 
+both types of magnet exist with rotational symmetry about the vertical axis, 
+and the geometry may be annular instead of cylindrical. The general principles 
+of design are that the permanent magnet material should be located as close 
+to the air gap as possible, and that it should be operated close to its maximum 
+energy product.
+To illustrate the design procedure for a magnet of this kind let us suppose that we 
+wish to generate a uniform flux density Bg between cylindrical magnets of radius R 
+separated by a gap g. The flux density in the magnets must be greater than that in 
+the air gap because of the fringing field. Figure 19.20 shows one quadrant of the 
+Figure 19.18:  Pole-​piece design: (a) for uniform field in the pole-​piece, and (b) for uniform 
+field in the air gap.

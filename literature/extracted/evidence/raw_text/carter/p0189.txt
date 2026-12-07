@@ -1,0 +1,284 @@
+Slow-Wave Structures
+154
+154
+4.3.1	
+The Sheath Helix Model
+Although the helix is geometrically simple it is very difficult to analyse mathem-
+atically. The simplest analytical model treats the helix as a thin cylinder in which 
+conduction is only possible at an angle ψ to transverse planes, where ψ is the pitch 
+angle of the helix shown, in Figure 4.13 [10]. The region between the cylinder and 
+the shield is assumed to be filled with uniform dielectric material having relative 
+permittivity ε2. The component of the electric field in the direction in which the 
+cylinder conducts must be zero and therefore, in region 1  r
+a
+≤
+(
+),
+	
+E
+Ez
+θ
+ψ
+ψ
+1
+1
+0
+cos
+sin
++
+=
+	
+(4.68)
+and, in region 2 a
+r
+s
+≤
+≤
+(
+),
+	
+E
+Ez
+θ
+ψ
+ψ
+2
+2
+0
+cos
+sin
+.
++
+=
+	
+(4.69)
+The tangential electric field normal to the direction of conduction must be continu-
+ous so that
+	
+E
+E
+E
+E
+z
+z
+1
+1
+2
+2
+cos
+sin
+cos
+sin
+.
+ψ
+ψ
+ψ
+ψ
+θ
+θ
+−
+=
+−
+	
+(4.70)
+The current flow in the cylinder is in the direction of conduction and therefore the 
+tangential magnetic field must be continuous in this direction
+	
+H
+H
+H
+H
+z
+z
+θ
+θ
+ψ
+ψ
+ψ
+ψ
+1
+1
+2
+2
+cos
+sin
+cos
+sin
+.
++
+=
++
+	
+(4.71)
+These four equations define the boundary conditions at r
+a
+=
+. The boundary con-
+dition at r
+s
+= is E
+Ez
+θ =
+= 0. The axial components of both the electric and mag-
+netic field are non-​zero. Therefore the wave propagating on the structure cannot be 
+a pure TM or TE mode but is a hybrid of the two linked by the conduction angle 
+of the cylinder. A cylindrically-​symmetrical solution to this problem can be found 
+by assuming that all quantities vary in the z direction as exp j
+t
+z
+ω
+β
+−
+(
+)
+0
+. The radial 
+propagation constants are then
+	
+γ
+β
+ω
+γ
+β
+ε
+ω
+0
+0
+2
+2
+2
+0
+2
+2
+2
+0
+=
+−(
+)
+≤
+≤
+(
+)
+=
+−
+(
+)
+≤
+≤
+(
+)
+c
+r
+a
+c
+a
+r
+s .
+	
+(4.72)
+In practice β0
+2 is normally much greater than ω c
+(
+)
+2 and it is possible to use the 
+approximations γ
+γ
+β
+0
+2
+0
+=
+=
+ without serious error. For the TM fields
+	
+E
+A I
+r
+E
+A
+K
+s
+I
+r K
+s
+I
+s K
+r
+z
+z
+1
+1 0
+0
+2
+2
+0
+2
+0
+2
+0
+2
+0
+2
+0
+2
+=
+(
+)
+=
+(
+)
+(
+)
+(
+) −
+(
+)
+(
+)
+
+
+γ
+γ
+γ
+γ
+γ
+γ
+,	
+(4.73)
+where A1 and A2 are constants, since the z component of tangential electric field 
+must be zero when r
+s
+= . Similarly for the TE fields
+	
+H
+B I
+r
+H
+B I
+r
+C K
+r
+z
+z
+1
+1 1
+0
+2
+2 1
+2
+2
+1
+2
+=
+(
+)
+=
+(
+)+
+(
+)
+γ
+γ
+γ
+,	
+(4.74)

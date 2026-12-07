@@ -1,0 +1,79 @@
+Emission of Electrons from Metal Surfaces
+695
+few electron volts for typical metals. The Fermi Energy lies somewhat below that 
+of stationary free electrons outside the metal Es
+(
+), as shown in Figure 18.1. This 
+energy difference, known as the Work Function φ( ), depends upon the metal. It is 
+typically in the range 2 to 6 eV but is strongly dependent upon the condition of the 
+surface, including any contamination. Tables of work functions for metals can be 
+found in [2, 3].
+In the free electron model the electrons are assumed to be trapped in a rect-
+angular potential well, as shown by the dashed line in Figure 18.1. If an electron 
+escapes from the well, and its distance from the surface x
+( ) is large compared with 
+the atomic spacing, it moves in the potential of a positive image charge. This poten-
+tial, referred to the potential at the surface of the metal in the absence of emission, 
+is given by
+	
+V
+e
+x
+= 16
+0
+πε
+.	
+(18.1)
+The energy of the electron in this potential is shown by the solid curve in Figure 18.1. 
+At a distance of 1 µm (3000–​4000 atomic spacings) from the surface the potential 
+is 0.36 mV below the external potential. This model does not hold very close to the 
+surface where the atomic structure becomes important.
+In general, the probability that a quantum state with energy E is occupied is given 
+by the Fermi-​Dirac distribution function
+	
+p E
+E
+E
+kT
+F
+( ) =
++
+−
+
+
+
+
+1
+1
+exp
+,	
+(18.2)
+where T is the absolute temperature and k is Boltzmann’s constant 
+k =
+×
+(
+)
+−
+1 3806
+10 23
+.
+JK 1
+−. At T = 0 the function defined by (18.2) has the property 
+that p E
+E
+EF
+( ) =
+<
+1 when
+ and p E
+E
+EF
+( ) =
+>
+0 when
+ so that all the energy states 
+below the Fermi energy are filled, and all those above it are empty, as required. The 
+density of states is of the order of 1023 cm−​3 so that, at normal temperatures, the 
+energy difference between adjacent states is small compared with thermal energies. 
+As the temperature rises, some of the electrons have sufficient energy to move from 
+Figure 18.1:  Free electron model of a metal.

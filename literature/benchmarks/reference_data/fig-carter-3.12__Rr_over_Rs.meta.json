@@ -1,0 +1,33 @@
+{
+  "figure_id": "fig-carter-3.12",
+  "curve_id": "Rr_over_Rs",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "RMS roughness / skin depth",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "R_r/R_s",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "source_image": "embedded image xref 4099 on PDF p143",
+    "x_pixels": {
+      "0": 136.0,
+      "5": 1101.0
+    },
+    "y_pixels": {
+      "1": 803.0,
+      "2": 10.0
+    }
+  },
+  "fixed_parameters": {},
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.003
+  },
+  "derived_from_equation": null
+}

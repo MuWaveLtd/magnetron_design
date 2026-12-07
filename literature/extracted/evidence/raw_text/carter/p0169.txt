@@ -1,0 +1,40 @@
+134
+4	
+Slow-​Wave Structures
+4.1	
+Introduction
+The useful bandwidth of tubes based on the resonators described in the previous 
+chapter is limited to a few percent. The electric field which interacts with the elec-
+tron beam is essentially a standing wave restricted to a small region of space. The 
+R Q of the resonators is typically of the order of 100 Ω and the shunt impedance 
+is proportional to Q. Thus if Q is reduced to increase the bandwidth, the gap volt-
+age induced by a given RF beam current decreases. It eventually falls to a point 
+where the interaction with the beam is of no practical value. When wide band-
+width is required it is necessary to adopt a different approach and arrange for the 
+interacting electric field to be in the form of a travelling wave whose phase velocity 
+is approximately synchronous with the electron velocity. The interaction field is 
+smaller than is the case with a resonator but a strong interaction can be achieved 
+by maintaining synchronism over a much longer distance that the interaction gap 
+of a cavity resonator. This chapter deals with electromagnetic structures that sup-
+port electromagnetic waves having the properties required for interaction with an 
+electron beam. These are known as slow-​wave structures. Many types of slow-​wave 
+structure are used in microwave tubes and many more types have been considered 
+for potential use [1, 2]. There is a very extensive literature on the subject: these two 
+papers cite over 300 references. It is therefore only possible to consider the general 
+principles, and some of the more important types of structure, in the space avail-
+able in this book. The basic principles of uniform and periodic structures are dis-
+cussed in the subsections of this section. Practical slow-​wave structures of various 
+types are considered in Sections 4.2 to 4.6. The final section deals with methods for 
+measuring the properties of slow-​wave structures.
+4.1.1	
+Uniform Slow-​Wave Structures
+The essential property of any useful slow-​wave structure is that it should support 
+an electromagnetic wave having a longitudinal component of the electric field and 
+a phase velocity rather smaller than the velocity of light. Figure 4.1 shows the gen-
+eral arrangement of a cylindrical slow-​wave structure. The diagram is divided into 
+two concentric regions: the inner region r
+a
+< is empty and allows for the passage 
+of an electron beam; the outer region r
+a
+≥ supports the propagation of a slow 

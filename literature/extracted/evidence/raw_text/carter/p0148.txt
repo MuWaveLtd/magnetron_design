@@ -1,0 +1,166 @@
+Re-entrant Cavities
+113
+13
+where k
+c
+= ω
+ and the diagonal matrix GI is defined in [20]. Similarly in region III
+	
+hh
+G
+k
+ee
+III
+III
+III
+[
+] =
+( )
+
+[
+].	
+(3.69)
+The constants at the inner and outer boundaries of region II are related to one 
+another because the fields are solutions of Maxwell’s equations and this can be 
+expressed as
+	
+h
+hh
+U
+k
+e
+ee
+m
+II
+m
+II
+m
+m
+II
+m
+II
+
+
+
+=
+( )
+
+
+
+
+
+.	
+(3.70)
+Equation (3.70) can be rearranged as a partitioned matrix
+	
+h
+hh
+U
+k
+U
+k
+U
+k
+U
+k
+II
+II
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
+( )
+( )
+( )
+( )
+
+
+
+
+
+
+11
+1 2
+2 1
+2 2
+,
+,
+,
+,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+e
+ee
+II
+II
+…
+.	
+(3.71)
+Expansion of Ez in region II in terms of the basis functions in regions I and III yields
+	
+e
+P
+e
+I
+II
+[
+] = [ ][
+]
+1
+	
+(3.72)
+and
+	
+ee
+P
+ee
+III
+II
+[
+] = [
+][
+]
+2
+.	
+(3.73)
+Expansion of Hθ in regions I and III in terms of the basis functions in region 
+II yields
+	
+h
+Q
+h
+II
+I
+[
+] = [
+][
+]
+1
+	
+(3.74)
+Figure 3.14:  Arrangement of a cylindrical re-​entrant cavity resonator.

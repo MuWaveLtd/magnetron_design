@@ -1,0 +1,187 @@
+Slow-Wave Structures
+156
+156
+The addition of a uniform dielectric supporting medium between the helix and 
+the shield does not affect the inductance, but it multiplies the capacitance by the 
+effective relative permittivity [33]
+	
+ε
+γ
+γ
+ε
+γ
+γ
+γ
+γ
+γ
+eff
+a
+s
+a I
+a K
+a
+I
+a K
+s
+I
+0
+0
+2
+0
+0
+0
+1
+0
+1
+0
+0
+0
+1
+1
+1
+,
+(
+) = +
+−
+(
+)(
+)
+(
+)
+(
+)
++
+(
+)
+(
+)
+0
+0
+1
+0
+γ
+γ
+b K
+a
+(
+)
+(
+)
+
+
+
+
+
+
+.	 (4.80)
+where it has been assumed that γ
+γ
+2
+0
+=
+. Note that this expression differs from that 
+given in [31] which does not take account of the radial boundary conditions cor-
+rectly. The effect of the additional term (in braces) is most important if s a is close 
+to unity. When the dielectric loading is included (4.79) becomes
+	
+C
+C
+a
+s
+I
+a K
+s
+I
+s K
+a
+eff
+=
+(
+)
+−
+(
+)
+(
+)
+(
+)
+(
+)
+
+
+
+
+
+
+−
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+ε
+γ
+γ
+γ
+γ
+γ
+γ
+,
+	
+(4.81)
+In the derivation of these equations it was assumed that the phase velocity was small 
+enough for the quasi-​static approximation to be valid so that γ
+β
+0
+0
+
+ everywhere.
+The characteristic impedance of the slow-​wave structure is found by substitut-
+ing the values of L and C into (4.9). An alternative, and much more complicated, 
+expression for the characteristic impedance of a helix in free space can be derived 
+by integrating the Poynting vector to obtain the power flow [34]. The two methods 
+give identical numerical results.
+In practical slow-​wave structures the helix is supported within the shield by 
+dielectric support rods, as shown in Figure 4.13. If these are wedge-​shaped then 
+relative permittivity of the equivalent uniform dielectric is given by [31, 35]
+	
+ε
+θ
+π ε
+2
+1
+2
+1
+= +
+−
+(
+)
+N
+r
+,	
+(4.82)
+where there are N rods having relative permittivity εr each subtending an angle θ on 
+the axis. This equation can be derived by considering a coaxial line in which the cen-
+tral conductor is supported by wedge-​shaped rods. The problem is a quasi-​static one 
+in which the equipotentials are concentric circles. The capacitance between the two 
+conductors is therefore the parallel combination of the capacitances of the vacuum 
+and the dielectric regions. That leads directly to (4.82). When the rods have some other 
+shape, such as the ‘T’ shaped rods shown in Figure 4.15(a), the effective relative per-
+mittivity can still be determined from the capacitance. It is commonly assumed that 
+this can be done by separating the region between the helix and the shield into two or 
+more layers, and then finding the effective relative permittivity for each, using (4.82) 
+[36]. This method, which assumes that the equipotentials remain concentric circles, 
+actually leads to an upper bound of the capacitance and, therefore, of the effective 
+relative permittivity. It can be shown that a lower bound can be found by assuming 
+that the flux lines remain radial. This is an example of the method of Tubes and Slices 
+in which upper and lower bounds to the capacitance are calculated from the stored 
+energy using approximations to the field [37]. An alternative method for calculating 
+the effective relative permittivity from the stored energy is described in [38].

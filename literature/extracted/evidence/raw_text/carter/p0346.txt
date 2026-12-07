@@ -1,0 +1,55 @@
+Experimental Behaviour of Magnetron Diodes
+311
+31
+Figure 8.17. It can be seen that up to a critical anode voltage all the currents are 
+small, and the main cathode current is negative, indicating that more electrons are 
+landing on the cathode than are emitted by it. As the voltage is increased a point is 
+reached at which the main cathode current changes sign and then increases rapidly. 
+The zero of the main cathode current was interpreted as being the point at which 
+the energy of the bombarding electrons corresponded to a secondary electron emis-
+sion coefficient of unity. Thus, at higher voltages, the greater part of the anode cur-
+rent is from secondary electron emission.
+The maximum current boundary was explained qualitatively by observing that 
+the total current emitted from the cathodes must always be greater than, or equal 
+to, the anode current, that is
+	
+I
+I
+I
+p
+b
+e
+a
++
+−
+(
+) ≥
+δ
+1
+,	
+(8.87)
+where I
+I
+I
+p
+b
+a
+,
+and
+ are, respectively, the priming cathode current, the back-​
+bombardment current, and the anode current. The effective secondary electron 
+emission coefficient δe
+(
+) takes account of the angles of incidence of the bombard-
+ing electrons. The energy of the bombarding electrons increases as the anode volt-
+age increases. However, as shown in Section 18.3, the secondary electron emission 
+coefficient decreases with increasing primary electron energy, and eventually falls 
+below unity. Thus, at some point, the inequality in (8.87) can no longer be satisfied, 
+as the anode voltage is increased, and the anode current must fall to around that 
+emitted by the priming cathode.
+The work of Jepsen and Muller showed conclusively that the simple theory of the 
+magnetron diode was inaccurate. It was noted, on the basis of a very rough calcula-
+tion, that electron scattering based on collisions failed to explain the observations 
+Figure 8.17:  Division of current between the priming cathode and the main cathode of a 
+smooth-​bore magnetron diode.
+(copyright 1951, AIP Publishing, reproduced, with permission, from [15]).

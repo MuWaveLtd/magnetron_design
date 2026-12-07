@@ -1,0 +1,95 @@
+238 HIGH POWER MICROWAVES
+comparison to the gap. Under these circumstances, the frequency of a given mode is modified by 
+the axial modes according to the relation
+ 
+f
+f
+gc
+h
+g
+n
+g
+n
+(
+) = (
+) + 
+
+
+
+=
+…
+2
+0 2
+2
+4
+1 2 3
+,
+, , ,
+ 
+(7.4)
+where:
+h is the resonator length
+Clearly, mode competition will be an issue if h > λ. Typical experimental values for the reso-
+nator length are ~ .0 6λ, although relativistic magnetrons with h = 2λ have been reported in 
+X-band.22 Competition among axial modes frequently limits output power in experiments. The most 
+easily observed symptom is beating of the power pulse at the difference frequency, ∆f
+f
+f
+n
+g
+n
+g
+=
+−
++1
+.
+According to Equations 7.3 and 7.4, the size of a magnetron scales inversely with the oper-
+ating frequency f , or directly with the free-space wavelength λ. Figure 7.8 allows one to com-
+pare the resonator sizes for magnetrons operating at different frequency bands between roughly 
+1 and 10 GHz. In Table 7.1, for a number of US magnetrons,21,23,24 we compare the radii of the 
+cathode, anode, and the anode resonator—r r
+c
+a
+, , and rv—as well as the resonator length h, to λ; 
+6
+5
+4
+Frequency (GHz)
+3
+2
+1
+00
+Phase shift
+00
+10
+20
+30
+11
+Mode
+21
+31
+01
+π
+3
+π
+2π
+3
+4π
+3
+5π
+3
+2π
+FIGURE 7.7
+Dispersion relation, fn
+n
+= ω
+θ
+π
+(
+)
+∆
+2 , for the a6 magnetron. the azimuthal phase velocity of the π- 
+and 2π-modes are the same, although this occurrence is coincidental.
+FIGURE 7.8
+L-, S-, and X-band magnetrons, compared to a US penny. (Courtesy of L-3 Communications pulse 
+Sciences, formerly physics International, San Leandro, Ca.)

@@ -1,0 +1,233 @@
+Multipactor Discharges
+723
+18.8.1	
+Theory of Multipactor Discharges between Parallel Plates
+The theory of the multipactor discharge between parallel metal plates has been 
+discussed by a number of authors. The analysis presented here is based on that 
+given in [86, 99]1. It provides insight into the factors contributing to the existence 
+of multipactor discharges.
+Consider two plates located at y = 0 and y
+d
+=
+ with an RF voltage V
+t
+1 sin ω
+(
+) 
+between them. The equation of motion for an electron is
+	
+d y
+dt
+eV
+m d
+t
+2
+2
+1
+0
+=
+(
+)
+sin
+.
+ω
+	
+(18.51)
+If the electron is injected at x = 0 with velocity v0 when ω
+θ
+t =
+1 then its velocity at 
+time t is
+	
+dy
+dt
+eV
+m
+d
+t
+v
+=
+−
+(
+)+
+1
+0
+1
+0
+ω
+θ
+ω
+cos
+cos
+.	
+(18.52)
+A second integration gives the position of the electron as a function of time
+	
+y
+d
+eV
+m
+d
+t
+t
+v
+d
+t
+=
+−
+(
+)
+−
++
+{
+} +
+−
+(
+)
+1
+0
+2
+2
+1
+1
+1
+0
+1
+ω
+ω
+θ
+θ
+ω
+θ
+ω
+ω
+θ
+cos
+sin
+sin
+.	
+(18.53)
+If the electron reaches the second plate when ω
+θ
+t =
+2 then
+	
+1
+1
+0
+2
+2
+2
+1
+1
+2
+1
+0
+2
+1
+=
+−
+(
+)
+−
++
+{
+} +
+−
+(
+)
+eV
+m
+d
+v
+d
+ω
+θ
+θ
+θ
+θ
+θ
+ω
+θ
+θ
+cos
+sin
+sin
+.	
+(18.54)
+In order for the discharge to be resonant, the phase of the RF voltage when the 
+electron arrives at the second plate θ2
+(
+) must differ from the initial phase by an odd 
+multiple of π. Thus
+	
+θ
+θ
+π
+2
+1
+1 3 5
+=
++
+=
+n
+n
+;
+, , 	
+(18.55)
+Substituting this condition into (18.54) gives the RF voltage as a function of the 
+initial phase
+	
+V
+m
+e
+d
+d
+n v
+n
+1
+0
+0
+1
+1
+2
+=
+⋅
+−
+(
+)
++
+ω
+ω
+π
+π
+θ
+θ
+cos
+sin
+.	
+(18.56)
+We note that v0 only appears in the numerator of (18.56) and θ1 only in the denomi-
+nator. Thus, the minimum RF voltage for which multipactor can occur is given by 
+the value of θ1 which maximises nπ
+θ
+θ
+cos
+sin
+1
+1
+2
++
+ regardless of the value of v0. This 
+occurs when
+	
+tan
+.
+θ
+π
+1
+2
+= n
+	
+(18.57)
+1	 I am indebted to my colleague Dr Amos Dexter for making his lecture notes on this subject available to me.

@@ -1,0 +1,86 @@
+Slow-Wave Structures
+148
+148
+with the fields of the line move in the z direction. They may either pass close to 
+the surface of the line or, if the strips are sufficiently thick, through holes bored 
+through them.
+4.2.1	
+Ladder Line
+A ladder line is created by connecting all the strips together at each end as shown in 
+Figure 4.9(b). The boundary conditions are
+	
+V l
+V
+l
+V
+l
+V
+l
+1
+2
+1
+2
+2
+2
+0
+2
+2
+0
+(
+) =
+(
+) =
+−
+(
+) =
+−
+(
+) =
+
+
+
+,	
+(4.51)
+where V1 and V2 are the voltages on two adjacent lines. These conditions require that 
+there is a standing wave on each line such that
+	
+β
+φ
+π
+x
+l
+( ) =
+	
+(4.52)
+for all φ. Then the dispersion equation is
+	
+ω
+π
+φ
+π
+ε
+φ
+=
+( ) =
+⋅
+( )
+l v
+c
+l
+p
+eff
+1
+.	
+(4.53)
+The short circuits at the ends of the lines can be provided by the side walls of the 
+enclosing waveguide so no dielectric is necessary to support them. However, the 
+circuit is resonant at ω
+π
+=
+c l when there is no dielectric loading, so it is then of 
+little use as a slow-​wave structure. The structure becomes useful if the ladder line is 
+enclosed by a ridged waveguide (the Karp structure) or by a cruciform waveguide 
+(the Anti-​Karp structure) [16, 17]. Figure 4.10 shows examples of ladder line slow-​
+wave structures and their dispersion curves [1].
+Figure 4.9:  Planar slow-​wave structures: (a) Finite array of parallel lines, (b) Ladder line, 
+(c) Meander line, and (d) Inter-digital line.

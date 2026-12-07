@@ -1,0 +1,30 @@
+{
+  "figure_id": "fig-hpm-7.12",
+  "curve_id": "theory_solid",
+  "panel": "single",
+  "method": "digitised from figure",
+  "derived_from_equation": null,
+  "x": {
+    "quantity": "Bz/B*",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "I/I_L (current / Child-Langmuir current at Bz=0)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "tick columns 4.5 -> 0 and 544.5 -> 1.0 (0.1 every 54 px)",
+    "y": "tick rows 587 -> 0 and 39.5 -> 1.0 (0.1 every 54.75 px); embedded bitmap xref 2441"
+  },
+  "fixed_parameters": {
+    "geometry": "smooth-bore cylindrical magnetron, several A-K gaps (data)",
+    "source": "Orzechowski and Bekefi 1979"
+  },
+  "estimated_uncertainty": {
+    "x": "~0.005",
+    "y": "~0.01 (line width 4 px = 0.007)"
+  },
+  "notes": "Solid curve = theory ignoring cathode current; last row is the top of the vertical drop at Bz=B*."
+}

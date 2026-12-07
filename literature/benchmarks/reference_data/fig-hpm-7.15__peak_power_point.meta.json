@@ -1,0 +1,33 @@
+{
+  "figure_id": "fig-hpm-7.15",
+  "curve_id": "peak_power_point",
+  "panel": "single",
+  "method": "vector-extracted",
+  "x": {
+    "quantity": "axial magnetic field Bz",
+    "unit": "kG",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "voltage",
+    "unit": "kV",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "x=162.0 pt -> 0 kG, 332.8 pt -> 10 kG",
+    "y": "y=231.11 pt -> 0 kV, 89.8 pt -> 800 kV"
+  },
+  "fixed_parameters": {
+    "device": "MIT A6",
+    "mode": "2pi (n=6)",
+    "f_GHz": 4.55,
+    "r_c_cm": 1.58,
+    "r_a_cm": 2.11
+  },
+  "estimated_uncertainty": {
+    "x": "~0.03 kG",
+    "y": "~1 kV"
+  },
+  "derived_from_equation": null,
+  "notes": "Pixel data of the author's plotted curve; solid dot = peak-power operating point"
+}

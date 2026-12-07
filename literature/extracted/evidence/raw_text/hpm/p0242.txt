@@ -1,0 +1,164 @@
+7 Relativistic Magnetrons and MILOs 239
+TABLE 7.1  Dimensions of example Magnetrons and a Comparison of the Operating Frequency estimate from equation 7.3, Valid Only for π-Mode Operation in 
+Noninverted Magnetrons, with the actual Operating Frequency
+Example Magnetrons
+f (GHz)
+λ (cm)
+rc (cm)
+rc/λ
+ra (cm)
+ra/λ
+rv (cm)
+fπ (GHz) 
+Equation 7.3
+fπ/f
+h (cm)
+h/λ
+MIt a621 (2π)
+4.6
+6.5
+1.58
+0.24
+2.1
+0.32
+4.11
+na
+–
+7.2
+1.11
+MIt a621 (π)
+2.34
+12.8
+1.58
+0.12
+2.1
+0.16
+4.11
+3.73
+1.59
+7.2
+1.11
+MIt D621
+4.1
+7.3
+1.88
+0.26
+2.46
+0.34
+4.83
+na
+–
+1.88
+1.15
+MIt K821
+2.5
+12.0
+2.64
+0.22
+4.02
+0.34
+6.03
+3.73
+1.49
+2.64
+0.60
+LLNL21 (2π)
+3.9
+7.7
+1.58
+0.21
+2.11
+0.27
+4.25
+na
+–
+7.2
+0.94
+pI23
+1.1
+27.0
+1.27
+0.05
+3.18
+0.12
+8.26
+1.47
+1.34
+20
+0.74
+pI24
+2.8
+11.0
+1.26
+0.12
+2.1
+0.19
+4.20
+3.57
+1.28
+7.0
+0.64
+pIa
+8.3
+3.6
+0.67
+0.19
+1.35
+0.39
+2.20
+8.82
+1.06
+6.0
+1.67
+Inverted Magnetrons
+MIt M821
+3.7
+8.1
+4.26
+0.526
+2.9
+0.358
+1.28
+na
+–
+5.1
+0.59
+MIt M1021
+3.7
+8.1
+4.64
+0.573
+3.8
+0.469
+2.55
+na
+–
+4.6
+0.30
+NrL21
+3.2
+9.4
+21.3
+2.27
+19.4
+2.06
+na
+–
+5.1
+0.54
+SNL21
+3.1
+9.7
+6.79
+0.700
+5.22
+0.538
+3.68
+na
+–
+9.2
+0.95
+Source: Data are from the Massachusetts Institute of technology (MIt), Cambridge, Ma; Lawrence Livermore National Laboratory (LLNL), Livermore, Ca; physics International (pI, now 
+L-3 Communications—pulse Sciences), San Leandro, Ca; Naval research Laboratory (NrL), Washington, DC; Sandia National Laboratories (SNL), albuquerque, New Mexico.
+Note: the operating mode is denoted in parentheses.
+a Contact James Benford.

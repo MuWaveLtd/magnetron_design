@@ -1,0 +1,65 @@
+{
+ "figure_id": "fig-carter-15.27",
+ "curve_id": "power_100kW",
+ "panel": "single panel (Peak kilovolts vs Peak amperes)",
+ "method": "digitised from figure",
+ "x": {
+  "quantity": "peak anode current",
+  "unit": "A",
+  "scale": "linear"
+ },
+ "y": {
+  "quantity": "peak anode voltage",
+  "unit": "kV",
+  "scale": "linear"
+ },
+ "calibration": {
+  "x_pixels": [
+   101.0,
+   270.5,
+   445.0,
+   1132.5,
+   1302.0,
+   1471.0
+  ],
+  "x_values_A": [
+   0.0,
+   4.0,
+   8.0,
+   24.0,
+   28.0,
+   32.0
+  ],
+  "y_pixels": [
+   19.5,
+   257.5,
+   487.0,
+   719.5,
+   956.0
+  ],
+  "y_values_kV": [
+   24.0,
+   20.0,
+   16.0,
+   12.0,
+   8.0
+  ],
+  "source_image": "embedded 1497x1050 grey-scale image on PDF p. 632",
+  "max_fit_residual_A": 0.056,
+  "max_fit_residual_kV": 0.053
+ },
+ "fixed_parameters": {
+  "tube": "4J50",
+  "frequency_MHz": 9375,
+  "pulling_figure_MHz": 12,
+  "note": "peak (pulsed) values; axes exchanged relative to the usual I-V plot"
+ },
+ "estimated_uncertainty": {
+  "x": "+-0.15 A",
+  "y": "+-0.08 kV (line width ~4-5 px = 0.02 kV, grid fit +-0.07 kV)"
+ },
+ "derived_from_equation": null,
+ "kind": "constant_RF_output_power_contour",
+ "description": "contour of constant peak RF output power 100kW",
+ "power_kW": 100.0
+}

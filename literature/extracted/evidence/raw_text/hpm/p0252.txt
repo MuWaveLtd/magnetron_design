@@ -1,0 +1,60 @@
+7 Relativistic Magnetrons and MILOs 249
+and configurations have been explored; these materials are placed on the cathode stalk at the slight 
+bulge shown in the center of the magnetron in Figure 7.16. Placing a washer, or washers, with its 
+sharp edges in the mid-section of the resonator increased power by as much as an order of mag-
+nitude, as was originally shown by Craig et al.39 and quantified by Benford et al.24 More recently, 
+Saveliev et al. conducted a systematic investigation of magnetron cathodes comparing the perfor-
+mance of (1) smooth cylindrical cathodes with a variety of surfaces—velvet covered by a stainless 
+steel mesh, carbon fabric, a stainless steel mesh, or plain stainless steel; (2) carbon fiber discs; and 
+(3) pins.40 They found substantial variation in relativistic magnetron performance among the dif-
+ferent cathodes. In terms of peak power and energy per pulse, the cathode material that promoted 
+the most uniform emission—velvet covered by a stainless steel mesh—was the best performer. 
+Unfortunately, velvet cathodes evidenced considerable damage after 1000 shots, even though per-
+formance was still acceptable. The authors judged that stainless steel mesh without the velvet pro-
+vided a better compromise between lifetime, power, and energy per pulse.
+Although Phelps et al. eliminated axial end loss in an early experiment by feeding electrical 
+power to the cathode from both ends,41 the more common approach has become the use of the end-
+caps, shown in Figure 7.16. Note from the figure that the endcaps are rounded, to reduce the electric 
+fields at their surfaces. In experiments, the endcaps may be coated with Glyptal, a substance that 
+inhibits electron emission. Unfortunately, Glyptal coatings are easily damaged and must be replaced 
+rather frequently. Saveliev et al. showed that endcaps almost doubled the efficiency, to 24%, in an 
+L-band rising-sun magnetron operating at more than 500 MW.40 Lopez et al. similarly found that 
+the use of endcaps reduced the axial current loss from 80% of the total magnetron current to as little 
+as 12% in a variant of the A6 magnetron38 with an aluminum cathode coated with Glyptal, except 
+at the mid-section of the resonator, where 1 mm carbon fibers were glued to the cathode. Double 
+endcaps play additional desirable roles, defining the mode structure, suppressing axial mode com-
+petition, and maximizing the electric field in the mid-section of the resonator.
+Leach et al.4 found that using a relatively thin dielectric coating on a polished graphite endcap 
+in an A6 magnetron with radius that extends beyond the cathode radius decreased the leakage cur-
+rent from over 1 kA down to about 10 A. If the annular electron leakage current from the endcap 
+with a dielectric coating is not completely suppressed, then a permanent magnet placed inside the 
+endcap gives the possibility to deposit this flow significantly closer to the cathode edge than without 
+the permanent magnet to avoid electron bombardment of the vacuum window.
+As a final point, remember that axial current flow cannot be eliminated, since the axial current 
+flow completes the circuit for the radially directed current in the spokes and because that current flow 
+creates an azimuthal magnetic field and an axial E
+B
+r ×
+θ electron drift. However, axial flow off the 
+end of the cathode, beyond the circuit including radial spoke flow, is a loss and should be suppressed.
+Extraction of microwaves from relativistic magnetrons employs two rather different techniques. 
+The most commonly used is radial extraction from the ends of one or more of the anode cavities 
+into the fundamental mode of the output waveguide. Sze et al.42 measured the effect of extraction 
+through multiple ports. In their experiments, frequency did not depend on the number of extrac-
+tion ports and mode shifting did not occur. However, there was an optimum number of waveguides. 
+Figure 7.17 shows that the maximum power from the A6 magnetron was obtained most easily with 
+three waveguides, although six gave the same power. Power per waveguide declined steadily as the 
+number of waveguides increased to four, and then was roughly constant. The cavity quality factor Q 
+(see Chapter 4) was reduced as more openings were made in the resonator. RF field declined with Q, 
+and the tradeoff between cavity RF field and output power was optimized with three output resonators. 
+We note that extraction from every other vane effectively creates a rising-sun configuration.26
+Axial extraction of microwave power has also been used with two variations. Ballard et al. 
+extracted from a magnetron with inverted polarity by using a downstream mode converter.43 Kovalev 
+et al.44 tapered the magnetron resonator structure in the axial direction to merge with an output 
+waveguide using a method called diffraction coupling in Russian works, making a gradual transition 
+from the RF impedance of the magnetron to free-space impedance, as shown in Figure 7.18. In this 
+9.1 GHz magnetron with an eight-cavity anode, they claimed an output power in excess of 500 MW 
+at 13%–15% efficiency. Daimon and Jiang45 used particle-in-cell simulations to demonstrate that 
+there was a design flaw in the Kovalev et al. experiment; the diameter of the output antenna was 
+below cutoff so that they were measuring evanescent modes instead of radiating modes. Fuks and 
+Schamiloglu46 further optimized the design of Daimon and Jiang and used a transparent cathode 

@@ -1,0 +1,183 @@
+Magnetrons
+622
+too large then the potential difference between the surface of the space charge 
+layer and the anode is small and the tube efficiency is low.
+In the π mode the normalised tangential RF field on the surface of a planar 
+hub obtained from (15.11) is
+	
+E
+x d
+E
+x h
+d p
+h p
+d
+h
+p
+x
+x
+,
+,
+sinh
+sinh
+exp
+.
+(
+)
+(
+)
+=
+(
+)
+(
+)
+≈
+−
+(
+)
+(
+)
+π
+π
+π
+	
+(15.147)
+The approximation in (15.147) is valid if d p > 2. Then a figure of merit (the 
+Slater ratio) can be defined by
+	
+R
+E
+x d
+E
+x h
+h
+d
+p
+x
+x
+= −
+(
+)
+(
+)
+=
+−
+(
+)
+ln
+,
+,
+.
+π
+	
+(15.148)
+We expect that empirical evidence will suggest the best value of R for optimum 
+interaction. Eliminating Bz between (8.12) and (8.25) gives
+	
+V
+V
+d
+h
+d
+h
+a
+H
+=
+−
+
+
+
+
+2
+.	
+(15.149)
+Solving for d h gives
+	
+d
+h
+V
+V
+a
+H
+= −
+−
+1
+1
+.	
+(15.150)
+Then, substituting into (15.148), we have
+	
+R
+h
+p
+V
+V
+a
+H
+=
+−
+π
+1
+.	
+(15.151)
+In this equation the inaccessible variable d has been replaced by the ratio of 
+the anode voltage to the cut-​off voltage. It is not possible to find an equivalent 
+closed-​form expression for circular geometry, so (15.151) is adapted by assuming 
+that the planar parameters can be defined in terms of the circular parameters by
+	
+h
+r
+r
+a
+c
+=
+−
+,	
+(15.152)
+and
+	
+p
+r
+r
+N
+a
+c
+v
+=
++
+(
+)
+π
+.	
+(15.153)
+This definition of p assumes that it is the mean circumference of the interaction 
+region which matters. Note that p is not the pitch of the circular anode. The fig-
+ure of merit for a cylindrical magnetron, known as the Modified Slater Factor, 
+is therefore given by
+	
+′ =
+−
++
+
+
+
+
+−
+R
+N
+r
+r
+r
+r
+V
+V
+v
+c
+a
+c
+a
+a
+H
+1
+.	
+(15.154)

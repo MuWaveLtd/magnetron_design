@@ -1,0 +1,27 @@
+258 HIGH POWER MICROWAVES
+efficiency. Figure 7.27 shows a comparison of particle-in-cell simulation results for three versions 
+of the A6 magnetron, one with a solid cathode, the other using cathode priming,2 and the third using 
+a six-emitter transparent cathode. It is clear that the transparent cathode leads to the quickest spoke 
+formation and highest power operation. These results have been validated in experiment.33 With 
+proper selection of applied magnetic field and with the transparent cathode azimuthally oriented for 
+optimum performance, mode competition can be completely eliminated.25
+The success of the transparent cathode can be attributed to the cathode self-consistently provid-
+ing three means of priming2: cathode priming, electric priming, and magnetic priming, the latter 
+being attributed to the self-magnetic field around each emitter attributed to the longitudinal currents 
+flowing from the cathode (see Problem 7.13).
+Most recently, Fuks and Schamiloglu proposed an A6 magnetron with no physical cathode.68,69 An 
+electron beam is injected axially upstream from the A6 magnetron interaction region. The dimen-
+sions are selected such that a virtual cathode forms at the axial location where a physical cathode 
+would be situated. Preliminary particle-in-cell simulation results suggest efficiencies approaching 
+80% using this configuration. The added benefit of this type of magnetron is that the pulse shortening 
+would be minimized and cathode lifetime would be considerably longer since there is no physical 
+cathode to suffer ion back bombardment. This configuration is presently under active investigation.
+7.5.1.2  efficiency: Limiting axial current loss 
+and radial versus axial extraction
+The efficiency we used in Equation 7.11 in fact combines several efficiencies, all of which are 
+multiplicative in effect: (1) the efficiency of microwave generation, ηµ; (2) the efficiency of power 
+extraction from the device, ηex; (3) the mode conversion efficiency, ηmc, if a mode converter is used 
+FIGURE 7.26
+Seven-magnetron module at physics International, now L-3 Communications pulse Sciences. 
+the configuration shown produced the best phase locking among all possibilities considered. 
+(From Levine, J. et al., Proc. SPIE, 1226, 60, 1990. With permission.)

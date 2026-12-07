@@ -1,0 +1,256 @@
+Emission and Breakdown Phenomena
+724
+If the RF voltage is greater than the minimum, electrons can reach the second elec-
+trode with a range of initial phases. An electron whose initial velocity v0
+( ) is zero 
+can only reach the second plate if it is emitted in the positive half-​cycle of the RF 
+voltage. If v0
+0
+> then the electron can still reach the second plate if it is emitted into 
+a slightly retarding field, and the limiting phase, beyond which the electron cannot 
+escape from the surface, is negative.
+A sustained discharge can only exist if there is phase focusing as described 
+above. Thus two electrons which leave the first plate at slightly different times arrive 
+at the second plate with a smaller time interval between them. This is expressed 
+mathematically by
+	
+d
+d
+θ
+θ
+2
+1
+1
+< .	
+(18.58)
+If this condition is not satisfied then the electrons drift away from the resonant 
+condition over a number of cycles. Differentiating (18.54) with respect to θ1 gives
+	
+eV
+m
+d
+d
+d
+d
+d
+1
+0
+2
+1
+1
+2
+1
+1
+2
+1
+2
+1
+1
+ω
+θ
+θ
+θ
+θ
+θ
+θ
+θ
+θ
+θ
+θ
+−
+
+
+
+
+−
+−
+(
+)
+−
++
+
+cos
+sin
+cos
+cos
+
+
+
+
+
++
+−
+
+
+
+=
+v
+d
+d
+0
+2
+1
+1
+0
+θ
+θ
+.
+
+(18.59)
+When d
+d
+θ
+θ
+2
+1
+1
+= the limiting phase satisfies
+	
+cos
+sin
+cos
+.
+θ
+θ
+θ
+θ
+θ
+1
+2
+1
+1
+2
+=
+−
+(
+)
++
+	
+(18.60)
+Substituting the resonant condition from (18.55) we find that this is identical 
+to the phase given by (18.57). The second limit for the phase is found by setting 
+d
+d
+θ
+θ
+2
+1
+1
+= − to give
+	
+eV
+m
+d
+v
+1
+0
+1
+2
+1
+1
+2
+0
+2
+ω
+θ
+θ
+θ
+θ
+θ
+−
+−
+−
+(
+)
++
+{
+} =
+cos
+sin
+cos
+.	
+(18.61)
+Applying the condition for resonance we obtain
+	
+2
+2
+1
+1
+0
+0
+1
+cos
+sin
+.
+θ
+π
+θ
+ω
++
+= −
+n
+m
+d v
+eV
+	
+(18.62)
+To eliminate V1 (18.56) is rewritten as
+	
+n
+m
+d
+d
+n v
+eV
+π
+θ
+θ
+ω
+ω
+π
+cos
+sin
+.
+1
+1
+0
+0
+1
+2
++
+=
+−
+(
+) 	
+(18.63)
+Dividing (18.63) by (18.62), and rearranging gives
+	
+tan
+.
+θ
+π
+ω
+πω
+π
+1
+0
+0
+2
+0
+4
+2
+4
+= −
++
++
+−(
+)
+n v
+d
+v
+n
+d
+n
+v
+	
+(18.64)

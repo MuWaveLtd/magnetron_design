@@ -1,0 +1,315 @@
+244 HIGH POWER MICROWAVES
+TABLE 7.4  Comparison of the Calculated and Measured Cold Frequencies for the π- and 2π-Modes 
+of the A6 Magnetron to the Hot Frequency with Electrons8
+π-Mode
+2π-Mode
+Calculated cold frequency (GHz)
+2.34
+4.60
+Measured cold frequency (GHz)
+2.41
+4.55
+Measured hot frequency (GHz)
+2.3
+4.6
+TABLE 7.3  Comparison of Experimental and Simulation Results for the University of New 
+Mexico’s A6 Magnetron and A6 MDO
+Example 
+Magnetrons
+f (GHz)
+V (MV)
+I (kA) Z = V/I (Ω)
+B (T) P (GW) t (ns)
+E (J)
+η (%)
+N
+Mode
+Experimental Results
+UNM A6
+2.9
+0.26
+5
+52
+0.5
+0.14
+12
+1.7
+10.8
+6
+π
+UNM A6 MDO
+2.57
+0.36
+3.71
+97
+0.51
+0.85
+30
+26
+63.5
+6
+4π/3
+Simulation Results
+UNM A6 Ideal
+4
+0.26
+10
+26
+0.45
+0.33
+12
+4
+14
+6
+2π
+UNM A6 Distorted
+2.9
+0.26
+5.4
+48
+0.51
+0.15
+12
+1.8
+10.7
+6
+π
+UNM MDO
+2.58
+0.35
+2.58
+136
+0.47
+0.64
+30
+19
+71.1
+6
+4π/3
+TABLE 7.2 Selection of Experimental Results for Magnetrons
+Example 
+Magnetrons
+f (GHz)
+V (MV)
+I (kA)
+Z = V/I (Ω) B (T)
+P (GW)
+t (ns)
+E (J)
+η (%)
+N
+Mode
+MIT A621
+4.6
+0.8
+14
+57
+1.0
+0.5
+30
+15
+4
+6
+2π
+MIT D621
+4.1
+0.3
+25
+12
+0.49
+0.2
+30
+6
+3
+6
+2π
+MIT K821
+2.5
+1.4
+22
+64
+0.54
+0.05
+30
+1.5
+0.2
+8
+π
+LLNL21
+3.9
+0.9
+16
+56
+1.6
+4.5
+16
+72
+30
+6
+2π
+SRINP 132
+2.4
+1.1
+4
+275
+1.2
+2.0
+50
+100
+45
+6
+π
+SRINP 232
+2.4
+0.45
+6
+75
+0.4
+0.8
+300
+240
+30
+6
+π
+IAP 132
+9.1
+0.6
+7
+86
+0.6
+0.5
+20
+10
+12
+8
+π
+IAP 232
+9.2
+0.95
+40
+24
+1.0
+4.0
+15
+60
+11
+8
+π
+PI23
+1.1
+0.8
+34
+24
+0.85
+3.6
+10
+36
+13
+6
+π
+PI32
+2.8
+0.7
+20
+35
+1.0
+3.0
+20
+60
+20
+6
+π
+PI32
+8.3
+1.0
+30
+33
+1.0
+0.3
+10
+3
+0.1
+6
+π
+UNM A633
+2.9
+0.26
+5
+52
+0.5
+0.14
+12
+1.7
+10.8
+6
+π
+UNM A6 MDO34
+2.57
+0.36
+3.71
+97
+0.51
+0.85
+30
+26
+63.5
+6
+4π/3
+Inverted Magnetrons
+MIT M821
+3.7
+1.7
+4
+425
+0.46
+0.4
+30
+12
+12
+8
+π
+MIT M1021
+3.7
+1.6
+9
+178
+0.7
+0.5
+30
+15
+3
+10
+π
+NRL21
+3.2
+0.6
+5
+120
+0.25
+0.5
+30
+15
+17
+54
+π
+SNL21
+3.1
+1.0
+10
+100
+0.3
+0.25
+50
+12
+3
+12
+π
+Source: Data are from the Massachusetts Institute of Technology (MIT), Cambridge, MA; Lawrence Livermore 
+National Laboratory (LLNL), Livermore, CA; Scientific-Research Institute of Nuclear Physics (SRINP), 
+Tomsk, Russia; Institute of Applied Physics (IAP), Nizhny Novgorod, Russia; Physics International (PI, 
+now L-3  Communications Pulse Sciences), San Leandro, CA; Naval Research Laboratory (NRL), 
+Washington, DC; Sandia National Laboratories (SNL), Albuquerque, NM; University of New Mexico 
+(UNM), Albuquerque, NM.
+Note: The parameters in the columns are, from left, the frequency, voltage, current, impedance, magnetic field, 
+output power, pulse length, energy per pulse, efficiency, number of cavities in the anode, and operating 
+mode.

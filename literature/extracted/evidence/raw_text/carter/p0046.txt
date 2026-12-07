@@ -1,0 +1,65 @@
+Principles of Operation
+11
+1
+where P2,loss is the RF loss at the fundamental frequency. Then the circuit efficiency 
+can be defined by
+	
+ηc
+loss
+P
+P
+P
+=
++
+2
+2
+2,
+.	
+(1.21)
+If, in addition, the RF input power is small enough to be neglected, and the tube 
+does not have a depressed collector then the RF efficiency is
+	
+η
+η η
+rf
+e
+c
+=
+.	
+(1.22)
+1.3.6	
+Bandwidth
+The AM/AM, and AM/PM, curves depend upon the frequency of the input signal. 
+Then the transfer function of the amplifier may be written H
+Vin
+ω,
+(
+). Figure 1.6 shows 
+a typical graph of the RF output power of an amplifier as a function of frequency. 
+This graph may be plotted at constant input power, or showing the saturated output 
+power at each frequency. The bandwidth is defined in terms of the frequencies at which 
+the power falls below the maximum by a specified amount (e.g. 1 dB bandwidth). This 
+may be expressed in absolute terms or as a percentage of the centre frequency. The 
+figure also shows that the output power may vary within the band and this can affect 
+the system in which the tube is employed. These ripples are normally greatest when the 
+tube is not saturated and are reduced at saturation by the effects of gain compression. 
+The custom of using a decibel scale for this graph can be misleading. It is important 
+to remember that a change of −1 dB represents a reduction in power by 20% and a 
+change of −3 dB a reduction of 50%. Similar graphs of efficiency, small-​signal gain, 
+and saturated gain against frequency can also be plotted. The bandwidth specified for 
+a tube may be to permit rapid changes in frequency (as in frequency-​agile radar), or to 
+enable it to be used with multiple and modulated signals (see Section 1.6).
+In addition to power at harmonics of the input frequency the output of a tube 
+may also include non-​harmonic power under some operating conditions (for 
+example during the rise and fall of the pulse during pulsed operation). These out-​
+of-​band emissions are undesirable, and limits are usually specified to avoid interfer-
+ence with other systems. For example it has been known for out-​of-​band emissions 
+from marine radar, and from industrial microwave ovens, to interfere with micro-
+wave communication links. The tube also contributes to the noise in the system as 
+discussed in Section 1.6.1.
+1.3.7	
+The Electromagnetic Structure
+The electromagnetic structures used to modulate the electron stream, and to extract 
+power from it, can be divided into three groups:
+•	 Fast-​wave structures in which the phase velocity of travelling waves is greater 
+than the velocity of light (Chapter 2).

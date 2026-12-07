@@ -1,0 +1,90 @@
+Measurement of Cavity Parameters
+129
+129
+agreeing with the formula for a narrow aperture in [32]. Substituting in (3.107) from 
+(3.105) and (3.112) gives a closed-​form expression for the coupling factor.
+	
+K
+a
+w a
+w
+a
+w
+a
+a
+d
+a
+a
+d
+Q
+g
+U
+=
+−
+(
+)
+⋅
+(
+)
+
+
+
+
+
+⋅
++
+
+
+
+
+1
+2
+2 1
+2
+2
+2
+2
+2
+2
+2
+2
+β
+π
+sin
+.	
+(3.114)
+The coupling factor computed from the distributed circuit model is almost exactly 
+proportional to w a
+(
+)
+4 up to w a = 0 6. . The results computed from (3.114) agree 
+with this very closely up to w a = 0 4. (see Model 1 in Worksheet 3.6). In principle 
+this method can be used to find the loaded Q of any cavity but formulae are not 
+available, in general, for the polarizability of rectangular apertures taking account 
+of adjacent boundaries.
+The lumped-​element equivalent circuit of an iris-​coupled cavity is shown in 
+Figure 3.25 where the components with suffix c represent the properties of the cav-
+ity. The waveguide has characteristic impedance Zg and is terminated by an exter-
+nal load which we shall assume is matched to the waveguide. The iris is represented 
+by the reactance XA, computed using (3.110). By comparing the input impedance of 
+this network when ω
+ω
+=
+0 with that of the distributed circuit in Figure 3.23(b) it can 
+be shown that, when the cavity is square, k = 1 π. This result is independent of the 
+reactance of the aperture, or of the choice of characteristic impedance of the wave-
+guide. It is tempting to interpret k as the fraction of the circulating current which 
+is intercepted by the aperture. But considerations of symmetry would then require 
+k = 1 4 (since the reactance of the aperture has already been adjusted for the frac-
+tion of the longitudinal current in the waveguide intercepted by it). It is found that 
+there is good agreement between this model with k = 1 π (Model 2 in Worksheet 
+3.6) and the distributed circuit model described above. The equivalent circuit model 
+is useful because it is valid for any cavity if the values of k and X A can be found.
+3.7	
+Measurement of Cavity Parameters
+Although it is possible to compute the properties of any microwave cavity to good 
+accuracy using computational electromagnetics, it is desirable to confirm the results 
+by cold test measurements. The parameters to be measured include the resonant 
+frequency, R/Q, unloaded Q and external Q. In addition it may be useful to map 
+the electric field intensity and to identify higher-order modes. The measurements 
+Figure 3.25:  Equivalent circuit of an iris-​coupled cavity.

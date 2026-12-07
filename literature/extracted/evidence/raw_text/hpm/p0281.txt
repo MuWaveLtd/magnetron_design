@@ -1,0 +1,48 @@
+278 HIGH POWER MICROWAVES
+Black, W.M. et al., a high power magnetron for air breakdown studies, in Technical 
+Digest, 1980 International Electron Devices Meeting, Washington, DC, 1979, p. 
+180.
+ 71. Ballard, W.p., private communication to Benford, J.N.
+ 72. Vintizenko, I.I., Sulakshin, a.S., and Chernogalova, L.F., Generation of microsec-
+ond-range microwave pulses in an inverted relativistic magnetron, Sov. Tech. Phys. 
+Lett., 13, 256, 1987.
+ 73. Liu, M. et al., rF mode switching in a relativistic magnetron with diffraction output, 
+Appl. Phys. Lett., 97, 251501, 2010.
+ 74. Liu, M. et al., Frequency switching in a relativistic magnetron with diffraction out-
+put, J. Appl. Phys., 110, 033304, 2011.
+ 75. Liu, M. et al., Frequency switching in a 12 -cavity relativistic magnetron with axial 
+extraction of radiation, IEEE Trans. Plasma Sci., 40, 1569, 2012.
+ 76. Slater, J., Microwave Electronics, Van Nostrand, New York, 1950, p. 309.
+ 77. Lovelace, r.V. and Young, t.F.t., relativistic hartree condition for magnetrons: 
+theory and comparison with experiments, Phys. Fluids, 28, 2450, 1985.
+ 78. Creedon, J., relativistic Brillouin flow in the high ν/γ diode, J. Appl. Phys., 46, 
+2946, 1975.
+ 79. haworth, M.D. et al., Significant pulse-lengthening in a multigigawatt magnetically 
+insulated transmission line oscillator, IEEE Trans. Plasma Sci., 26, 312, 1998.
+ 80. Calico, S.e. et al., experimental and theoretical investigations of a magnetically 
+insulated line oscillator (MILO), Proc. SPIE, 2557, 50, 1995.
+ 81. haworth, M.D., Luginsland, J.W., and Lemke, r.W., evidence of a new pulse- shortening 
+mechanism in a load-limited MILO, IEEE Trans. Plasma Sci., 28, 511, 2000.
+ 82. haworth, M.D. et al., Improved electrostatic design for MILO cathodes, IEEE Trans. 
+Plasma Sci., 30, 992, 2002.
+ 83. an unreferenced design by ashby mentioned in the next reference.
+ 84. eastwood, J.W., hawkins, K.C., and hook, M.p., the tapered MILO, IEEE Trans. 
+Plasma Sci., 26, 698, 1998.
+ 85. Clark, M.C., Marder, B.M., and Bacon, L.D., Magnetically insulated transmission 
+line oscillator, Appl. Phys. Lett., 52, 78, 1988.
+ 86. Dwivedi, S. and Jain, p.K., Design expressions for the magnetically insulated line 
+oscillator, IEEE Trans. Plasma Sci., 41, 1549, 2013.
+ 87. Fan, Y.-W. et al., recent progress of the improved magnetically insulated transmis-
+sion line oscillator, Rev. Sci. Instrum., 79, 034703, 2008.
+ 88. Fan, Y.-W. et al., a dielectric-filled magnetically insulated transmission line oscilla-
+tor, Appl. Phys. Lett., 106, 093501, 2015.
+ 89. See Ju, J.-C. et al., proposal of a GW-class L/Ku dual-band magnetically insu-
+lated transmission line oscillator, Phys. Plasmas, 103104, 2014 and references 
+therein.
+ 90. Ju, J.-C. et al., an improved X-band magnetically insulated transmission line oscil-
+lator, Phys. Plasmas, 16, 073103, 2009.
+ 91. Zhang, X. et al., preliminary investigation of an improved metal-dielectric cath-
+ode for magnetically insulated transmission line oscillator, Rev. Sci. Instrum., 86, 
+024705, 2015.
+ 92. Liu, L. et al., Carbon fiber-based cathodes for magnetically insulated transmission 
+line oscillator operation, Appl. Phys. Lett., 91, 161504, 2007.

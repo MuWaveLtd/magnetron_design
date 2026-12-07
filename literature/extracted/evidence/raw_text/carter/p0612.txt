@@ -1,0 +1,44 @@
+Basic Principles
+577
+It is straightforward to show that (15.40) is a straight line which is tangential to the 
+cut-​off curve (15.25) at the point B V
+0
+0
+,
+(
+) . The characteristic field is proportional 
+to ωs so that each possible mode has its own characteristic point and threshold 
+line. Figure 15.9 shows the normalised cut-​off curve for an eight-​vane magnetron, 
+together with the threshold lines for n = 4 (the π mode) and the adjacent modes. 
+If the magnetic field is greater than the characteristic field for the π mode no cur-
+rent can flow until the anode voltage exceeds the threshold voltage for that mode. 
+Once the threshold voltage has been exceeded oscillations build up from the noise 
+already present in the electron hub. The operation of the magnetron as an oscillator 
+requires the anode voltage to remain below the cut-​off voltage for the given mag-
+netic field. Thus the possible region of operation lies between the threshold voltage 
+line and the cut-​off voltage curve. The way in which the choice of operating point 
+affects the properties of the magnetron are discussed in Section 15.4.
+The assumptions involved in the derivation of (15.39) can be questioned. This 
+is illustrated by Figure 15.10 which shows electron trajectories, in the synchronous 
+frame of reference, in a magnetron which is just conducting. The trajectories were 
+computed for a cylindrical magnetron but they are displayed in Cartesian coordi-
+nates for convenience. A finite RF electric field was assumed. The tangential veloci-
+ties of the electrons on the surface of the hub exceed the synchronous velocity so 
+that they are initially in the direction of positive ′
+θ . The trajectory which finally 
+reaches the surface of the anode has already travelled through several RF periods. 
+It eventually reaches a position where the tangential retarding RF electric field is 
+strong enough to cause the electron to drift towards the anode. The continuing drift 
+of the electron to the right must be arrested before it leaves the retarding phase 
+of the field 0
+180
+° −
+°
+(
+). The drift motion in the synchronous frame of reference 
+is reversed and the electron then moves outward until it reaches the anode. The 
+tangential velocity on impact is equal to the synchronous velocity, but the calcula-
+tions show that the impact energy is approximately 0 2. eVa. Thus the assumption 
+that the RF electric field, and the energies of electrons reaching the anode, are 
+Figure 15.9:  Threshold voltages for the n = 3, 4 and 5 modes of an eight-​cavity magnetron. The 
+axes are normalised to the characteristic voltage, and the characteristic field, for the n = 4 mode.

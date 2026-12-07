@@ -1,0 +1,58 @@
+256 HIGH POWER MICROWAVES
+7.5.1 Peak Power: Phase Locking Multiple Sources
+Although the compactness of magnetrons and CFAs is desirable from a packaging standpoint (unlike 
+linear beam sources, beam collection and microwave generation happen in the same place and 
+electrons recirculate in the interaction region), it becomes a liability as the power, and power den-
+sity, grows, with gap closure and anode erosion increasingly problematic for longer pulse sources, 
+particularly at higher frequencies. An obvious solution is to employ multiple sources, either in a 
+master oscillator/power amplifier array with amplifiers such as CFAs or in a phase-locked array of 
+oscillators such as magnetrons. The problems with the former are the lack of a high-power CFA and 
+the relatively low gain demonstrated by conventional CFAs, typically in the order of 20 dB, which 
+necessitates the use of a high-power master oscillator. For this reason, the focus to date has been 
+phase locking of magnetrons (see Chapter 4), both in the weak-coupling ρ =
+
+
+(
+)
+P P
+i
+o
+1 2 1
+N
+, with 
+Pi and Po being the input and output powers for the magnetron being locked, respectively, and strong-
+coupling (
+)
+ρ ∼1 regimes.
+Chen et al.62 at MIT and Treado et al.37 at Varian (now CPI) have explored phase, or injec-
+tion, locking in the weak-coupling regime. The MIT group drove a 30 MW, 300 ns relativistic 
+magnetron with a 1 MW conventional device. The locking time was rather long because ρ and 
+locking time are inversely related; however, it does potentially allow one conventional magne-
+tron to drive several relativistic magnetrons, producing a fixed phase relation between groups 
+of high-power devices. The importance of the frequency pushing effect on the phase-locking of 
+regenerative oscillators has been identified by Chen theoretically, and was studied by modeling 
+the nonlinear frequency shift with a Duffing (cubic restoring force) term in a van der Pol oscilla-
+tor.63 Treado and coworkers locked a 60 MW magnetron based on conventional technology to a 
+3 MW magnetron.37
+The Physics International (now L-3 Communications—Pulse Sciences) team explored the 
+strong-coupling regime, connecting several magnetrons directly through short waveguides, as 
+shown in Figure 7.24.64 Operation in this regime minimizes locking time and facilitates phase 
+locking of oscillators with larger natural frequency differences. This latter allows tolerance for 
+Magnetron 1
+Magnetron 1
+Magnetron 2
+Power
+and phase 
+diagnostics
+Power
+and phase 
+diagnostics
+Magnetron 2
+Waveguide
+coupling
+bridge
+Plunger
+(to close bridge)
+FIGURE 7.24
+two-magnetron phase-locking experiment. (From Benford, J. et al., Phys. Rev. Lett., 62, 969, 1989. 
+With permission.)

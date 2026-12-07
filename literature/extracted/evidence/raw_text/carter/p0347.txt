@@ -1,0 +1,27 @@
+Electron Flow in Crossed Fields
+312
+312
+of current striking the cathode by a factor of around 106. Because the experiments 
+employed a diode in which the thermionic current was deliberately kept small 
+they are not representative of the situation in most practical devices where ther-
+mionic emission plays a larger role. However, the similarity between the curves in 
+Figure 8.15, and the characteristic curves of a magnetron oscillator, suggest that 
+there may be similarities between the electron dynamics in the two cases.
+An important series of measurements of the noise in cut off magnetrons was 
+made by Glass et al. [16]. It was found that noise could be detected in fluctua-
+tions of the anode current, or in noise power radiated by the heater leads, when a 
+magnetron oscillator was operated in its pre-​oscillating state. This noise was found 
+to contain clear frequency peaks whose amplitude and frequency depended on 
+the anode voltage. Frequency peaks were detected in 3 GHz tubes in the range 
+0.5 MHz to 4.0 GHz. Typical results are shown in Figure  8.18. The general 
+conclusions were:
+•	 The noise, including the peaks, increased as the anode voltage was increased.
+•	 There was always a noise maximum near the oscillating voltage.
+•	 A given peak moved to higher frequencies as the anode voltage was increased.
+When the voltages at which the peaks occurred were plotted against frequency it 
+was found that they lay on a series of curves diverging from the origin. Calculations 
+suggested that these lines corresponded to azimuthal modes with differing periodic-
+ity. The conclusion of this paper was:
+Figure 8.18:  Typical noise/​voltage curves measured, with uncalibrated probes in a cavity 
+magnetron operated below oscillation
+(copyright 1955, IEE, reproduced, with permission from [16]).

@@ -1,0 +1,11 @@
+Permanent Magnet Design
+757
+magneto-​motive force. The length of the magnet relative to the air space can be 
+increased, if necessary, by making it barrel-​shaped and by making the pole-​pieces 
+re-​entrant. If rare earth magnets are used then it may be necessary to create magnet 
+stacks with alternate layers of permanent magnet and soft iron to obtain the cor-
+rect combination of flux and magneto-​motive force. The flux density on the axis is 
+Figure 19.21:  Results of finite element calculations for a dipole magnet (a) flux plot, and 
+(b) variation of Bz with r when z = 0.
+Figure 19.22:  Alnico magnet for a linear-​beam tube: (a) general arrangement, and 
+(b) flux plot.

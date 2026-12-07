@@ -1,0 +1,28 @@
+Emission and Breakdown Phenomena
+728
+charge can be included. However, if the objective is only to determine whether 
+multipactor is possible, then space-​charge effects can be ignored. The electron 
+trajectories can be computed using RF electric field components which have 
+been calculated in advance and stored. The conditions under which the discharge 
+can happen may be quite specific so it is necessary to track sample electrons from 
+a large number of points on the surfaces with a range of starting phases and 
+energies. The spatial and energy distributions of the secondary electrons, and 
+the time delay following the impact of the primary electron, must be represented 
+correctly. Elastically and inelastically reflected primary electrons must also be 
+included. It is evident that a large number of particles are needed at the start 
+of the simulation, and that the number will grow very rapidly with successive 
+impacts. The growth in the number of electrons can be used as an indication 
+of the existence of a discharge. Examples of the simulation of multipactor dis-
+charges are given in [94, 108, 112–​115].
+References
+[1]‌	 A. J. Dekker, Solid State Physics. London: Macmillan, 1963.
+[2]‌	 G. Gaertner and W. W. P. Koops, ‘Vacuum electron sources and their materials and tech-
+nologies’, in J. A. Eichmeier and M. K. Thumm, eds, Vacuum Electronics: Components 
+and Devices. Berlin: Springer, pp. 429–​481, 2008.
+[3]‌	 G. W. C. Kaye and T. H. Laby, Tables of Physical and Chemical Constants. Available 
+at: www.kayelaby.npl.co.uk/​ (accessed 5 October 2017), 2014.
+[4]‌	 A. Sharma et  al., ‘Emission poisoning studies on impregnated tungsten dis-
+penser cathode under CO2 and O2 environment’, Applied Surface Science, vol. 40, 
+pp. 97–​101, 1989.
+Figure 18.18:  Examples of multipactor trajectories in crossed fields: (a) single-​surface, and 
+(b) double-​surface.

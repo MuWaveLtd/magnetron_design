@@ -1,0 +1,40 @@
+{
+  "figure_id": "fig-carter-8.14",
+  "curve_id": "experiment_markers",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "V_a/V_H",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "J_y/J_C",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x_pixels": {
+      "x=0": 140.5,
+      "x=5": 1111.5
+    },
+    "x_values": {},
+    "y_pixels": {
+      "y=0": 758.5,
+      "y=1": 11.5
+    },
+    "y_values": "frame/grid lines",
+    "image_pixels_per_pdf_point": 6.2,
+    "line_thickness_px": 4
+  },
+  "fixed_parameters": {
+    "r_a/r_c": 2.3,
+    "source": "measurement quoted from Bradshaw [11]"
+  },
+  "estimated_uncertainty": {
+    "x": 0.02,
+    "y": 0.01
+  },
+  "derived_from_equation": null,
+  "notes": "Centroids of the diamond markers."
+}

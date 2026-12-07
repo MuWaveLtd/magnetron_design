@@ -1,0 +1,12 @@
+anode,duty,freq_min_GHz,freq_max_GHz,p_out_min_kW,p_out_max_kW,i_anode_min_A,i_anode_max_A,z_dc_min_kOhm,z_dc_max_kOhm,eta_overall_min_pct,eta_overall_max_pct
+Strapped,CW,0.9,0.9,30,100,3,6,3.0,5.0,80,90
+Strapped,CW,2.45,2.45,0.2,30,2,40,3.0,7.0,65,70
+Strapped,pulse,2,4,5,4500,4,130,0.5,1.5,35,50
+Strapped,pulse,4,8,200,1000,25,80,0.5,1.0,30,50
+Strapped,pulse,8,11,1,2000,2,100,0.4,1.4,30,50
+Strapped,pulse,11,18,20,250,8,28,0.8,1.2,20,45
+Rising sun,pulse,25,35,40,125,13,28,0.7,1.0,20,25
+Coaxial,pulse,8,10,10,350,4,27,0.8,1.1,30,50
+Coaxial,pulse,14,17,1,180,2,25,0.8,1.9,20,40
+Coaxial,pulse,32,36,25,130,10,20,1.0,1.4,20,30
+Long anode,pulse,3,3,2000,5500,50,200,0.2,0.5,45,55

@@ -1,0 +1,35 @@
+{
+  "figure_id": "fig-hpm-7.7",
+  "curve_id": "mode_set_0",
+  "panel": "single",
+  "method": "digitised from figure",
+  "derived_from_equation": null,
+  "x": {
+    "quantity": "phase shift per cavity",
+    "unit": "pi rad",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "frequency",
+    "unit": "GHz",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "bottom-axis tick columns 6,76,149,219,290,363,427 px -> 0,pi/3,...,2pi (embedded bitmap xref 2361)",
+    "y": "left-axis tick rows 557.5,473.5,387.5,302,215.5,129,45 px -> 1..7 GHz (linear fit); 0 GHz extrapolated"
+  },
+  "fixed_parameters": {
+    "device": "MIT A6",
+    "N": 6,
+    "r_c_cm": 1.58,
+    "r_a_cm": 2.11,
+    "psi_deg": 20,
+    "r_d_cm": 4.11
+  },
+  "estimated_uncertainty": {
+    "x": "0 (markers sit on the mode phase shifts)",
+    "y": "~0.03 GHz (ring-centre reading, 1 px = 0.012 GHz)"
+  },
+  "notes": "Open-circle mode points only (the plotted curve passes through them). Phase column in units of pi.",
+  "curve_label": "lowest-order set (modes 0_0..3_0..)"
+}

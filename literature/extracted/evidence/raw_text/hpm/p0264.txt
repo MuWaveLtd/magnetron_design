@@ -1,0 +1,51 @@
+7 Relativistic Magnetrons and MILOs 261
+millimeters. Damage occurs in the interior of the vanes and the cathode and can result in melting 
+and spallation of the surface. Spallation is nonuniform because the rotation of the spokes causes 
+the damage to occur preferentially at one side of the entrance of each resonator, determined by the 
+direction of Bz. Damage is localized on the mid-plane of the resonator. The radial dimensions of a 
+magnetron scale inversely as the frequency f , and the corresponding area over which the energy is 
+deposited scales inversely with f 2, so there is a frequency element to magnetron lifetime as well. 
+Returning to a point made earlier, anode erosion on a large L-band magnetron was not noticeable 
+after thousands of shots, whereas a C-band magnetron (4.6 GHz) evidenced anode erosion after 
+about 5000 shots, and erosion was severe in X-band magnetrons. Todate, specialized materials, such 
+as Elkonite™, tungsten, and other materials that have produced substantial lifetime improvements 
+in high-power electrodes in the electrical industry, have not been developed for HPM.
+7.5.2 Frequency Agility and Mode Switching
+As was mentioned earlier, frequency agility can be achieved in magnetrons by mechanically adjust-
+ing the cavity depths, which leads to continuous change in frequency, or by inserting ceramic 
+dielectrics, whose various thicknesses can lead to discrete changes in operating frequency, albeit 
+requiring one to break vacuum to make the changes.
+Recently, researchers at the UNM proposed the use of a modest power level injection signal 
+in an MDO to change the operating mode of the device when the value of the axial magnetic field 
+is near the critical value that separates two modes of operation.73–75 Particle-in-cell simulations 
+demonstrated that an input signal of 300 kW is sufficient to switch neighboring modes in a giga-
+watt output power A6 MDO with a transparent cathode, whereas for the original A6 magnetron 
+configuration with radial extraction driven by a transparent cathode 30 MW is required. This can 
+be explained by a the mechanical analogy of two valleys separated by a saddle point (see Figure 2 
+in Liu et al.73). A ball resting on one side of the saddle point, when slightly perturbed, readily 
+rolls to the bottom of the valley (analogous to the magnetron requiring a 300 kW input signal for 
+mode switching). Once the ball is resting at the bottom of the valley, a lot more power is required 
+to push the ball up to the saddle point in order for it to roll to the bottom of the adjacent valley 
+(analogous to the magnetron requiring a 30 MW input signal for mode switching). Operating the 
+magnetron at a magnetic field near the critical magnetic field separating the two modes is the 
+analog to the saddle point. The frequency agility adds additional versatility to this HPM source. 
+Figure 7.30 illustrates the dependence of the operating mode on the applied magnetic field. The 
+closer the magnetic field is to the critical field, the weaker is the injection signal that is required 
+to achieve mode switching.
+1 2
+3
+4
+5
+7
+8
+U, kV
+I, kA
+600
+0.5 μs
+0.5 μs
+6
+6
+FIGURE 7.29
+Long pulse from an inverted magnetron. the elements of the device are the (1) voltage divider, 
+(2) current shunt, (3) solenoid, (4) anode shank, (5) anode, (6) cathode, (7) antenna, and (8) output 
+coupler. (From Vintizenko, I.I. et al., Sov. Tech. Phys. Lett., 13, 256, 1987. With permission.)

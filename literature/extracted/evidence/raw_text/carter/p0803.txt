@@ -1,0 +1,40 @@
+System Integration
+768
+ideal current source. A crossed-​field tube can be modelled by a diode and a fixed 
+resistance in series with a DC voltage source [16, 17]. The current drawn is then 
+given by
+	
+I
+V
+V
+R
+a
+T
+L
+0 =
+−
+,	
+(20.2)
+where Va is the anode voltage, VT is the threshold voltage and RL is the incremental 
+resistance.
+For all tubes the regulation of the power supply must be able to handle the vari-
+ation in the impedance during start-​up as well as in normal operation. Figure 20.3 
+compares the static characteristics of typical linear-​beam, and crossed-​field, tubes 
+including a linear approximation for a linear-​beam tube. In practice this idealised 
+behaviour is modified by the inter-​electrode capacitance of the tube and by the 
+parasitic inductance of the cables connecting it to the power supply.
+20.2.3	
+Electric Power Converters
+The stable high voltage supply is provided by an electric power converter [14, 18]. 
+Converters typically have the bridge configuration shown in Figure 20.4 where the 
+switches represent semiconductor power devices.
+According to the type of switches, and the way in which they are controlled, the 
+basic converter can be used to convert power from DC or AC sources to supply DC, 
+or variable frequency AC, power to a load. The output voltages of circuits using 
+devices other than diodes can be controlled by the timing of the switching. The 
+simplest example of an AC to DC converter is the single-​phase bridge rectifier in 
+which the switches are diodes as shown in Figure 20.5(a). The output waveform is 
+shown in Figure 20.5(b). Referring to Figure 20.4 we see that when the input volt-
+age is positive switches A and D are closed, and when the input voltage is negative 
+switches B and C are closed. Thus the voltage applied to the load always has the 
+Figure 20.2:  D.C. input resistance of tubes with space-​charge limited cathodes.

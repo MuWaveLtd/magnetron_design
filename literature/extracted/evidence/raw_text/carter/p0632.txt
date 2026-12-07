@@ -1,0 +1,27 @@
+Magnetron Properties
+597
+15.4.2	
+Frequency Pushing
+The frequency of oscillation of a magnetron varies with the anode current, as shown 
+in Figure 15.28 where f0 is the resonant frequency of the anode in the absence of 
+any electrons. The frequency at the peak of the curve is depressed relative to the 
+unloaded resonant frequency of the anode by electron loading. The change in fre-
+quency ∆f
+(
+) is given approximately by
+	
+∆f
+f
+QL
+0
+0 6
+~
+. ,	
+(15.88)
+where the loaded Q of the anode QL
+(
+) is typically 250 for conventional magne-
+trons, and 1000 for coaxial magnetrons. The shape of the curve is determined by the 
+Figure 15.27:  Performance chart of the 4J50 magnetron
+(reproduced, with permission, from [35]).
+Figure 15.28:  Typical frequency pushing curve of a magnetron.

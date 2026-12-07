@@ -1,0 +1,36 @@
+{
+  "figure_id": "fig-hpm-7.10",
+  "curve_id": "uniform_14cavity",
+  "panel": "single",
+  "method": "vector-extracted",
+  "x": {
+    "quantity": "azimuthal mode number n",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "frequency",
+    "unit": "MHz",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "frame left edge x=183.84 pt -> n=0, right edge 331.55 pt -> n=7 (page 244)",
+    "y": "frame bottom y=180.11 pt -> 0 MHz, top y=73.15 pt -> 1500 MHz"
+  },
+  "fixed_parameters": {
+    "r_c_cm": 7.3,
+    "r_a_cm": 9.7,
+    "r_1_cm": 12.5,
+    "r_2_cm": 16.2,
+    "cavities": 14,
+    "angular_width_deg": 10.3,
+    "r_d_cm": 14.35,
+    "note": "uniform cavities of depth (r1+r2)/2"
+  },
+  "estimated_uncertainty": {
+    "x": "0 (integer mode numbers)",
+    "y": "~2 MHz (line width 0.75 pt = 10 MHz; vertex positions exact)"
+  },
+  "derived_from_equation": null,
+  "notes": "Pixel data of the author's plotted curve; dashed curve with + markers; vertices coincide with the markers"
+}

@@ -1,0 +1,61 @@
+268 HIGH POWER MICROWAVES
+inner diameter of 17.145 cm, except for the rightmost vane, which functions as a transition into the 
+coaxial extractor section; this vane has an inner diameter of 17.780 cm. The period of all vanes is 
+3.81 cm. The 28.575 cm outer conductor and a 20.955 cm-diameter inner conductor are bound to 
+the coaxial extraction section. The velvet-covered cathode and the graphite-coated inner surface of 
+the extractor section form the 500 kV, 60 kA MITL that carries the insulating current. Microwaves 
+are extracted first into a TM01 waveguide and then out through a Vlasov antenna and Pyrex bell–jar 
+radome that supports a base vacuum in the device of about 3 × 10−6 torr. The Rogowski coil mea-
+sures current into the device from the 500 kV, 50 Ω, 300 ns pulsed power system, the X-ray PIN 
+diodes detect the bremsstrahlung radiation from energetic electrons lost in the vanes, the B-dot 
+probes are used to measure the current at different locations, and the S-band probe is used because 
+its reduced coupling to the 1.2 GHz L-band output is required by the high-power levels to which it 
+is exposed. Computer simulation of the HTMILO79 (Figure 7.35) shows spoke formation character-
+istic of π-mode operation, which is to be expected in devices that are essentially linear magnetrons.
+The process by which this group has improved on its MILO design illustrates the range of 
+improvements, from obvious to subtle, required to iteratively optimize a device. The device in 
+Figure 7.34 incorporated several design improvements over a 1.5 GW, 70 ns design described 3 years 
+earlier80 that were meant to improve both power and pulse length: (1) finger-stock RF joints in the ear-
+lier device were replaced with all-stainless-steel brazed construction; (2) the supports of the extrac-
+tor section were quarter-wavelength stubs, rather than support rods making gravity contact with the 
+extractor; and (3) the operating base pressure was reduced by an order of magnitude. Unfortunately, 
+operation with these design changes initially resulted in no improvement of performance. Combining 
+experimental observations and computer simulation, though, the group made several additional changes. 
+X-ray 
+PIN diode 
+Rogowski coil 
+Choke cavity 
+Slow-wave 
+structure 
+Graphite load 
+Pyrex bell jar 
+10 cm 
+TM01 
+guide 
+Vlasov 
+antenna 
+Extractor 
+B-dots 
+Velvet 
+Loop coupler 
+S-band
+probe
+λ/4 stub
+FIGURE 7.34
+Cylindrical hard-tube MILO of haworth et al. (From haworth, M.D. et al., IEEE Trans. Plasma Sci., 26, 
+312, 1998. With permission.)
+0.15
+0.10
+R (m)
+0.05
+0.00
+0.8
+1.0
+1.2
+Z (m)
+1.4
+1.6
+1.8
+FIGURE 7.35
+electron spoke formation in the htMILO from simulations with the 2D particle-in-cell code 
+tWOQUICK. (From haworth, M.D. et al., IEEE Trans. Plasma Sci., 26, 312, 1998. With permission.)

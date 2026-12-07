@@ -1,0 +1,94 @@
+Secondary Electron Emission
+705
+experimental data for 18 different elements from beryllium to lead [24]. The values 
+of k ranged from 1.25 to 1.69. The mean absolute relative error of the fit to experi-
+mental data was better than 5% in nearly every case. It seems, therefore, that the 
+shape of the curve is not truly universal, as was assumed in earlier work.
+An alternative, simpler, equation adopted by Furman and Pivi that appears to 
+give a better fit to data for technical materials is [18]
+	
+δ
+δm
+p
+pm
+p
+pm
+s
+s E
+E
+s
+E
+E
+=
+(
+)
+−+(
+)
+1
+,	
+(18.19)
+where s is a parameter which is chosen to give the best fit to experimental data. The 
+value of this parameter was 1.54 for copper, and 1.81 for stainless steel. Figure 18.8 
+shows a comparison between experimental results for technical copper taken from 
+[25] and curves calculated from (18.17) with k = 1 4. , and (18.19) with s = 1 54
+.
+.
+When the angle of incidence of the primary electrons is not zero it is found that 
+the secondary electron emission curve can be derived from the curve for normal 
+incidence. The maximum value of δ, and the primary energy at which it occurs, can 
+be expressed in terms of empirical functions of the angle of incidence. Furman and 
+Pivi [18] proposed the relations
+	
+δ
+θ
+δ
+θ
+m
+i
+m
+i
+( ) =
+( )
++
+−
+(
+)
+
+
+0
+1
+0 66 1
+0 8
+.
+cos .
+	
+(18.20)
+and
+	
+E
+E
+pm
+i
+pm
+i
+θ
+θ
+( ) =
+( )
++
+−
+(
+)
+
+
+0
+1
+0 7 1
+.
+cos
+.	
+(18.21)
+These functions, which apply to the unpolished, polycrystalline surfaces commonly 
+found in vacuum tubes, are substituted into (18.19) to give the secondary electron 
+Figure 18.8:  Normalised secondary electron emission curves for technical copper compared 
+with the curves calculated using equations (18.17) and (18.19).

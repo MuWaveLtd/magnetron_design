@@ -1,0 +1,34 @@
+Secondary Electron Emission
+703
+The secondary electron emission properties of materials depend upon the prep-
+aration and conditioning of the surfaces, and upon any surface layers present [25, 
+26]. The preparation may include cleaning, coating, and texturing of the surface 
+before assembly. Conditioning may include heating, and exposure to ion, or elec-
+tron, bombardment after evacuation of the tube. In addition to surface layers 
+added deliberately, the surface may be contaminated or oxidised. The contamin-
+ation of the surface may occur from exposure to air before the tube is evacuated. 
+After evacuation there may be contamination from residual gases or evaporation of 
+materials such as barium (from the cathode). For this reason it is necessary to treat 
+the extensive data in the literature with some caution. For example, a comparison 
+of measured data for aluminium from 13 different sources showed consistent values 
+of the E pm 400eV
+(
+), but values of δm ranging from 0.5 to 3.3 [23]. The first figure 
+may be the coefficient for a clean surface, while higher figures probably represent 
+the effects of various thicknesses of oxide layer. A study of the properties of tech-
+nical copper found δm ~ .2 3 for material as received from the supplier. This figure 
+was reduced to about 1.8 by baking the sample to 300 °C, and reduced to about 1.4 
+after exposure to an argon glow discharge [25]. The secondary electron emission 
+coefficients of insulators are usually greater than those of metals. However, the 
+measurement of secondary emission from insulators is made more complicated by 
+the build-​up of surface charge. Tables of the secondary electron emission properties 
+of pure materials are given in [20, 23, 24, 27], but it should be noted that the fig-
+ures given show considerable differences. The properties of some compounds and 
+insulators are given in [20, 28]. The conditions under which the measurements of 
+secondary electron yield are made usually differ from those existing in a vacuum 
+tube. It is therefore difficult to have reliable knowledge of the properties of a surface 
+within a tube.
+The secondary electron emission coefficient of a surface can be adjusted by the 
+choice of material, by the application of surface coatings, and by changing the 
+Figure 18.7:  Variation of the normalised secondary electron emission coefficient with 
+normalised primary electron energy for three different angles of incidence.

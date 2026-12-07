@@ -1,0 +1,51 @@
+7 Relativistic Magnetrons and MILOs 275
+ 6. Boot, h.a.h. and randall, J.t., the cavity magnetron, IEEE Proc. Radiolocation 
+Conv., 93, 928, 1946.
+ 7. Boot, h.a.h. and randall, J.t., historical notes on the cavity magnetron, IEEE 
+Trans. Electron Dev., 23, 724, 1976.
+ 8. alekseev, N.F. and Malairov, D.D., Generation of high-power oscillations with a 
+magnetron in the centimeter band, Proc. IRE, 32, 136, 1944.
+ 9. Megaw, e.C.S., the high-power pulsed magnetron: a review of early developments, 
+IEEE Proc. Radiolocation Conv., 97, 977, 1946.
+ 10. phelps, S., The Tizard Mission: The Top-Secret Operation that Changed the Course 
+of World War II, Westholme publishing, LLC, Yardley, pa, 2010.
+ 11. Collins, J.B., Microwave Magnetrons, McGraw-hill, New York, 1948.
+ 12. Feinstein, J. and Collier, r., a class of waveguide-coupled slow-wave structures, 
+IRE Trans. Electron Dev., 6, 9, 1959.
+ 13. Okress, e., Cross-Field Microwave Devices, academic press, New York, 1961.
+ 14. Bekefi, G. and Orzechowski, t., Giant microwave bursts emitted from a field- 
+emission, relativistic-electron-beam magnetism, Phys. Rev. Lett., 37, 379, 1976.
+ 15. palevsky, a. and Bekefi, G., Microwave emission from pulsed, relativistic e-beam 
+diodes. II. the multiresonator magnetron, Phys. Fluids, 22, 986, 1979.
+ 16. Clark, M.C., Marder, B.M., and Bacon, L.D., Magnetically insulated transmission 
+line oscillator, Appl. Phys. Lett., 52, 78, 1988.
+ 17. eastwood, J.W., hawkins, K.C., and hook, M.p., the tapered MILO, IEEE Trans. 
+Electron Dev., 26, 698, 1998.
+ 18. eppley, K. and Ko, K., Design of a high power cross field amplifier at X band with 
+an internally coupled waveguide, Proc. SPIE, 1407, 249, 1991 (available online 
+from the Stanford Linear accelerator Center SpIreS database: SLaC-pUB-5416).
+ 19. Lau, Y.Y., in Granatstein, V.L. and alexeff, I., eds., High-Power Microwave Sources, 
+artech house, Norwood, Ma, 1987, p. 309.
+ 20. Lemke, r.W., Genoni, t.C., and Spencer, t.a., three-dimensional particle-in-cell 
+simulation study of a relativistic magnetron, Phys. Plasmas, 6, 603, 1999.
+ 21. treado, t., Generation and Diagnosis of Long- and Short-Pulse, High-Power Microwave 
+Radiation from Relativistic Rising-Sun and A6  Magnetrons, phD Dissertation, 
+University of North Carolina, Chapel hill, NC, 1989.
+ 22. Kovalev, N.F. et al., high-power relativistic 3 cm magnetron, Sov. Tech. Phys. Lett., 
+6, 197, 1980.
+ 23. Smith, r.r. et al., Development and test of an L-band magnetron, IEEE Trans. 
+Plasma Sci., 19, 628, 1991.
+ 24. Benford, J. et al., Variations on the relativistic magnetron, IEEE Trans. Plasma Sci., 
+13, 538, 1985.
+ 25. Bosman, h., Fuks, M., prasad, S., and Schamiloglu, e., Improvement of the output 
+characteristics of magnetrons using the transparent cathode, IEEE Trans. Plasma 
+Sci., 34, 606, 2006.
+ 26. Lemke, r.W., Genoni, t.C., and Spencer, t.a., Investigation of rising-sun mag-
+netrons operated at relativistic voltages using three-dimensional particle-in-cell 
+simulation, Phys. Plasmas, 7, 706, 2000.
+ 27. prasad, S., Galbreath, D., Fuks, M., and Schamiloglu, e., Influence of implement-
+ing straps on pulsed relativistic magnetron operation, in Proceedings of the IEEE 
+International Vacuum Electronics Conference, Monterey, Ca, 2010, p. 379.
+ 28. For a derivation of the relativistic hull field and references to earlier derivations, 
+see Lovelace, r.V. and Young, t.F.t., relativistic hartree condition for magnetrons: 
+theory and comparison with experiments, Phys. Fluids, 28, 2450, 1985.

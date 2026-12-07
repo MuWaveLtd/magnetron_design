@@ -1,0 +1,169 @@
+Basic Principles
+571
+space-​harmonics with positive phase velocities are smaller so that the RF potential 
+on the surface of the anode can be approximated by the sum of the equal forward 
+and backward waves given by
+	
+V
+x h
+jV
+w
+p
+w
+p
+j
+t
+x p
+g
+± (
+) = −
+(
+)
+
+
+
+
+(
+)
+,
+sin
+exp
+,
+π
+π
+π
+ω
+π
+2
+2
+
+	
+(15.8)
+since β
+π
+0 p =
+. Thus the amplitude of the standing potential wave is
+	
+V
+w
+p
+w
+p
+V
+s
+g
+=
+(
+)
+
+
+
+
+2
+2
+2
+π
+π
+π
+sin
+.	
+(15.9)
+Figure 15.5 shows a comparison between the RF potential on the surface of 
+the anode, modelled by the piecewise linear function which we have assumed, and 
+the potential of the standing sinusoidal wave, when w
+p
+=
+2. It can be seen that in 
+this case, which is close to the situation in most magnetrons, the sinusoidal wave is 
+a good approximation. Thus the peak-​to-​peak amplitude of the wave is approxi-
+mately equal to the gap voltage, as one would expect.
+The amplitude of the quasi-​static potential of the standing wave in the π-​mode 
+must satisfy Laplace’s equation in two dimensions, hence
+	
+V x y
+V
+y p
+h p
+x p
+s
+,
+sinh
+sinh
+cos
+.
+(
+) =
+(
+)
+(
+)
+(
+)
+π
+π
+π
+	
+(15.10)
+Then, taking the gradient of the potential
+	
+E
+x y
+V p
+y p
+h p
+x p
+x
+s
+,
+sinh
+sinh
+sin
+,
+(
+) =
+⋅
+(
+)
+(
+)
+(
+)
+π
+π
+π
+π
+	
+(15.11)
+and
+	
+E
+x y
+V p
+y p
+h p
+x p
+y
+s
+,
+cosh
+sinh
+cos
+.
+(
+) = −
+⋅
+(
+)
+(
+)
+(
+)
+π
+π
+π
+π
+	
+(15.12)
+Figure 15.5:  Comparison between the piecewise linear variation of electric potential 
+on the surface of a magnetron anode, and the sum of the first forward and backward 
+space-​harmonic waves.

@@ -1,0 +1,33 @@
+Principles of Operation
+9
+9
+conditions of the amplifier, including the voltages applied and the external RF 
+matches. Thus any ripple in the voltages applied may result in amplitude and phase 
+modulation of the output signal. In an oscillator, voltage ripple may also produce 
+frequency modulation.
+1.3.5	
+Power Output and Efficiency
+An important consideration for many applications of tubes is the efficiency with 
+which the DC input power is converted into useful RF power. The principle of 
+conservation of energy requires that, in the steady state, the total input and output 
+powers must balance, that is
+	
+P
+P
+P
+P
+RF in
+DC in
+RF out
+Heat
++
+=
++
+.	
+(1.14)
+The DC input power includes the power in the electron stream, the cathode heater, 
+and electromagnets. If the tube has a depressed collector (see Section 10.3) the 
+Figure 1.4:  Typical curves of fundamental and second harmonic output power of an RF 
+amplifier plotted against the input power, normalised to saturation.
+Figure 1.5:  Typical curve of the phase of the output voltage of an RF amplifier against input 
+power normalised to saturation.

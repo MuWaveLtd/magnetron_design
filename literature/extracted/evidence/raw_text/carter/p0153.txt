@@ -1,0 +1,143 @@
+Resonators
+118
+18
+The power dissipated on the surface of the cavity is also calculated from the 
+magnetic field
+	
+P
+I R
+h
+A
+h
+g
+a
+A
+a
+L
+s
+=
++
+−
+(
+)
+′
++
+′
+
+
+
+
+
+
+
+
+
+
+1
+4
+2
+2
+π
+ln
+,	
+(3.88)
+so that the unloaded Q can be calculated using (3.12).
+Table 3.6 shows a comparison between the theoretical properties of re-​entrant 
+copper cavities with, and without, a beam hole calculated using the method of 
+moments and Fujisawa’s method (see Worksheet 3.4). It can be seen from these 
+examples that, using Fujisawa’s method, the accuracy of the frequency is of the 
+order of 1% and, of the other parameters, approximately 5%. A detailed study of 
+a wide range of cavities without beam holes showed that the accuracy of the fre-
+quency computed using Fujisawa’s method is better than 5% provided that A a′ < 5 
+and z
+z
+3
+2
+12
+<
+. For cavities whose shapes are typical of those used in microwave 
+tubes the accuracy can be expected to be better than this as indicated by Table 3.6.
+3.5.3	
+The Interaction Field
+An electron beam passing along the axis of a circularly symmetrical cavity interacts 
+with the fringing electric field of the gap in the drift tube. In the previous section it 
+was assumed, for simplicity, that the axial component of the electric field at r
+a
+=
+ 
+was constant. However, it is clear from Figure 3.16 that this is not true because 
+there are field concentrations close to the drift tube noses. The field distribution 
+depends upon the shapes of the drift tube noses as well as upon the gap length and 
+drift tube radius. However, in order to avoid interception of electrons on the drift 
+tube, the radius of the electron beam is normally not greater than 2
+3
+a
+. Within that 
+radius it is found that the variation of the axial component of the electric field does 
+Table 3.6:  Theoretical properties of re-​entrant copper cavities at 3 GHz (
+= 0.3)
+0
+v
+c
+Without beam hole
+With beam hole
+Method of moments
+Fujisawa (error %)
+Method of moments
+Fujisawa (error %)
+a mm
+(
+)
+5.0
+0
+5.0
+5.0
+′ (
+)
+a
+mm
+7.0
+7.0
+7.0
+7.0
+A mm
+(
+)
+24.39
+24.39
+26.11
+26.11
+g mm
+(
+)
+5.0
+5.0
+5.0
+5.0
+h mm
+(
+)
+20.0
+20.0
+20.0
+20.0
+f (GHz)
+3.000
+2.987 (−0.4)
+3.000
+2.964 (−​1.2)
+Rc/​QU (Ω)
+99.7
+93.7 (−6.4)
+103.3
+98.1 (−​5.3)
+QU
+7499
+7666 (+2.2)
+7959
+7934 (−​0.3)
+Rc (kΩ)
+747.7
+718.3 (−4.1)
+822.1
+778.1 (−​5.7)

@@ -1,0 +1,85 @@
+Magnets
+744
+demagnetised. It is undesirable for the working point of the magnet to be sensitive 
+to external influences in this way and permanent magnets are often stabilised by 
+deliberately demagnetising them beyond their working points on the main hystere-
+sis loop. The operation of a magnet which has been stabilised is then along a minor 
+loop such as RS unless the external demagnetising field is very strong. Smaller 
+external fields produce a temporary shift in the working point, but it returns to Q’ 
+when the perturbing field is removed.
+In a circuit involving a permanent magnet, the cost of the magnet is usually a 
+considerable part of the cost of the whole circuit. It is, therefore, desirable to use the 
+magnet material as efficiently as possible. A formula for this purpose can be derived 
+by considering a uniform magnetic circuit with an air gap. Let the lengths of the 
+magnet and the air gap be li and la and let their cross-​sectional areas be Ai and Aa. 
+The magnetic circuit law gives
+	
+l H
+l H
+i
+i
+a
+a
++
+= 0	
+(19.25)
+and the conservation of flux gives
+	
+A B
+A B
+i
+i
+a
+a
+=
+	
+(19.26)
+so that
+	
+V B H
+V B H
+i
+i
+i
+a
+a
+a
+= −
+,	
+(19.27)
+where V
+l A
+i
+i
+i
+=
+ and V
+l A
+a
+a
+a
+=
+ are, respectively, the volumes of the iron and the air 
+gap. Now the density of the stored energy in a magnetic field is BH 2 so (19.27) 
+shows that magnitude of the stored energy in the magnet must equal that in the air 
+gap. Thus the minimum magnet volume to provide a stored energy in a given air 
+gap is achieved by making the energy product of the magnet B H
+i
+i
+(
+) as great as pos-
+sible. This is known as Evershed’s criterion. Figure 19.7 shows curves of Hi and BiHi 
+against Bi for a typical permanent magnet material. The optimum working point of 
+the material is then Qopt where the value of BiHi is greatest. It is usual to design the 
+magnetic circuit so that the magnet operates near this point.
+19.4	
+Magnetic Materials
+The properties of magnetic materials can be varied by making alloys with different 
+proportions. They may be isotropic, or anisotropic, and are strongly influenced by 
+the ways in which the finished material is prepared, especially any heat treatments 
+used. A very great variety of materials now exists whose properties can be looked 
+up in the literature [7, 12, 13] and in manufacturers’ catalogues.
+19.4.1	
+Soft Magnetic Materials
+Soft magnetic materials are characterised by narrow hysteresis loops, low rema-
+nence and small coercive force. The area of the hysteresis loop is proportional to 

@@ -1,0 +1,48 @@
+Magnetrons
+626
+[14]	 G. B. Collins, Microwave Magnetrons. New York: McGraw-​Hill, 1948.
+[15]	 N. Kroll, ‘The unstrapped resonant system’, in G. B. Collins, ed., Microwave Magnetrons. 
+New York: McGraw-​Hill, pp. 49–​82, 1948.
+[16]	 S. Millman and W. V. Smith, ‘The resonant system’, in G. B. Collins, ed., Microwave 
+Magnetrons. New York: McGraw-​Hill, pp. 460–​502, 1948.
+[17]	 R. G. Carter, Electromagnetism for Electronic Engineers. Fredriksberg, Denmark: Ventus 
+Publishing, 2010.
+[18]	 R. M. Gilgenbach et al., ‘Cathode priming of magnetrons for rapid startup and mode-​
+locking’, in The Joint 30th International Conference on Infrared and Millimeter Waves 
+and 13th International Conference on Terahertz Electronics, vol. 2, pp. 535–​536, 2005.
+[19]	 V. B. Neculaes et al., ‘Magnetic perturbation effects on noise and startup in DC-​operating 
+oven magnetrons’, IEEE Transactions on Electron Devices, vol. 52, pp. 864–​871, 2005.
+[20]	 V. B. Neculaes et al., ‘Magnetic priming effects on noise, startup, and mode competition 
+in magnetrons’, IEEE Transactions on Plasma Science, vol. 33, pp. 94–​102, 2005.
+[21]	 J. I. Kim et al., ‘Reduction of noise in strapped magnetron by electric priming using 
+anode shape modification’, Applied Physics Letters, vol. 88, p. 221501, 2006.
+[22]	 W. V. Smith, ‘Mechanical tuning’, in G. B. Collins, ed., Microwave Magnetrons. 
+New York: McGraw-​Hill, pp. 561–​591, 1948.
+[23]	 M. J. Bernstein and N. M. Kroll, ‘Mechanically tuned rising-​sun magnetrons’, in 
+E. Okress, ed., Crossed-​Field Microwave Devices, vol. 2. New York: Academic Press, 
+pp. 149–​153, 1961.
+[24]	 R. B. Nelson, ‘Methods of tuning multiple-​cavity magnetrons’, Proceedings of the IRE, 
+vol. 36, pp. 53–​56, 1948.
+[25]	 A. Pickering et  al., ‘Electronically tuned pulse magnetron’, in IEEE International 
+Electron Devices Meeting, pp. 145–​148, 1975.
+[26]	 S. P. Yu and P. N. Hess, ‘Slow-​wave structures for M-​type devices’, IRE Transactions on 
+Electron Devices, vol. 9, pp. 51–​57, 1962.
+[27]	 J. F. Hull, ‘Crossed field electron interaction in space charge limited beams’, Doctor of 
+Electrical Engineering, Polytechnic Institute of Brooklyn, New York, 1958.
+[28]	 J. Feinstein and R. J. Collier, ‘The circular electric mode magnetron’, in E. Okress, ed., 
+Crossed-​Field Microwave Devices, vol. 2. New York: Academic Press, pp. 123–​134, 1961.
+[29]	 A. J. Bamford et al., ‘A 1-​MW L-​band coaxial magnetron with separate cavity’, IEEE 
+Transactions on Electron Devices, vol. 14, pp. 844–​851, 1967.
+[30]	 T. E. Ruden, ‘Design and performance of a one megawatt, 3.1–​3.5 GHz coaxial magne-
+tron’, in 9th European Microwave Conference, pp. 731–​735, 1979.
+[31]	 A. H. Pickering, ‘Further developments of long anode magnetrons’, in E. Okress, ed., 
+Crossed Field Microwave Devices, vol. 2. New York: Academic Press, pp. 275–​290, 1961.
+[32]	 H. A. H. Boot, ‘Long anode magnetrons’, in E. Okress, ed., Crossed Field Microwave 
+Devices, vol. 2. New York: Academic Press, pp. 261–​274, 1961.
+[33]	 H. A. H. Boot et al., ‘A new design of high-​power S-​band magnetron’, Proceedings of 
+the IEE –​ Part B: Radio and Electronic Engineering, vol. 105, pp. 419–​425, 1958.
+[34]	 J.-​J. Feng et  al., ‘Simulation of a long anode magnetron resonant system using 
+MAFIA’, in International Conference on Microwave and Millimeter Wave Technology, 
+pp. 748–​751, 1998.
+[35]	 A. G. Smith, ‘Typical magnetrons’, in G. B. Collins, ed., Microwave Magnetrons. 
+New York: McGraw-​Hill, pp. 739–​796, 1948.

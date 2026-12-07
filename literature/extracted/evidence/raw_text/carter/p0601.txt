@@ -1,0 +1,29 @@
+Magnetrons
+566
+15.2	
+Basic Principles
+Figure 15.1 shows the general arrangement of a magnetron. The electrons are emit-
+ted from a cylindrical cathode. In most types of magnetron an indirectly heated 
+matrix cathode is used (see Section 18.5.3). The exceptions are tubes for domestic 
+or industrial microwave ovens in which the cathode is a directly heated thoriated 
+tungsten helix (see Section 18.5.1) [4]. The axial length of the interaction region 
+La
+(
+) is normally small compared with the free-​space wavelength to avoid variation 
+of the interaction in the axial direction. The cathode end hats limit the flow of elec-
+trons in the axial direction. The cathode is usually supported by a coaxial extension 
+(see Figure 15.25). The output power may be removed from the anode by probe, 
+or iris, coupling to a waveguide and window at right angles to the axis of the tube. 
+Alternatively, one or more of the anode vanes may be connected to an antenna on 
+the axis of the tube which radiates into the external waveguide though a domed 
+window (see Figure 15.26). The other possible arrangement, in which the cathode 
+is outside the anode, suffers from the disadvantage that the power density on the 
+anode is greater [8].
+The magnetron is based upon the cut-​off magnetron diode, discussed in 
+Chapter 8. Before oscillations commence much of the space between the cathode 
+and the anode is occupied by a rotating cloud of electrons. It is believed the cloud 
+is in a state of oscillation comprising azimuthal space-​charge modes with a back-
+ground of broadband noise (see Section 8.6). However, the properties of magne-
+trons can be understood by assuming that the cloud takes the form of a uniform 
+space-​charge hub whose outer radius is rb, as shown in Figure 15.1. A magnetron 
+Figure 15.1:  General arrangement of a magnetron.

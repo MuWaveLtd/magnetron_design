@@ -1,0 +1,94 @@
+7 Relativistic Magnetrons and MILOs 237
+for fields that vary azimuthally as einθ; n is thus the number of times the microwave field pattern repeats 
+during a circuit around the anode. Since the angular spacing between N cavities is ∆θ
+π
+= 2
+N, the phase 
+shift between adjacent cavity resonators for the nth mode is ∆θ
+π
+= 2 n N (see Problems 7.3 through 7.5). 
+In magnetrons, there are two common operating modes: the π-mode, wherein the fields are reversed from 
+one cavity to the next n
+N
+=
+=
+(
+)
+2,∆θ
+π , and the 2π-mode, with fields repeating from cavity to cavity 
+n
+N
+=
+=
+(
+)
+,∆θ
+π
+2
+. The electric fields for the π- and 2π-modes of the A6 magnetron N =
+(
+)
+6 are shown in 
+Figure 7.6.15 For further discussion on magnetron mode structure, see Treado.21
+The dispersion relation for a magnetron relates the frequency for a given mode, ωn, to either n or 
+the phase shift per cavity, ∆θ. In the case of a magnetron or CFA, it is usually calculated numerically 
+with an electromagnetic field code or analytically using the technique described in Collins’ book.11 The 
+dispersion relation for magnetrons was discussed in detail in Section 4.4.2. Figure 7.7 shows the dis-
+persion relation for the A6 magnetron,15 with N =6 and cathode and anode radii of rc =1 58
+.
+cm and 
+ra = 2 11
+.
+cm. The anode cavities have azimuthal opening angles of ψ =
+°
+20 , and the cavity side walls 
+extend along radial lines to a depth of rd = 4 11
+.
+cm, measured from the center of the device. The peak 
+frequency for the modes on the lowest-order curve is the π-mode frequency, about 2.8 GHz. All other 
+modes in that set are doubly degenerate in frequency. The 2π-mode is the lowest-frequency mode 
+in the second-order mode set. The slope of a line drawn from the origin to a point on a dispersion 
+curve defines the angular phase velocity of a mode. Note that for the A6, the π- and 2π-modes have 
+the same phase velocity. However, they have different Buneman–Hartree conditions (discussed in the 
+next subsection) and field patterns, and therefore are easily separated in practice.
+In Collins’ book, graphical solution of the dispersion relation reveals that the π-mode frequency 
+lies somewhat below the frequency for which the length of the anode cavities L
+r
+r
+a
+v
+a
+=
+− is approxi-
+mately λ/4, with λ as the free-space wavelength of the output radiation. Therefore,
+ 
+f
+c
+c
+La
+π
+π
+ω
+π
+λ
+=
+=
+≈
+2
+4
+ 
+(7.3)
+In the case of the A6 magnetron, Equation 7.3 yields fπ ≈3 75
+.
+GHz, which is high by about 60%. 
+This rule-of-thumb is at least helpful for scoping calculations with somewhat better than factor-of-
+two accuracy. Further, it points to the relevant scaling parameter for the π-mode frequency.
+Magnetrons also have an axial mode structure, particularly when the resonator is shorted at 
+the ends by conducting end caps, or even when it is open on the ends, but its length is not large in 
+π-mode
+2π-mode
+Teoretical height
+of Brillioun layer
+FIGURE 7.6
+rF electric field patterns for the (a) π-mode and (b) 2π-mode. (From palevsky, a., and Bekefi, G., 
+Phys. Fluids, 22, 986, 1979. With permission.)

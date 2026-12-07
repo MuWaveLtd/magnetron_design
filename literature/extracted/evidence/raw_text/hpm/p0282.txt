@@ -1,0 +1,9 @@
+7 Relativistic Magnetrons and MILOs 279
+ 93. Xiao, r. et al., high efficiency X-band magnetically insulated line oscillator with a 
+separate cathode, Phys. Plasmas, 17, 043109, 2010.
+ 94. Fan, Y.-W. et al., repetition rate operation of an improved magnetically insulated 
+transmission line oscillator, Phys. Plasmas, 15, 083102, 2008.
+ 95. Dong, W. et al., heM11 mode magnetically insulated transmission line oscillator: 
+Simulation and experiment, Chin. Phys. B, 21, 084101, 2012.
+ 96. rose, D.V. et  al., electrode-plasma-driven radiation cutoff in long-pulse, high-
+power microwave devices, Phys. Plasmas, 20, 034501, 2013.

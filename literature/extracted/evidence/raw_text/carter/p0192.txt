@@ -1,0 +1,136 @@
+Helix Slow-Wave Structures
+157
+157
+Figure 4.16(a) shows typical dispersion curves obtained from the sheath helix 
+model. It is useful to consider the asymptotic behaviour of these in the limits ω →0 
+and ω →∞. In the low frequency limit it can be shown that the inductance and 
+capacitance per unit length tend to
+	
+L
+a
+s
+00
+0
+2
+2
+2
+4
+1
+=
+−
+
+
+
+
+µ
+π
+ψ
+cot
+	
+(4.83)
+and
+	
+C
+s a
+00
+2
+0
+2
+2
+ε
+πε ε
+(
+) =
+(
+)
+ln
+,	
+(4.84)
+which is the capacitance per unit length of a coaxial line (see (2.47)). Thus the low-​
+frequency limit of the phase velocity is
+	
+v
+L C
+c
+s a
+a
+s
+p0
+00
+00
+2
+2
+2
+1
+2
+1
+=
+=
+⋅
+(
+)
+−
+tan
+ln
+.
+ψ
+ε
+	
+(4.85)
+In the high frequency limit we note that the modified Bessel functions are given 
+approximately by [3]
+	
+I
+z
+e
+z
+n
+z
+( ) =
+2π
+	
+(4.86)
+and
+	
+K
+z
+z e
+n
+z
+( ) =
+−
+π
+2
+.	
+(4.87)
+Then from (4.78) and (4.79) we find that L
+L
+→
+0 and C
+C
+→
+0 because the fields are 
+confined to the region close to the helix and are not dependent on the dimensions 
+of the shield. Hence the high frequency limits are
+	
+L
+a
+0
+0
+0
+2
+4
+1
+→
+
+
+
+µ
+π
+γ
+ψ
+cot
+	
+(4.88)
+Figure 4.15:  Different arrangements for helix slow-​wave structures: (a) T-​shaped support 
+rods, (b) vane loading for dispersion shaping, and (c) theoretical model of vane loading.

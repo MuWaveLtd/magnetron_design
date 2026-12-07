@@ -1,0 +1,141 @@
+Magnetron Anodes
+589
+The current flowing to the strap from the vane is the sum of these two currents
+	
+I
+jYV
+kp
+kp
+c
+=
+−
+(
+)
+(
+)
+
+
+
+
+0
+2
+2
+2
+2
+2
+cos(
+)
+cos
+sin
+.
+φ
+	
+(15.78)
+This current can also be written in terms of the loop current circulating in the 
+cavity as
+	
+I
+i
+j
+=
+−
+−
+(
+)
+(
+)
+1
+exp
+.
+φ
+	
+(15.79)
+The voltage driving the loop current into the transmission line is
+	
+V
+V
+j
+=
+−
+(
+)
+(
+)
+0 1
+exp
+.
+φ
+	
+(15.80)
+Hence the admittance presented to the cavity by the straps is
+	
+Y
+i
+V
+jY
+kp
+kp
+s
+c
+ω φ
+φ
+φ
+,
+cos(
+)
+cos
+sin
+cos
+.
+(
+) =
+=
+−
+(
+)
+(
+)
+−
+( )
+(
+)
+
+
+
+
+2
+2
+2
+1
+	
+(15.81)
+This result is not the same as that given by Yu and Hess [26]but it is believed to be 
+correct.
+The dispersion curve of a strapped anode is found from the solutions of
+	
+Y
+Y
+Y
+a
+k
+s
+ω
+ω φ
+ω φ
+( )+
+(
+)+
+(
+) =
+,
+,
+.0 	
+(15.82)
+The characteristic admittance of the straps Yc
+(
+) is unknown, but it can be used as an 
+adjustable parameter to fit the dispersion curve to experimental data. Figure 15.19 
+shows, as an example, the dispersion curves, with and without straps, for the anode 
+of the 4J50 magnetron whose dimensions are given in [27] (see Worksheet 15.1). This 
+Figure 15.19:  Dispersion curves for the anode of the Litton 4J50 magnetron with, and 
+without, straps.

@@ -1,0 +1,51 @@
+Magnetrons
+596
+15.4	
+Magnetron Properties
+We saw in Section 15.2 that the behaviour of a magnetron can be described in terms 
+of the cut-​off and threshold voltages. At the characteristic voltage and field V B
+0
+0
+,
+(
+) 
+these two voltages coincide. However, it can be seen from Figure 15.12, that a tube 
+must be operated appreciably above the characteristic field in order to achieve sat-
+isfactory conversion efficiency. Usually B B0
+3
+≥ and the magnetron is operated at 
+an anode voltage just above the threshold voltage, and well below the cut-​off volt-
+age (see Figure 15.9). The threshold voltage for each mode can be considered as 
+the anode voltage at which oscillation in that mode begins. The oscillations in the 
+various possible modes start from the noise in the circulating electron current and 
+grow competitively until one becomes dominant. When the wrong mode becomes 
+dominant the magnetron is said to be moding. This is revealed by a change in the 
+frequency, reduced output power and excessive heat dissipation on the cathode. 
+The anode current remains small until the oscillation is fully established. Therefore 
+the impedance presented to the power supply by the magnetron varies during the 
+start-​up of the oscillation. This section reviews the practical aspects of the perform-
+ance of magnetrons.
+15.4.1	
+The Performance Chart
+Manufacturers of magnetrons commonly supply information about their char-
+acteristics in the form of a performance chart like the one shown in Figure 15.27. 
+The diagram shows the anode voltage and current, the magnetic field, and the 
+power output and efficiency. The lines for constant magnetic field are commonly 
+called Gauss lines. Gauss line discontinuities are associated with discontinuous 
+changes in other properties, as described in Section 15.4.4. The projection of a 
+Gauss line intersects the vertical axis close to the threshold voltage for that mag-
+netic field. For the example shown, the intersections lie a little below the theoreti-
+cal threshold voltages. Better agreement is obtained by linear projections which 
+are tangents to the Gauss lines at the right-​hand side of the diagram. Regions 
+of operation to be avoided because of poor mode stability or excessive heat dis-
+sipation may be marked. Note that the axes of this figure are exchanged, com-
+pared with the usual presentation of characteristic curves. For most magnetrons 
+with strapped or rising sun anodes the magnetic field is provided by a permanent 
+magnet whose strength is set by the manufacturer. Where the magnetic field is 
+provided by an electromagnet (e.g. long anode magnetrons) it may be varied to 
+some extent by the user. The efficiency increases as the magnetic field is increased. 
+For a fixed magnetic field there is a region of optimum efficiency, as shown in 
+Figure 15.27. It is found that the graph of the RF power against the DC current 
+is approximately a straight line. A small current flows when the power is zero. This 
+offset is caused by current which does not take part in the interaction, mainly 
+emission from the cathode end-​caps.

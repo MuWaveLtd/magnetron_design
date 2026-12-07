@@ -1,0 +1,98 @@
+Resonant Circuits
+103
+103
+From the last line of this equation
+	
+j kLi
+Z i
+ω
+2
+3
+=
+.	
+(3.37)
+Substituting for i3 in (3.35) gives
+	
+V
+j C
+j C
+j C
+Z
+i
+i
+1
+1
+2
+0
+1
+1
+1
+
+
+
+=
+−
+−
+′
+
+
+
+
+
+
+
+
+ω
+ω
+ω
+,	
+(3.38)
+where
+	
+′ =
++
+Z
+Z
+k L
+Z
+ω2
+2
+2
+.	
+(3.39)
+When the frequency is equal to the resonant frequency of either resonator
+	
+′ =
++
+
+
+
+=
++
+(
+)
+Z
+r
+k L
+r
+r
+k QU
+1
+1
+0
+2
+2
+2
+2
+2
+2
+ω
+.	
+(3.40)
+If kQU = 1 the second circuit is matched to the first and the circuits are said to be 
+critically coupled. The input impedance and phase of this circuit can be computed 
+as a function of frequency and of the coupling factor k (see Worksheet 3.1).
+Figure 3.10 shows the magnitude of the input impedance of coupled resonators 
+whose uncoupled Q is 1000 as a function of frequency and coupling factor. When 
+Figure 3.9:  Parallel resonant circuits coupled by a mutual inductance.
+Figure 3.10:  Amplitude response of two identical resonators coupled by a mutual inductance.

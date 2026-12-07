@@ -1,0 +1,78 @@
+236 HIGH POWER MICROWAVES
+field energy. Because these effects are stronger for A than for B, more energy is delivered to the 
+microwave fields than is drawn from them, and the fields grow in magnitude.
+In concert with the basic gain mechanism, a second phenomenon, phase focusing, enhances the 
+gain and leads to the formation of the spokes shown in Figure 7.5, which is taken from computer 
+simulations of the rotating spoke patterns for the A6 magnetron operating in the π- and 2π-modes.20 
+To understand phase focusing, refer to Figure 7.4 and imagine first that electron A has a drift veloc-
+ity larger than the phase velocity of the microwave fields. When it advances to location P, where Er1 
+opposes Er0, its drift velocity E
+E
+B
+r
+r
+z
+0
+1
++
+(
+)
+ is reduced, and the drift velocity falls back toward 
+synchronism with the wave. Conversely, if A drifts more slowly with the wave, when it drops back 
+to Q, where the microwave field reinforces the applied field, the drift velocity increases, and A moves 
+back toward synchronism. By this same reasoning, we can see that if the drift velocity of electron B is 
+faster than that of the wave, its velocity increases still further when it reaches Q, and if it drifts more 
+slowly than the wave, its velocity tends to decrease even further when it drops back to R. Thus, reso-
+nant electrons such as A, which supply energy to the fields, are held in synchronism with the wave, 
+while electrons such as B, which draw energy from the fields, are defocused in phase from the wave.
+The spokes carry electrons across the gap, and this radial current flow completes the circuit 
+for an axial current flow through the device. This axial current flow creates an azimuthal magnetic 
+field that, in concert with the radial electric field, creates an axial component of electron velocity. 
+Electrons are thus lost to the anode via the spokes and to the ends of the magnetron via the drift the 
+axial current creates. The locations of loss must be found if X-ray shielding and cooling are required.
+In the remainder of this section we address three primary design issues, focusing primarily on 
+the magnetron, although much of the discussion is relevant to its close relative, the CFA.
+ 
+1. The cold frequency characteristics determined by the configuration of the interaction region 
+and anode cavities (i.e., in the absence of the electrons), which are quite accurate even with 
+the addition of electrons.
+2. The relationship between the applied voltage and magnetic field, determining where in a 
+parameter space of these two variables is device breakdown prevented and microwave genera-
+tion allowed.
+3. The behavior of the device with electrons included, which must largely be done using empirical 
+data and computer simulation because of the highly nonlinear behavior of the operating device.
+7.3.1  Cold Frequency Characteristics of Magnetrons and CFAs
+The coupled resonators of the anode surrounding the annular interaction region between the cathode and 
+anode create a variety of potential operating modes for the magnetron, each with its own characteristic 
+operating frequency and microwave field pattern. Magnetron modes are designated by mode number n 
+4
+2
+0
+Y (cm)
+X (cm)
+−2
+−4
+−4
+−2
+0
+(a)
+2
+4
+4
+2
+0
+Y (cm)
+X (cm)
+−2
+−4
+−4
+−2
+0
+(b)
+2
+4
+FIGURE 7.5
+Spoke patterns from simulations of the a6 magnetron: (a) π-mode operation, with spokes every 
+other cavity (in this snapshot of a rotating pattern) and (b) 2π-mode operation, with spokes at 
+every cavity (again, in a snapshot of a rotating pattern). (From Lemke, r.W. et al., Phys. Plasmas, 
+6, 603, 1999. With permission.)

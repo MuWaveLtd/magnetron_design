@@ -1,0 +1,231 @@
+Introduction
+141
+141
+This can be evaluated as
+	
+V
+V
+V
+Y Z
+e
+Y Z
+NZ
+e
+Y Z
+f
+b
+c
+j
+p
+c
+c
+j
+p
+c
+2
+2
+3
+3
+3
+2
+3
+1
+2
+2
+2
+2
+0
+0
+
+
+
+
+
+
+
+
+
+
+=
+−
+(
+)
+−
+(
+)
+−
+−
+β
+β
+1
+2
+2
+0
+3
+2
+2
+2
+1
+0
+0
+0
+0
++
+(
+)
+−(
+)
+
+
+
+
+
+
+
+
+
+
+−
+Y Z
+e
+NZ
+e
+Ne
+Ne
+V
+V
+c
+j
+p
+c
+j
+p
+j
+p
+j
+p
+f
+β
+β
+β
+β
+1
+3
+b
+I
+
+
+
+
+
+
+
+
+
+
+.	
+(4.25)
+We note that, if port 3 is open circuit I3
+0
+=
+(
+) then (4.25) shows that the forward and 
+backward waves are coupled by the shunt admittance Y3. Furthermore the off-​diagonal 
+terms 1 2
+,
+(
+) and 2 1,
+(
+) have opposite signs so, from the coupled-​mode theory reviewed 
+in Section 1.3.8, we recognise this as Case B coupling between the forward and the 
+backward wave. Thus the presence of a periodic discontinuity in the line leads to the 
+presence of a stop band, as is well-​known from the theory of filters [10]. In cases where 
+Y3
+0
+=
+ there is no stop band but the periodic coupling to the transmission line remains.
+By analogy with the surface impedance of a uniform structure we can define the 
+total impedance of a periodic structure by
+	
+Z
+V
+P
+T =
+3
+2
+2
+,	
+(4.26)
+where P is the power flow on the line. But for a forward wave
+	
+P
+V
+Z
+f
+c
+=
+2
+2
+	
+(4.27)
+and therefore the turns ratio N is found from the element at the bottom of the first 
+column of the matrix in (4.25) to be
+	
+N
+Z
+Z
+T
+c
+=
+.	
+(4.28)
+4.1.3	
+Space Harmonics
+Let us assume, for simplicity, that the field in each gap is uniform (which is permis-
+sible if the opposing edges are blunt) and varies sinusoidally with time with frequency 
+ω. The phases of the fields in adjacent gaps are not independent but are related by
+	
+φ
+φ
+β
+π
+i
+i
+j
+p
+m
++ =
+−
++
+(
+)
+1
+0
+2
+exp
+,	
+(4.29)
+where φi is the phase in the ith gap and m =
+±
+±
+0
+1
+2
+,
+,
+, The additional term in the 
+brackets in (4.29) arises because the exact phase relationship is indeterminate to a 
+multiple of 2π. We also note that, at a fixed time, the field along the wall is a peri-
+odic function in space whose wavelength is
+	
+λ
+π β
+= 2
+0 .	
+(4.30)
+Figure 4.5 shows an illustration of the way in which the field at r
+a
+=
+ varies with 
+time. It can be seen that the gap fields are samples of a wave which is travelling in 
+the positive z direction.

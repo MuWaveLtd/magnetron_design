@@ -1,0 +1,49 @@
+Magnetrons
+594
+of the anode and the cathode and, therefore, the number of vanes. This brings 
+with it problems of reduced mode separation. These problems can be overcome by 
+using a magnetron with a much longer anode (known as a long anode magnetron) 
+[31–​33]. By making the anode length comparable with the free-​space wavelength, 
+the cathode area can be increased without increasing its diameter and the number 
+of vanes can be small. These magnetrons are normally made without straps and 
+use the method of output connection to select the correct mode. A long anode can 
+be regarded as a length of waveguide of unusual cross-​section which propagates a 
+TE mode in the axial direction. The anode then has resonances at the cut-​off fre-
+quency of each mode, and also at higher frequencies where there are longitudinal 
+standing waves determined by the boundary conditions at the ends of the anode. 
+The notation for the modes is H
+H
+H
+n
+n
+n
+,
+,
+,
+′
+′′ etc. where n is azimuthal mode number 
+and the number of primes represents the number of null planes along the length of 
+the anode.
+Table 15.1:  Comparison between a coaxial and a conventional X-​band magnetron
+(copyright 1961, Academic Press, reproduced, with permission, from [28])
+Coaxial magnetron
+Conventional magnetron
+Peak power
+250 kW
+250 kW
+Circuit efficiency
+85%
+70%
+Electronic efficiency
+65%
+60%
+Tuning range
+20%
+10%
+Frequency pulling
+3 MHz
+14 MHz
+Frequency pushing
+0.08 MHz/​A
+0.4 MHz/​A
+Figure 15.25:  Arrangement of a coaxial magnetron.

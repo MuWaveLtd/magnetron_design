@@ -1,0 +1,219 @@
+Helix Slow-Wave Structures
+155
+15
+where B1, B2 and C2 are constants. The transverse field components Hθ and Eθ 
+can be found from (2.19) and (2.20) expressed in cylindrical polar co-​ordinates. 
+Applying the boundary condition on Eθ at r
+s
+= gives C2 in terms of B2 so that all 
+the field components can be expressed as functions of r and the four constants A1, A2, 
+B1 and B2. Substituting these expressions into the equations for the four boundary 
+conditions at r
+a
+=
+((4.68) to (4.71)) leads to the dispersion equation for the struc-
+ture. The equations obtained in this way are rather complicated so we will simply 
+summarise the results.
+If the sheath helix is in free space and s →∞ the dispersion equation is [10]
+	
+γ
+ψ
+γ
+γ
+γ
+γ
+0
+2
+2
+2
+1
+0
+1
+0
+0
+0
+0
+0
+a
+ka
+I
+a K
+a
+I
+a K
+a
+(
+)
+(
+)
+=
+(
+)
+(
+)
+(
+)
+(
+)
+tan
+.	
+(4.75)
+The effects of the finite shield radius and the supporting dielectric material can 
+conveniently be expressed using the methods described in [31]. Equation (4.75) is 
+first expressed in terms of equivalent circuit parameters by
+	
+L
+I
+a K
+a
+0
+0
+1
+0
+1
+0
+0
+0
+2
+2
+2
+= 
+
+
+
+(
+)
+(
+)
+(
+)
+
+
+
+µ
+π
+γ
+γ
+β
+γ
+ψ
+cot
+	
+(4.76)
+and
+	
+C
+I
+a K
+a
+0
+0
+0
+0
+0
+0
+2
+=
+(
+)
+(
+)
+πε
+γ
+γ
+.	
+(4.77)
+Substitution of L0 and C0 into the equation for the propagation constant of a trans-
+mission line (2.21) gives the dispersion equation (4.75). It should be noted that the 
+inductance and capacitance are functions of frequency.
+If the sheath helix is surrounded by a shield then the inductance and capacitance 
+become [31]
+	
+L
+L
+I
+a K
+s
+I
+s K
+a
+=
+−
+(
+)
+(
+)
+(
+)
+(
+)
+
+
+
+
+
+
+0
+1
+0
+1
+0
+1
+0
+1
+0
+1
+γ
+γ
+γ
+γ
+	
+(4.78)
+and
+	
+C
+C
+I
+a K
+s
+I
+s K
+a
+=
+−
+(
+)
+(
+)
+(
+)
+(
+)
+
+
+
+
+
+
+−
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1
+γ
+γ
+γ
+γ
+	
+(4.79)
+The diameter of the shield is normally chosen so that higher-​order modes, espe-
+cially the TE11 coaxial waveguide mode, are cut off. If this is not so then the higher-
+order modes can provide an unwanted feedback path when the structure is used in 
+a travelling-​wave tube [32].

@@ -1,0 +1,44 @@
+References
+37
+37
+The availability of advanced computer modelling tools such as Particle in Cell (PIC) 
+codes can mislead the unwary into supposing that the best way of modelling a tube 
+is to create a complete model in such a code. This approach is wrong on two counts:
+	i)	A PIC code finds a self-​consistent numerical solution of Maxwell’s equations 
+and the equations of motion in a series of time steps. However, the solution is 
+linear in the part of the problem space which is not occupied by electrons. It is 
+therefore more efficient to compute that part of the solution once and store it for 
+future use. The problem is then reduced to the solution of the non-​linear model 
+in the space containing electrons, subject to matching the stored solution on the 
+boundary. This is the method used in the large-​signal models of tubes which are 
+described later in this book.
+	ii)	Even the best computer codes cannot be wholly accurate models of reality 
+because the complexity of the problem is too great, so that some parts of it may 
+not be known precisely. Assumptions and approximations are always required. 
+For this reason the mathematical modelling of tubes is as much an art as it 
+is a science [57]. The best results are obtained when the physics of the prob-
+lem are well understood so that the assumptions and approximations are valid. 
+Any model is only useful when it has been validated by comparison with experi-
+mental results. Even then it can only be used with caution outside the range of 
+parameters for which it has been validated.
+A large number of simple models were created in Mathcad14® during the writing 
+of the book and used to generate many of the figures. These models can be used to 
+explore the behaviour of different aspects of tubes by changing the parameters. They 
+are available in electronic form (see the list of worksheets in the Appendix, availa-
+ble online at www.cambridge.org/9780521198622). The comments included in them 
+should be sufficient for users to create their own models using other software if they 
+wish. The models are intended as educational tools and have not been validated for 
+use in tube design.
+References
+[1]‌	 J. A. Fleming, ‘Improvements in instruments for detecting and measuring alternating 
+electric currents’, UK Patent GB190424850 (A) 1904.
+[2]‌	 R. J. Barker et  al., eds, Modern Microwave and Millimeter-​Wave Power Electronics. 
+Piscataway, NJ: IEEE Press; Hoboken, NJ: Wiley-Interscience, 2005.
+[3]‌	 W. H. Kohl, Handbook of Materials and Techniques for Vacuum Devices. New York: 
+American Institute of Physics, 1995.
+[4]‌	 F. Rosebury, Handbook of Electron Tube and Vacuum Techniques. New York: American 
+Institute of Physics, 1993.
+[5]‌	 R. J. Trew, ‘SiC and GaN transistors –​ is there one winner for microwave power applica-
+tions?’, Proceedings of the IEEE, vol. 90, pp. 1032–​1047, 2002.
+[6]‌	 M. Meneghini et  al., Power GaN Devices:  Materials, Applications and Reliability. 
+Springer, 2016.

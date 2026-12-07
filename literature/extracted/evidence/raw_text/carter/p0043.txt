@@ -1,0 +1,93 @@
+Overview
+8
+8
+determining the bandwidth available to the system, as specified by international 
+agreement and national regulations [22, 23]. The transfer characteristic of the ampli­
+fier at the frequency ω is then
+	
+V
+t
+A V
+t
+V
+out
+in
+in
+ω
+ω
+(
+) =
+(
+)
++
+(
+)
+(
+)
+cos
+,
+Φ
+	
+(1.11)
+where A Vin
+(
+) is the AM/​AM (amplitude modulation) characteristic which is usually 
+plotted on decibel scales and Φ Vin
+(
+) is the AM/​PM (phase modulation) character-
+istic of the amplifier.
+The details of the transfer characteristics depend upon the type of amplifier but 
+many of them show the same features. Figure 1.4 shows, as an example, a typical 
+AM/​AM curve of a travelling-​wave tube (TWT). The output power is proportional 
+to the input power at low drive levels (slope 1 dB/​ dB) but reaches saturation as the 
+input is increased. In the figure the input and output powers have been normalised 
+to their values at saturation. The gain of the amplifier in decibels is given by
+	
+G
+P
+P
+dB
+out
+in
+= 10log
+,	
+(1.12)
+where Pin and Pout are, respectively, the input and output power. Since we have 
+assumed that the input and output waveguides have the same characteristic imped-
+ances we can write
+	
+G
+A V
+V
+dB
+in
+in
+=
+(
+)
+
+
+
+
+20log
+.	
+(1.13)
+The difference between the linear (small-​signal) and the saturated gain is the gain 
+compression which may be used as a measure of non-​linearity. It is common for a 
+tube to be described in terms of its saturated output power, but the output power 
+available under normal operating conditions may be less than this. For example the 
+tubes used in particle accelerators are normally operated ‘backed-​off’ from satu­
+ration to provide a control margin for the operation of the accelerator. In a TWT 
+there is normally some output at second, and higher, harmonic frequencies. This 
+also depends on the input drive level as shown in Figure 1.4. At low drive levels the 
+second harmonic output is proportional to the square of the input power, giving 
+a slope of 2 dB/​dB. The maximum second harmonic power does not necessarily 
+occur at the drive level that saturates the fundamental. The intersection between 
+the projections of the linear parts of the fundamental and second harmonic curves, 
+known as the second-order intercept point, is a measure of the second-order distor-
+tion of the amplifier.
+The corresponding AM/​PM curve for a TWT is shown in Figure 1.5. The phase 
+is plotted relative to the phase at low drive levels, and the input power is normal-
+ised to the input power at saturation. The phase of the output signal relative to the 
+input is constant at low drive levels but changes as the drive level is increased. Both 
+the amplitude and phase of the output depend on frequency, and on the operating 

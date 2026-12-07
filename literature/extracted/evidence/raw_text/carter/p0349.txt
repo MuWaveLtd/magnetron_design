@@ -1,0 +1,45 @@
+Electron Flow in Crossed Fields
+314
+314
+when the diode is strongly cut off. Further measurements were made at a reduced 
+cathode temperature and at voltages too low for secondary emission to occur. It 
+was found that, though the space-​charge was reduced by this process, it was still 
+far from zero. The conclusion was drawn that electrons were being trapped by the 
+field and unable to reach either the anode or the cathode. Such electrons might be 
+expected to remain there for long periods and gradually drift out of the field under 
+the influence of large numbers of small perturbations. It was concluded that the 
+experimental results could not be explained by theories of the magnetron diode 
+based on self-​consistent fields with unique electron trajectories.
+More recent experimental results were reported by Hirsch [20–​22] who studied 
+strongly cut-​off magnetrons. It was shown that the anode current distribution was 
+not uniform but was concentrated towards the ends of the anode, suggesting that 
+any satisfactory theory would need to be three-​dimensional. The effects of back-
+ground gas pressure were investigated and it was shown that the anode current 
+increased because of scattering from gas molecules at pressures greater than 10–​5 
+Torr. At low currents oscillations were observed at very well-​defined frequencies 
+with very little noise. The frequency of each mode of oscillation was directly pro-
+portional to the magnetic field, and independent of the anode voltage. Most of 
+these measurements were made on a tube which had a filamentary cathode, and a 
+large ratio of anode to cathode radius, at voltages of a few hundred volts and cur-
+rents of a few microamps.
+Direct measurements of the potential distribution in a strongly cut-​off magne-
+tron showed the presence of space-​charge outside the theoretical space-​charge layer 
+[23]. It was shown that the potential curve coincided with the theoretical curve for 
+Brillouin flow close to the cathode, but diverged at greater distances. The radius at 
+which the divergence commenced was around 40% of the theoretical radius of the 
+space-​charge cloud. The results of the measurements were said to be in agreement 
+with those of Nedderman [19].
+8.7	
+The Magnetron Problem
+It is evident that the experimental results obtained with cut-​off magnetron diodes 
+cannot be explained by the elementary theory developed above. This problem is the 
+subject of an extensive literature with divided opinions. In the discussion below, 
+the papers cited are those which appear most important in the development of the 
+argument. According to the elementary theory it is impossible for any electrons to 
+reach the anode when the diode is cut off. This is a consequence of the assumption 
+that the principle of conservation of energy applies to each electron, and to the 
+assumption that the flow does not vary with time. The electrons on the surface of 
+the space-​charge layer have no radial acceleration because the electric and magnetic 
+forces are in balance. If any of these electrons are to be able to reach the anode they 
+must first lose energy so that the magnetic force is reduced. This can only happen if 
+they exchange energy with other electrons which are speeded up, and so returned to 

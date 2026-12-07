@@ -1,0 +1,83 @@
+7 Relativistic Magnetrons and MILOs 233
+at 600 ns has been achieved. With the generation of higher radiated energies, extending pulse 
+ durations and operating at higher average power have become principal development thrusts. 
+In this regard, one alternative to the maximization of power in single devices has been the phase 
+locking of multiple magnetrons together to build high-power arrays of oscillators. One such 
+array of seven magnetrons produced 7 GW of output.
+Clark introduced the MILO in 1988.16 It has the dual attractions of producing high power at low 
+impedance, so that it couples well to low-voltage, compact power supplies such as low- impedance 
+explosive generators without an externally applied magnetic field. Tapered and double-MILO 
+designs at AEA Technology in the United Kingdom produced relatively high efficiencies,17 and ver-
+sions are commercially available. Recently, researchers in China have demonstrated dual-frequency 
+operation of a MILO where two halves of the device have slightly different radii. Other innovations 
+reported by the Chinese includes the incorporation of a vircator or second MILO in the beam dump 
+of the primary MILO (see Chapter 4). In general, most recent work on the MILO has emerged from 
+China.
+Some very preliminary development of high-power CFAs was undertaken at the SLAC in the 
+early 1990s. Although designed to produce 300 MW,18 several factors limited actual CFA powers 
+to much lower levels.
+RPM was introduced to combine the advantages of high-efficiency recirculating devices with 
+those of planar devices, that is, both large-area cathode (high current) and anode (improved thermal 
+management).1 Furthermore, the volume of applied magnetic field required scales with the number 
+of cavities N as opposed to N2, as is the case for cylindrical magnetrons.
+7.3 DESIGN PRINCIPLES
+Crossed-field devices have two distinguishing features. First, the electrons that supply the energy 
+to generate microwaves are emitted directly from the cathode in the interaction region. No external 
+beam-producing components are needed, so that these devices, specifically magnetrons, can be quite 
+compact. Second, the electrons in the interaction region execute an E
+B
+×
+ drift in applied electric 
+and magnetic fields oriented at right angles to one another, with drift velocity
+ 
+v
+E
+B
+d =
+×
+B
+2
+ 
+(7.1)
+The fact that the electron flow recirculates in the magnetron is the primary reason that the mag-
+netron is the highest efficiency vacuum electron device. Because the space-charge and diamag-
+netic effects of the electron layer cause E and B to vary with distance from the cathode, vd does 
+as well. The resonance requirement in crossed-field devices is that vd for some electrons must 
+equal the phase velocity of an electromagnetic wave traveling in the same direction. If z is the 
+direction of propagation, and the wave varies in time t and z as e
+i kz
+t
+−
+(
+)
+ω , then resonance occurs for 
+electrons obeying*:
+ 
+vd = ω
+k 
+(7.2)
+The fact that the drift and phase velocities are perpendicular to both E and B distinguishes 
+these M-type devices, as they are also known, from the parallel-field, or O-type, devices in 
+which the wave propagates parallel to the applied magnetic field (see Chapter 4). Thus, crossed-
+field devices such as magnetrons and MILOs are M-type Cerenkov sources. Note also that 
+the resonance condition in Equation 7.2 is the same as that for O-type Cerenkov sources in 
+Equation 8.6.
+The basic geometry of a cylindrical magnetron is shown in Figure 7.1. The main design features 
+are the following:
+*  In the cylindrical 
+geometry of magnetrons 
+and CFas, for a wave 
+with azimuthal and time 
+dependence e
+i n
+t
+θ ω
+−
+(
+)
+
+, 
+the phase velocity on the 
+right of equation 7.2 is 
+ωr n, with r within the 
+interaction region.

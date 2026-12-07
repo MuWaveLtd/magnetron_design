@@ -1,0 +1,4 @@
+{"table_id": "tbl-carter-15.5", "source": "Carter 2018, Table 15.5, printed p. 624 (PDF 659)", "method": "table",
+ "footnotes": "none printed. Generating conditions (text, Sec. 15.7.3 iv): 915 MHz, V0 ~ 3.7 kV, Va/VT = 1, Bz/B0 = 6.5, R' ~ 2, La = 0.16 lambda = 53 mm, cathode current = 4 x anode current (75 % return), vane t = 12 mm, L_th = 10 mm, kappa = 401 W/m/K, Tr = 293 K, Pdc - Prf as anode power.",
+ "units": {"r_a": "mm", "r_c": "mm", "j_c": "A/cm^2", "t_v": "K"},
+ "caveat": "Columns are not independent of the unstated rounding of V0 (table ra fits V0 = 3.715 kV) and of Ia/Pa (Tv*N_v = const = 6593 K within 0.1 %)."}

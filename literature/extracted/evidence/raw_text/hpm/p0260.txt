@@ -1,0 +1,64 @@
+7 Relativistic Magnetrons and MILOs 257
+oscillator differences in an array.65 Calculations predict locking in nanoseconds. In experiments 
+with ρ = 0.6, phase locking at 1.5 GW occurred in about 10 ns, as shown in the phase discrimina-
+tor output in Figure 7.25.64 Because the phase difference is reproducible from shot to shot, this is 
+an example of phase locking, not merely frequency locking. This is a very practical feature: phase 
+adjustments in the feed of an array to correct for shot-to-shot variations in phase differences 
+would not be possible. The experiments used a second diagnostic to demonstrate locking. Pulses 
+from the two magnetrons were radiated from two antennas onto power density diagnostics in an 
+anechoic room, and a fourfold increase in power density (relative to that of a single magnetron) 
+was observed.
+Woo et al.65 derived a requirement on the length of the waveguide connecting the oscillators:
+ 
+∆ω
+ωρ
+ωτ
+= 2
+cos
+c
+Q
+ 
+(7.17)
+where:
+τc is the transit time of the wave in the connecting guide
+This relation is an extension of the Adler condition (see Chapter 4). For ωτ
+π
+c
+n
+=
+2 with n odd, phase 
+locking cannot occur. Thus, some connecting lengths prevent phase locking. Phase difference can 
+occur in two modes, with a phase difference of either 0 or π between two oscillators. In the experi-
+ments of Benford et al.,64 the latter case is observed (Figure 7.25).
+The Physics International group (now L-3 Communications—Pulse Sciences) also studied dif-
+ferent geometries for phase-locked arrays.66 They found that the best geometry uses maximum con-
+nectivity (Figure 7.26). Calculated locking time for these arrays appears to be about that of the 
+two-magnetron experiment. Phase locking was achieved in a seven-magnetron array producing a 
+total output of 3 GW.
+7.5.1.1  efficiency: transparent cathode and 
+other novel cathode topologies
+Significant progress has been made during the past decade in dramatic improvements in relativistic 
+magnetron efficiency attributed to novel cathode topologies (see Fleming et al.2).
+A major improvement resulted when Fuks and Schamiloglu proposed a completely different 
+approach to improving the power and efficiency of magnetrons, the so-called transparent-cathode 
+magnetron, in which the solid cathode is replaced by a set of parallel, axial rods, arrayed with equal 
+azimuthal spacing at the radius of a normal cathode.3,25,33,34,67 This cathode eliminates the usual 
+boundary condition that the azimuthal component of the RF electric field vanish at the cathode 
+surface. Thus, the magnitude of the azimuthal electric field component is larger where the elec-
+trons are emitted, which leads to faster and stronger spoke formation, higher power, and higher 
+360
+270
+180
+Phase diﬀerence (degrees)
+90
+0
+0
+10
+Time (ns)
+Power
+20
+30
+FIGURE 7.25
+phase difference for seven consecutive shots of the two-magnetron experiment. the power-pulse 
+shape is shown at the bottom. (From Benford, J. et al., Phys. Rev. Lett., 62, 969, 1989. With 
+permission.)

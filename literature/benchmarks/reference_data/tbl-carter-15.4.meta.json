@@ -1,0 +1,4 @@
+{"table_id": "tbl-carter-15.4", "source": "Carter 2018, Table 15.4, printed p. 621 (PDF 656)", "method": "table (transcribed from page crop, row/column alignment checked against crop)",
+ "footnotes": "Output powers and anode currents for pulsed tubes are peak values. Single-valued entries (frequency 0.9, 2.45, 3 GHz) are stored with min = max.",
+ "units": {"freq": "GHz", "p_out": "kW", "i_anode": "A", "z_dc": "kOhm", "eta_overall": "percent"},
+ "extra_text_quote_paraphrase": "circuit efficiency typically 90-95% up to 3 GHz, 70-80% at 9 GHz, 50-60% at 24 GHz (Sec. 15.7.2, printed p. 620)"}

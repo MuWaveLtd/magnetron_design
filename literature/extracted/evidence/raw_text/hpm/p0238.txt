@@ -1,0 +1,42 @@
+7 Relativistic Magnetrons and MILOs 235
+Input–output separator
+and drift space
+RF input
+Cathode
+Slow wave
+delay line
+Circuit energy
+direction
+Electron ﬂow and magnetic
+ﬁeld direction according to
+forward or backward wave
+interaction
+−
++
+Electron
+bunches
+RF output
+FIGURE 7.2
+Schematic of the coaxial CFa investigated at SLaC. (From eppley, K., and Ko, K., Proc. SPIE, 1407, 
+249, 1991. With permission.)
+Bθ
+RF wave
+Load diode
+Vz
+Er
+e−
+FIGURE 7.3
+Schematic of a MILO indicating the drift of a single electron from the cathode sheath and its net 
+axial drift in the radial electric field and azimuthal magnetic field. radial extraction is shown here, 
+although axial extraction has become more common.
+Anode
+Cathode
+P
+A
+B
+Bo
+R
+Q
+FIGURE 7.4
+Behavior of test electrons in the π-mode electric fields of magnetrons and CFas. (From Lau, Y.Y., 
+High-Power Microwave Sources, artech house, Boston, Ma, 1987, p. 309. With permission.)

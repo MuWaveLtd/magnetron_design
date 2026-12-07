@@ -1,0 +1,44 @@
+Magnetic Circuits
+739
+Dividing (19.15) by (19.14) we obtain
+	
+tan
+tan
+.
+α
+µ
+α
+1
+2
+1
+=
+r
+	
+(19.16)
+For soft magnetic materials µr is large so that α
+α
+1
+2
+
+. For example, if µr = 5000 
+and α2
+89
+=
+° then α1
+0 7
+=
+°
+.
+. Thus the flux lines in air are very nearly normal to the 
+magnetic surface. It is therefore possible to treat soft magnetic materials as perfect 
+magnetic conductors, to a good approximation. Laplace’s equation can then be 
+used to find the distribution of a magnetic field in the air spaces between sections 
+of soft magnetic material.
+19.3	
+Magnetic Circuits
+The analogy between the conduction of electricity by conductors, and the conduc-
+tion of magnetic flux by iron, leads to the useful concept of the magnetic circuit. 
+Figure 19.1:  (a) A typical hysteresis loop showing the initial magnetisation curve and 
+(b) typical hysteresis loops for hard and soft magnetic materials.
+Figure 19.2:  Change in the direction of a magnetic flux line at a boundary between air 
+and iron.

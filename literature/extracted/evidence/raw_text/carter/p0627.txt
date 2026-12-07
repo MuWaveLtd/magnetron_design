@@ -1,0 +1,38 @@
+Magnetrons
+592
+cavities. The anode is designed to operate in the π-​mode of the upper pass-​band 
+and the steep dispersion curve close to that point ensures good mode separation.
+Figure 15.24 shows how the mode separation increases with circuit ratio d
+d
+2
+1 for 
+an anode where Nv = 18. The use of a large circuit ratio is superficially attractive, but 
+it is found to lead to problems with the excitation of the φ = 0 mode. At the π-​mode 
+resonance the fields are different in the large and the small cavities, and this gives 
+rise to a component of the tangential field which is in phase for all cavities. This 
+component increases as the difference between the depths of the cavities increases. 
+When interaction with this mode occurs it causes heavy back-​bombardment of the 
+cathode and serious loss of efficiency. An electron which is synchronous with the π-​
+mode sees the φ = 0 mode as an RF field at the signal frequency. If the cyclotron fre-
+quency coincides with the signal frequency then a resonance occurs. It is therefore 
+vital to ensure that the cyclotron frequency is well away from the signal frequency 
+in a magnetron with a rising sun anode. It is usual also to avoid values of Nv which 
+are divisible by four because it is found that they can lead to problems associated 
+Figure 15.22:  Uniform structures which are combined in a rising sun anode.
+Figure 15.23:  Dispersion curves of a typical rising sun anode, normalised to the frequency 
+of the larger cavities (solid lines), together with the dispersion curves of the uniform 
+uncoupled structures (chain dotted lines), and the frequency of the smaller cavities (dashed 
+line)  N
+d
+d
+v =
+=
+(
+)
+18
+1 78
+2
+1
+,
+.
+.

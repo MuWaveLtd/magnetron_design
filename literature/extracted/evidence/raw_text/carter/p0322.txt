@@ -1,0 +1,54 @@
+287
+8	
+Electron Flow in Crossed Fields
+8.1	
+Introduction
+This chapter reviews the theory of electron motion in crossed fields in both planar 
+and cylindrical geometries. The effects of relativity are neglected because they are 
+not normally important in commercial crossed-​field devices. Relativistic magne-
+trons, which are outside the scope of this book, are discussed in [1].
+The equation of motion for a non-​relativistic electron moving in electric and 
+magnetic fields is
+	
+d
+dt
+e
+m
+d
+dt
+2
+2
+0
+r
+E
+r
+B
+= −
++
+×
+
+
+
+.	
+(8.1)
+The force exerted by the magnetic field is always perpendicular both to the direc-
+tion the magnetic field, and to the motion of the electron, as shown by the vector 
+product. If the term in brackets on the right-​hand side of the equation is zero then 
+the electron will move in a straight line with constant velocity. This can be achieved 
+by arranging that the electric field (the sum of externally imposed and space-​charge 
+fields), the magnetic field, and the direction of motion of the electron, are mutu-
+ally perpendicular. This method of controlling the flow of electrons, using crossed 
+fields, provides an alternative to the use of a magnetic field parallel to the electron 
+velocity, discussed in the previous chapter.
+Electron flow in crossed fields falls into four categories, as shown in Figure 8.1. 
+It can be seen that the electron motion is essentially two-​dimensional, and that 
+the beam is a sheet beam. The beam may be injected from an electron gun, similar 
+to that in a linear beam tube, or emitted from the whole surface of the negative 
+electrode (cathode). The geometry may either be planar, or cylindrical. In injected 
+beam tubes, the potential of the negative electrode (sometimes known as the sole) 
+may differ from that of the cathode from which the electrons are emitted (see 
+Section 8.2.2). The positive electrode, incorporating the RF structure with which 
+the electrons interact, is known as the anode (or sometimes the line). This chapter 
+examines the conditions necessary to achieve uniform, stable, electron flow in both 
+planar and cylindrical geometries of both kinds. A review of the experimental evi-
+dence shows the limitations of the theoretical treatments.

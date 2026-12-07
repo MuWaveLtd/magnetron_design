@@ -1,0 +1,51 @@
+7 Relativistic Magnetrons and MILOs 255
+constant electrical current. There was no noticeable erosion on the larger, low-frequency L-band 
+magnetron after several hundred shots on single-shot generators and several thousand on CLIA; 
+erosion was noticeable on the 4.6 GHz magnetron of Spang et al.54 after 5000 shots, although 
+performance was unimpaired at that point; and erosion was severe in the X-band magnetrons of 
+Kovalev et al.22 and Benford and Sze.50
+7.5 RESEARCH AND DEVELOPMENT ISSUES
+The key operational parameters for a relativistic magnetron are:
+ •
+Peak power
+ •
+Efficiency
+ •
+Frequency
+ •
+Pulse duration or energy per pulse
+ •
+Pulse repetition rate or average power
+ •
+Magnetron and cathode lifetime
+Within this set, the area of most active research and development today are peak power, efficiency, 
+and frequency (through frequency agility and mode switching). This is evidenced by emerging 
+applications of high peak power relativistic magnetrons, such as the Boeing CHAMP system 
+(see Chapter 3). Pulse shortening is no longer an area of active inquiry for this class of magnetrons 
+since researchers have accepted 100 ns pulse duration as being adequate for such applications.
+FIGURE 7.23
+Inductive adder with 10 pulse-forming lines for the 100 ns Compact Linear Induction accelerator. 
+(Courtesy of David price, L-3 Communications pulse Sciences, San Leandro, Ca.)
+TABLE 7.6  Summary of Magnetron peak and average power performance on 
+the Compact Linear Induction accelerator
+Repetition Rate (Hz)
+Peak Power (MW)
+Average Power (kW)
+Number of Shots
+100
+1000
+4.4
+50
+200
+700
+6.0
+100
+250
+600
+6.3
+100
+1000a
+600
+25
+5
+a Based on the third shot in a five-shot sequence.

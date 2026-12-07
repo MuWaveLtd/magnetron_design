@@ -1,0 +1,121 @@
+Re-entrant Cavities
+119
+19
+not depend strongly on the field profile at r
+a
+=
+. It is therefore possible to draw use-
+ful conclusions about the interaction field by comparing a number of approximate 
+field profiles. In addition to the uniform field discussed above two other profiles 
+may be considered [23]. If the drift tube noses are knife edged then
+	
+E
+a z
+V
+g
+z
+z
+g
+z
+g
+z
+g
+,
+,
+(
+) =
+(
+) −
+<
+≥
+
+
+
+
+
+π
+2
+2
+0
+2
+2
+2
+	
+(3.89)
+where Vg is the gap voltage. A useful approximate profile is
+	
+E
+a z
+k
+kz
+kg
+V
+z
+g
+z
+g
+z
+g
+,
+cosh
+sinh
+,
+(
+) =
+(
+)
+(
+)
+<
+≥
+
+
+
+2
+2
+2
+0
+2
+	
+(3.90)
+where k is chosen to match the field to that determined for the actual gap by com-
+putation or measurement. This field tends to the uniform field when k →0 and it 
+leads to an interaction field which is very close to that given by knife-​edged drift 
+tubes when k
+g
+= 4
+. The dependence of the interaction field on the field profile and 
+the normalised gap length can be investigated using Worksheet 3.5. Because quasi-​
+static fields have been assumed it is possible to normalise all dimensions to the drift 
+tube radius. Figure 3.17 compares some typical results when g a = 1 for a uniform 
+field at r
+a
+=
+, a knife-​edge field, and one which is intermediate between them. It can 
+be seen that, in the region of space occupied by the electron beam, there is very 
+little difference between the fields resulting from the different choices of profile. 
+At r
+a
+=
+2 the axial field at the centre of the gap is slightly greater than that on the 
+axis, and it falls off a little more rapidly with increasing z. When the normalised 
+gap length is g a = 0 5. it is found that the differences between the results using the 
+three profiles are negligible, but that there is a greater difference between the fields 
+on the axis and at r
+a
+=
+2. When the normalised gap length is 2.0 there is a greater 
+Figure 3.17:  Axial variation of Ez in a gap in a drift tube when g
+a
+= for three different 
+field profiles at r
+a
+=
+: (A) uniform field, (B) hyperbolic cosine field k
+g
+=
+(
+)
+2
+, and 
+(C) knife-​edge field.

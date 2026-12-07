@@ -1,0 +1,68 @@
+DC Power Supplies
+767
+Semiconductor devices switching up to 8 kV are now used in all DC supplies, but 
+switches using vacuum or gas discharge technology are to be found in older systems 
+[8]. Thyratrons (triggered gas discharge tubes) which can work at voltages up to 200 
+kV and peak currents of 100 kA are still used in many pulsed supplies [9, 10], but 
+semiconductor-​based alternatives are being developed [11–​13]. Table 20.1 shows a 
+classification of electronic high-​voltage switches.
+20.2.2	
+Load Impedance
+The impedance presented to the high voltage power supply by the tube depends 
+upon the type of tube and the operating conditions. The DC current drawn by a 
+gridded tube operated in class B or C, or by an IOT, depends upon the RF input 
+power (see Figure 12.21(b)). The examples in Chapter 12 show that typical values 
+of the DC load impedance are 1 kΩ for a tetrode, and greater than 25 kΩ for an 
+IOT. The load impedance presented by a linear-​beam tube with a space-​charge lim-
+ited gun depends upon the perveance K
+( ) and the anode voltage  Va
+(
+) as
+	
+R
+K V
+L
+a
+=
+1
+.	
+(20.1)
+Figure 20.2 shows the impedance for typical values of voltage and perveance. 
+If the current is reduced from the space-​charge limited value by the voltage on 
+a control grid, or by temperature limited operation (as in a gyrotron), then the 
+impedance is increased. The operating points of both gridded tubes and linear-​
+beam tubes are determined by the anode voltage so the power supply should 
+approximate to an ideal voltage source. In models of the tube with its power 
+supply, a linear-​beam tube may be represented by a fixed resistor in series with a 
+perfect diode.
+Crossed-​field tubes draw no current until the threshold voltage VT
+(
+) is exceeded. 
+Thereafter the voltage varies slowly for a large variation in current (see Figures 15.27 
+and 16.8) so that the incremental impedance is of the order of 100 Ω. The operating 
+point is determined by the current so the power supply should approximate to an 
+Table 20.1:  Classification of electronic high-​voltage switches
+Switch on
+Switch off
+Semiconductor
+Vacuum
+Gas discharge
+Applied voltage
+Applied voltage
+Diodes
+Diodes
+Control signal
+Applied voltage
+Thyristors
+Thyratrons
+Spark gaps 
+Ignitrons
+Control signal
+Control signal
+MOSFETS
+IGBTs
+GTOs
+IGCTs [14]
+Triodes
+Tetrodes
+Hobetron [15]

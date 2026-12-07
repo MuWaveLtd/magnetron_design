@@ -1,0 +1,54 @@
+Magnetrons
+598
+changing phase of the electron spokes with respect to the RF field of the anode (see 
+Section 15.6.7). Tubes are normally designed to be operated on the flattest part of 
+the curve. The residual variation of frequency with current (~100 kHz/​A) is called 
+the frequency pushing figure of the magnetron [36, 37].
+15.4.3	
+Frequency Pulling
+The effect of the output match on the performance of a magnetron is displayed by 
+plotting the frequency and output power against the match on a Rieke diagram, as 
+shown in Figure 15.29. It should be noted that the phase of the mismatch is referred 
+to the output flange of the tube. Thus the line showing zero frequency shift does 
+not normally coincide with the real axis of the impedance chart. The point of max-
+imum power output does not usually coincide with the centre of the chart. This to 
+ensure that the performance of the tube is stable throughout the permitted range 
+of mismatch, that thermal limits are not exceeded, and that internal arcing does 
+not occur. It is usual for magnetrons, other than low power tubes, to be protected 
+from excessive variations in the output match by the inclusion of a circulator in the 
+output waveguide.
+To investigate the effect of a mismatched load we note that the admittance of the 
+unloaded resonator is
+	
+Y
+G
+jQ
+U
+U
+U
+=
++
+−
+
+
+
+
+
+
+
+
+
+
+1
+0
+0
+ω
+ω
+ω
+ω
+,	
+(15.89)
+where GU is the shunt conductance of the resonator and QU its unloaded Q. The 
+external load may be represented by a transmission line whose characteristic 
+Figure 15.29:  Rieke diagram of the 4J50 magnetron
+(reproduced, with permission, from [35]).

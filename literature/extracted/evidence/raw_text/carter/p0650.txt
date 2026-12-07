@@ -1,0 +1,91 @@
+Simple Magnetron Models
+615
+of PIC simulation in Table 15.2. Trajectory calculations, based on the electric fields 
+determined using the rigid spoke model with a zero-order hub, give α = 0 52
+.
+. The 
+reason that this figure is smaller than the one in the table is that some electrons 
+for which ′ <
+θ1
+0 can enter the spokes. Those electrons are accelerated and move 
+forwards just below the surface of the hub until they enter the retarding phase of 
+the field. It can be argued that the guiding centre model gives similar results if tra-
+jectories lying inside the hub are permitted. Strictly speaking, the Welch criterion 
+Figure 15.37:  Calculated performance chart for the 4J50/​4J52 magnetron for comparison 
+with Figure 15.27.
+Table 15.3:  4J52 magnetron: Comparison between the results given by the models discussed in the 
+text, and experimental data from [35]
+Hub order
+Zero
+First
+Zero
+First
+Experiment
+Spoke
+Rigid
+Rigid
+Guiding 
+centre
+Guiding 
+centre
+Anode voltage (kV)
+16.5
+18.2
+13.2
+17.3
+16
+V V
+a
+T
+1.15
+1.26
+0.92
+1.20
+Anode current (A)
+27.0
+27.0
+27.0
+27.0
+27
+Output power (kW)
+198
+220
+174
+248
+180
+Efficiency (%)
+44
+45
+49
+53
+42
+Anode dissipation 
+(%)
+32
+32
+26
+20
+Cathode dissipation 
+(%)
+5
+5
+4
+4
+Circuit loss (%)
+19
+19
+20
+23
+Current fraction 
+returned α
+( )
+0.69
+0.64
+0.50
+0.62
+Wave voltage /​ DC 
+voltage
+0.36
+0.35
+0.42
+0.39

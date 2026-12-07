@@ -1,0 +1,172 @@
+Planar Slow-Wave Structures
+149
+149
+4.2.2	
+Meander Line
+The boundary conditions for the meander line structure shown in Figure 4.9(c), are [15]
+	
+V l
+V
+l
+I
+l
+I
+l
+V
+l
+V
+l
+j
+I
+l
+1
+2
+1
+2
+1
+2
+1
+2
+2
+2
+2
+2
+2
+2
+(
+) =
+( )
+(
+) = −
+(
+)
+−
+(
+) =
+−
+(
+)
+(
+)
+−
+(
+) = −
+exp
+φ
+I
+l
+j
+2
+2
+2
+−
+(
+)
+(
+)
+
+
+
+
+
+
+exp
+.
+φ
+	
+(4.54)
+In order to satisfy these conditions four propagating modes are required. Two are 
+provided by the even mode propagating in the ±x directions with a propagation 
+constant given by (4.49). The other two waves are those of the odd mode for which 
+the phase is π
+φ
++
+(
+) [14, 18]. The voltages on two adjacent lines are given by
+	
+V
+A
+x
+jB
+x
+j
+e
+o
+1 2
+2
+2
+2
+,
+cos
+sin
+exp
+,
+=
+(
+)
+(
+)
+
+
+±
+(
+)
+β
+β
+φ
+
+	
+(4.55)
+where β
+β
+φ
+e
+x
+=
+( ) and β
+β
+φ
+π
+o
+x
+=
++
+(
+) are the propagation constants in the x direction 
+of the even and odd modes, and A and B are the amplitudes of the even and odd 
+modes whose ratio is
+	
+B
+A
+Z
+Z
+l
+l
+o
+e
+e
+o
+=
+⋅
+(
+)
+(
+)
+
+
+
+
+
+
+sin
+sin
+,
+β
+β
+1
+2
+	
+(4.56)
+Figure 4.10:  Propagation along ladder lines, (a) Cross sections of lines, (b) dispersion curves 
+with ladder detail
+(copyright IEEE 1960, reproduced, with permission, from [1]).

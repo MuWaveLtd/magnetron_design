@@ -1,0 +1,32 @@
+{
+  "figure_id": "fig-carter-15.9",
+  "curve_id": "n3",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "Bz/B0 (characteristic field of the n=4 mode)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "Va/V0 (characteristic voltage of the n=4 mode)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "gridlines x=1,2,3,4 at pixel columns 352,604,856.5,1112.5 (x=0 at 99.5)",
+    "y": "gridlines 0,5,10,15 at pixel rows 832,558.5,289,11.5",
+    "image": "PDF p612 (printed 577) embedded raster 1133x928"
+  },
+  "fixed_parameters": {
+    "curve": "threshold n=3",
+    "Nv": 8,
+    "assumption": "all modes at the same frequency omega (inferred from the plotted tangent points)"
+  },
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.04
+  },
+  "derived_from_equation": null,
+  "notes": "Curves identified by vertical ordering (hull > n=3 > n=4 > n=5); columns with markers, legend or merged curves skipped."
+}

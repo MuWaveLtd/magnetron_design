@@ -1,0 +1,150 @@
+Magnetron Design
+621
+low as possible the DC impedance is taken to be 2.9 kΩ. The anode voltage and 
+current are then found to be 44.0 kV and 15.2 A.
+	ii)	 The normalised magnetic field is related to the electronic efficiency by (15.49). 
+However, this equation does not take account of the power lost by cathode 
+back-​bombardment and by RF heating of the anode. If the circuit efficiency 
+is assumed to be 90%, and the cathode back-​bombardment power is ignored, 
+then B
+B
+z
+0
+6 5
+= . and, from (15.40), V
+V
+T
+0
+12 0
+=
+. .
+	iii)	 Figure 15.27 shows that the working anode voltage of a magnetron is usually 
+close to the threshold voltage. Therefore, we assume that V V
+a
+T = 1 so that the 
+characteristic voltage V0
+3 7
+= . kV. The cut-​off voltage is found from (15.25) to 
+be 155 kV.
+	iv)	 From (15.22) the anode radius is given, as function of the number of vanes, by
+	
+r
+e m V
+N
+a
+v
+=
+(
+)
+2
+2
+0
+0
+ω
+.	
+(15.146)
+The choice of the radius of the space-​charge hub is very important for correct 
+magnetron operation. Since the RF fields in a planar magnetron and a cylin-
+drical magnetron are similar it is possible to deduce the design criteria for a 
+cylindrical tube from a consideration of the simpler, planar, geometry. If the 
+normalised depth of the space-​charge hub in a planar magetron d h
+(
+) is too 
+small there is a large gap between the surface of the space-​charge layer and the 
+anode, and the field of the π mode at the surface of the hub is smaller than that 
+of the π −1 mode. There is, then, a serious risk of π −1 mode excitation. If d h is 
+Table 15.4:  Typical impedances and efficiencies for different types of magnetron. The output powers and anode 
+currents for pulsed tubes are peak values
+Anode
+Duty
+Frequency
+(GHz)
+Output power 
+(kW)
+Anode 
+current
+(A)
+Impedance 
+kΩ
+(
+)
+Overall 
+Efficiency
+(%)
+Strapped
+CW
+0.9
+30–​100
+3–​6
+3.0–​5.0
+80–​90
+Strapped
+CW
+2.45
+0.2–​30
+2–​40
+3.0–​7.0
+65–​70
+Strapped
+pulse
+2–​4
+5–​4500
+4–​130
+0.5–​1.5
+35–​50
+Strapped
+pulse
+4–​8
+200–​1000
+25–​80
+0.5–​1.0
+30–​50
+Strapped
+pulse
+8–​11
+1–​2000
+2–​100
+0.4–​1.4
+30–​50
+Strapped
+pulse
+11–​18
+20–​250
+8–​28
+0.8–​1.2
+20–​45
+Rising sun
+pulse
+25–​35
+40–​125
+13–​28
+0.7–​1.0
+20–​25
+Coaxial
+pulse
+8–​10
+10–​350
+4–​27
+0.8–​1.1
+30–​50
+Coaxial
+pulse
+14–​17
+1–​180
+2–​25
+0.8–​1.9
+20–​40
+Coaxial
+pulse
+32–​36
+25–​130
+10–​20
+1.0–​1.4
+20–​30
+Long anode
+pulse
+3
+2000–​5500
+50–​200
+0.2–​0.5
+45–​55

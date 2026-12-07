@@ -1,0 +1,44 @@
+Multipactor Discharges
+727
+18.8.2	
+Multipactor Discharges between Coaxial Cylinders
+The other simple geometry in which multipactor can be studied is the vacuum-​
+spaced coaxial line [94, 109, 110]. This case has practical importance in the coaxial 
+waveguides and couplers used with many vacuum tubes. The symmetry of the field 
+allows the problem to be treated as one-​dimensional, but it is not possible to find 
+a simple analytical solution. An important difference from the parallel plate case 
+is that the electron transit times are different for inward and outward motion. It 
+is therefore necessary to find trajectories for which the sum of the transit times is 
+an integral number of RF periods. Both classical, and hybrid, two-​surface modes 
+are possible, in a manner very similar to those for parallel plates. But, it is found 
+that the modes gradually disappear, as the ratio of the radius of the outer con-
+ductor to that of the inner conductor increases, until two-​surface multipactor is no 
+longer possible. However, the velocity of an electron starting from the outer elec-
+trode can be reversed before it reaches the inner electrode. If it returns to the outer 
+electrode in an integral number of RF periods then a single-​surface discharge is 
+possible. Hatch diagrams similar to Figure 18.17 are obtained for both two-​surface 
+and single surface discharges [110]. Further information is given in the references 
+cited above.
+18.8.3	
+Multipactor Discharges in Crossed Fields
+Static magnetic fields are used to control the motion of the electrons in most vacuum 
+tubes. It is important to consider how multipactor discharges are affected by them. 
+The simplest case is the parallel plate geometry considered above, with the addition 
+of a uniform static magnetic field parallel to the planes of the plates [111]. The deri-
+vations of the equations are lengthy and will not be reproduced here. It turns out 
+that both single surface, and double surface, discharges are possible. Figure 18.18 
+shows examples of single and double-​surface trajectories starting from x = 0. The 
+impact of the single-​surface trajectory in Figure 18.18(a) on the plane at x = 0 is 
+normal so that the energy involved is similar to that in a two-​surface multipactor 
+without a magnetic field. On the other hand, the trajectories in Figure 18.18(b) 
+make oblique impacts so that the electron energy can be much higher, while the sec-
+ondary electron yield remains greater than unity (see Figure 18.8). In consequence 
+the energy dissipated can be much greater, and more damaging, than in the other 
+kinds of multipactor [86]. The properties of crossed-​field discharges of both kinds 
+can be explored using Worksheet 18.2.
+18.8.4	
+Modelling Multipactor Discharges
+In general, the possibility that a multipactor discharge will occur can be explored 
+for any geometry for which the RF electric field can be computed. If the satu-
+rated discharge is to be computed then it is necessary to use a full particle in 
+cell (PIC) code so that the modification of the RF fields by the electronic space 

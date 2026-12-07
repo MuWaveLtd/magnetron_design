@@ -1,0 +1,85 @@
+External Coupling to Cavities
+127
+127
+is about as large is it can be while satisfying the assumption that it is small enough 
+for the tangential magnetic field to be constant over it. The guide wavelength is 
+138 mm if the slight detuning of the cavity by the coupling is neglected. Hence
+	
+Q
+ab
+r h
+r
+E
+g
+C
+A
+=
+⋅
+⋅
+
+
+
+=
+λ
+π
+π
+2
+2
+3
+4
+18700
+2
+3
+2
+.	
+(3.108)
+Now QU = 16100 so the coupling factor is 0.86. The use of this method to calculate 
+the coupling coefficient between a cavity and a waveguide in the range 0 to 1.1 is 
+described in [29]. The input and output couplings used in microwave tubes are gen-
+erally strongly over-​coupled so that the external Q is much less than the unloaded 
+Q. For output coupling this is necessary to minimise the proportion of the output 
+power which is dissipated in the cavity losses. Thus the coupling apertures which 
+are required cannot be regarded as small. In particular their properties are modified 
+from those of ideal, isolated, apertures by the proximity of the walls of the cavity 
+and the waveguide and by the finite time taken for waves to propagate across them.
+Useful insight can be gained into the properties of a rectangular cavity coupled 
+to a waveguide by a large inductive iris by studying the arrangement shown in 
+Figure 3.23(a). Inductive irises are commonly used because the risk of voltage break-
+down is less than with capacitive irises. This problem can be modelled by the nor-
+malised transmission line circuit shown in Figure 3.23(b). The losses in the cavity are 
+represented by a normalised lumped conductance g at the centre of the cavity where
+	
+g
+Z
+R Q Q
+g
+U
+= (
+)
+.	
+(3.109)
+It can be shown that this corresponds to the usual definition of R Q if the wave-
+guide impedance is taken to be ZPV . The susceptance of the iris is modelled to suf-
+ficient accuracy for illustration by (2.97)
+	
+b
+a
+w
+a
+g
+= −
+
+
+
+
+2
+2
+2
+π
+β
+π
+cot
+.	
+(3.110)
+Figure 3.23:  (a) Arrangement of a rectangular cavity coupled to a waveguide by an inductive 
+iris, and (b) transmission line equivalent circuit.

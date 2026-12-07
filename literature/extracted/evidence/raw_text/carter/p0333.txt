@@ -1,0 +1,85 @@
+Electron Flow in Crossed Fields
+298
+298
+where the constant of integration has been chosen so that the initial position of the 
+electron is at the origin. Normalised x and y co-​ordinates can be defined by
+	
+X Y
+m
+eJ
+x y
+c
+y
+,
+,
+.
+(
+) =
+(
+)
+ε
+ω
+0
+0
+3
+	
+(8.47)
+Figure  8.7 shows the normalised electron trajectory plotted using (8.36) and 
+(8.46) with normalised transit time ωct
+(
+) as a parameter. At the maximum tran-
+sit time the diode is just cut off and the trajectory is parallel to the x axis (see 
+Worksheet 8.2).
+8.3.2	
+The Diode Is Cut-​Off
+When the diode is cut-​off the net current in the y direction is zero. It is commonly 
+assumed that the electrons are in Brillouin flow so that the electrons flow parallel to 
+the cathode, as discussed in Section 8.2.2. There is then a space-​charge layer in the 
+range 0 ≤
+≤
+y
+d, where d
+h
+< , so that no electrons are able to reach the upper elec-
+trode and the diode is cut off. Eliminating Bz between (8.25) and (8.12) produces an 
+expression for the position of the surface of the space-​charge layer within the diode 
+in terms of the cut-​off voltage, and the anode voltage
+	
+V
+V
+d
+h
+d
+h
+a
+H
+=
+−
+
+
+
+
+2
+.	
+(8.48)
+Equation (8.48) describes a parabola which passes through the origin and has a 
+maximum when d
+h
+=
+. The equation can be rearranged to give the dependence of 
+the height of the electron layer on the anode voltage
+	
+d
+h
+V
+V
+a
+H
+= −
+−
+1
+1
+.	
+(8.49)
+Figure 8.7:  Normalised electron trajectory in a space-​charge limited magnetron diode which 
+is conducting.

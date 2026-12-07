@@ -1,0 +1,40 @@
+Electron Flow in Crossed Fields
+310
+310
+an operating magnetron oscillator having similar dimensions. They curves reveal a 
+number of important features:
+•	 The anode current was tens of amps, even though the anode voltage was always 
+less than the cut off voltage for the magnetic field used. This current was much 
+greater than that which could be supplied by the priming cathode, except when 
+the main cathode was made of carbon (whose secondary electron emission coef-
+ficient is less than unity). The current was always much smaller than the space-​
+charge-​limited current which would flow in the absence of the magnetic field.
+•	 For each magnetic field it was found that, as the applied voltage was increased, 
+the current increased until it reached a maximum. If the voltage was increased 
+further then the current fell abruptly to approximately that available from the 
+thermionic priming cathode. This is a particular feature of tubes with pure metal 
+cathodes. The maximum current boundary was approximately a straight line and 
+depended on the dimensions of the tube and on the material of the cathode.
+•	 The flow of current to the anode was accompanied by heating of the main cath-
+ode caused by back-​bombardment.
+Figure 8.16 shows typical results for the dependence of the back-​bombardment 
+power, normalised to the power input to the diode, on the anode current. At low 
+currents a high proportion of the input power is dissipated on the cathode, but that 
+this falls as the anode current is increased. It was noted that the back-​bombardment 
+power was greater in the smooth-​bore magnetron than in the equivalent magnetron 
+oscillator by a factor of at least 2. The results shown in Figure 8.16 were obtained 
+using a tube in which the ratio of anode diameter to cathode diameter was 1.58. It 
+was found that the back-​bombardment power decreased rapidly as this ratio was 
+increased.
+Measurements were made of the currents in the priming cathode, the main 
+cathode, and the anode as a function of anode voltage, with the results shown in 
+Figure 8.16:  Back-​bombardment power in a smooth-​bore magnetron with a molybdenum 
+cathode  r r
+a
+c =
+(
+)
+1 58
+.
+.
+(copyright 1951, AIP Publishing, reproduced, with permission, from [15]).

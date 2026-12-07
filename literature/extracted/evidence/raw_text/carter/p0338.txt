@@ -1,0 +1,82 @@
+Crossed-Field Electron Flow in Cylindrical Geometry
+303
+303
+and
+	
+d
+d
+R
+θ
+α =
+−
+
+
+
+
+1
+2 1
+1
+2 .	
+(8.63)
+This pair of equations can be integrated numerically to find the trajectories of the 
+electrons. The trajectories are epicycloidal in the counter-​clockwise direction as 
+shown in Figure 8.11 (see Worksheet 8.1).
+8.4.2	
+Injected Beam with Space-​Charge
+We wish to find out whether Brillouin flow, in which all quantities are independent 
+of θ, can exist in the space between the two electrodes, as shown in Figure 8.10. If 
+the flow is uniform the radial acceleration of the electrons must be zero. Therefore, 
+from (8.53)
+	
+E
+m
+e r
+r B
+r
+z
+=
+−
+0
+2
+
+θ
+θ
+.	
+(8.64)
+Substituting for the angular velocity from (8.56) and collecting terms gives
+	
+E
+r
+e
+m B r
+r
+r
+r
+z
+c
+( ) = −
+−
+
+
+
+
+4
+1
+0
+2
+4
+4 .	
+(8.65)
+Now Gauss’ Law in cylindrical co-​ordinates is
+Figure 8.11:  Typical electron trajectory in a cylindrical magnetron without space-​
+charge  A
+U
+=
+=
+(
+)
+2
+0 5
+,
+.
+.

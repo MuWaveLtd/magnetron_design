@@ -1,0 +1,129 @@
+Resonant Circuits
+101
+101
+Then (3.29) can be written
+	
+W t
+W
+K
+K
+t
+( ) =
++
+(
+)
+−
+−
+
+
+
+
+
+
+
+
+0
+2
+2
+4
+1
+1
+exp
+.
+τ
+	
+(3.31)
+When K < 1 the resonator is under-​coupled and when K > 1 it is over-​coupled. The 
+time taken to accumulate the energy in the resonator, known as the filling time, can 
+be estimated by noting that when t
+Q T
+L
+=
+0 the stored energy is 91.5% of its final value. 
+When K is either much greater than, or much less than, unity the stored energy is low 
+because most of the power supplied by the source is reflected back into it. Figure 3.7 
+shows the normalised stored energy W t W
+( )
+0 as a function of time for three values of 
+K (see Worksheet 3.1). These results are relevant both when a resonator is excited by 
+an external waveguide and when it is excited by a modulated electron beam.
+As the stored energy builds up in the resonator the impedance presented to the 
+source changes. When the source is connected to a matched load the magnitude of 
+the load voltage in the steady state is
+	
+V
+I RS
+0
+0
+1
+2
+=
+.	
+(3.32)
+The magnitude of the voltage in the general case is found from (3.22), (3.26) and 
+(3.32) to be
+	
+V
+V
+K
+K
+t
+0
+2
+1
+1
+=
++
+−
+−
+
+
+
+
+
+
+
+
+exp
+.
+τ
+	
+(3.33)
+Since the voltage and current are in phase with each other at resonance, the volt-
+age reflection coefficient of the resonator is given by
+	
+S
+V
+V
+V
+K
+K
+t
+11
+0
+0
+2
+1
+1
+1
+=
+−
+=
++
+−
+−
+
+
+
+
+
+
+
+−
+exp
+.
+τ
+	
+(3.34)
+Figure 3.7:  Normalised energy stored in a cavity resonator as a function of time for three 
+coupling factors.

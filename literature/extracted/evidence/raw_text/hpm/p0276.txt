@@ -1,0 +1,82 @@
+7 Relativistic Magnetrons and MILOs 273
+PROBLEMS
+7.1. Neglecting gap closure and the time dependence of the microwave source 
+impedance, model a MILO as a constant 10 Ω impedance and a magnetron as 
+a constant 100 Ω impedance. If each were driven by a pulsed power subsystem 
+that could be modeled as a 1 MV voltage source in series with a pulsed power 
+output resistance of ZPP , plot the output power of the microwave source as a 
+function of ZPP.
+7.2. If a CFA operating as an amplifier has a gain of 20 dB, how much input power is 
+required to reach an output power of 1 GW?
+7.3. In cylindrical magnetrons, as well as CFAs, the frequency is a function of the 
+azimuthal mode number n. (1) For such a magnetron with N anode cavities, what 
+is the value of n if the device is operating in the π-mode? (2) For a magnetron 
+operating in the 2π-mode, what is the value of n?
+7.4. (1) If we design a CFA to operate in the 7π/12-mode, what is the minimum num-
+ber of vanes, N, that it must have? What is the second-lowest possible number 
+for N? (2) What value of the mode number n corresponds to the 7π/12-mode for 
+the minimum value of N? What value of n corresponds to the 7π/12-mode for the 
+second-lowest value of N?
+7.5. The frequency spacing between modes, Δωn, is an important factor in ensuring 
+stable operation in a given mode, designated by the mode number, n. (1) How 
+does ∆ωn vary with the number of anode vanes, N, for changes in the mode num-
+ber, Δn, in the vicinity of the π-mode, which operates at frequency ωπ ? (2) How 
+does ∆ωn vary with N for changes in Δn in the vicinity of the 3π/2-mode, which 
+operates at frequency ω π
+3
+2?
+7.6. Let us estimate the size of magnetrons of different frequencies between the 
+L- and X-bands. Rather than perform the complicated calculation of deriving and 
+solving a dispersion relation (such as that found in Section 4.4.2), proceed empiri-
+cally with the data in Table 7.1 and Equation 7.3. (1) Let r
+A
+a =
+λ, with A a constant 
+for all frequencies between 1 and 10 GHz. Justify the value of A you choose using 
+the data in Table 7.1. (Note: You will have some latitude in your choice.) (2) Use 
+Equation 7.3 to estimate rv (see Figure 7.1) for your values of ra from part (1) for 
+frequencies between 1 and 10 GHz. (3) Estimate the length of the magnetron for 
+frequencies between 1 and 10 GHz, assuming a length h
+.
+=0 9λ. (4) Assume that 
+the azimuthal opening angle of the anode cavities is ψ=
+°
+20 (see Figure 7.1) for 
+N = 6 anode cavities. Further assume that the outer radius of the anode block is 
+r
+r
+b
+v
+=
++ 0 3
+.
+cm. Compute an estimated mass for a stainless steel anode block 
+(use a density for stainless steel of 7.9 × 103 kg/m3).
+7.7. (1) If a magnetron of 1 GW output power operates at a power efficiency of 25%, 
+and if all of the electrons emitted from the cathode strike the anode block, how 
+much power is deposited on the block? (2) If 20% of the electron current in the 
+magnetron escapes axially, how much electrical power is deposited on the anode 
+block?
+7.8. What is the Hull field for magnetic insulation of an S-band magnetron operating 
+at GHz f
+.
+=2 8 GHz with rc = 1 26
+.
+cm and ra = 2 1
+.
+cm and an operating voltage of 
+700 kV? What is the Hull field of the magnetron if the voltage is raised to 1 MV?
+7.9. Plot the Buneman–Hartree curve for an S-band magnetron operating at 
+f
+.
+=2 8 GHz with rc
+.
+=1 26 cm and ra = 2 1
+.
+cm for voltages varying between 500 kV 
+and 1 MV. Assume there is no axial current loss.
+7.10. For the MIT A6 magnetron in Tables 7.1 and 7.2, assuming a magnetic field 
+of 1 T, what is the range of possible operating voltages defined by the Hull and 
+Buneman–Hartree conditions? Assume no axial current loss.
+7.11. The magnetron of Spang et al.34 showed substantial frequency variation with 
+variation of the cathode radius rc when it operated in the 2π-mode, but relatively 

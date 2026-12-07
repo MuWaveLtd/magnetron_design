@@ -1,0 +1,127 @@
+7 Relativistic Magnetrons and MILOs 271
+7.8 CROSSED-FIELD AMPLIFIERS
+For completeness, we briefly mention CFAs. No true HPM version of this device has been success-
+fully built, although one was designed with the intent of operating at 300 MW.18 This cylindrical 
+device was designed with a coaxial configuration like that originally designed by Feinstein and 
+Collier.12 It was to be quite large, with an anode radius of just over 10.5 cm and 225 anode cavities. 
+The operating mode was to be the 5π/6-mode, and the gain was to be 17–20 dB, for a numerical 
+gain of about 50–100, so that a master oscillator of 3–6 MW was going to be required to reach full 
+power at the operating frequency of 11.4 GHz (see Problem 7.2).
+7.9 SUMMARY
+Relativistic magnetrons have produced high-power output at moderate efficiency from the L-band to 
+the X-band: power levels of several gigawatts and efficiencies over 40% are achievable at the lower 
+frequencies, and several hundred megawatts at several percent have been reached at the higher fre-
+quency. The technology is relatively mature, and the design of magnetron resonators is well under-
+stood: frequencies and modes of the cold resonator can be determined from well-known dispersion 
+relations and fine-tuned for operation using computer simulation, whereas the experimental values 
+of voltage and applied magnetic field are reasonably predicted by the Hull cutoff and the Buneman–
+Hartree resonance conditions. The efficiency of relativistic magnetrons is approaching that achieved 
+by nonrelativistic magnetrons through the use of novel cathode topologies. Anode erosion limits the 
+lifetime—a problem that worsens as the frequency increases. Plasma evolving from the electrodes 
+has been identified as a primary factor limiting pulse lengths, so that by addressing this issue, 
+progress has been made in increasing the available energy per pulse at high power. In addition, the 
+0.0
+0.0
+0.5
+1.0
+1.5
+2.0
+R (m)
+(E-2)
+2.5
+3.0
+3.5
+4.0
+4.5
+0.5
+1.0
+1.5
+z (m)
+(E-1)
+2.0
+2.5
+3.0
+Separate
+cathode
+Ladder load
+Rods
+Choke
+SWS
+Extractor
+0.0
+0.0
+0.5
+1.0
+1.5
+2.0
+R (m)
+(E-2)
+2.5
+3.0
+3.5
+4.0
+4.5
+0.5
+1.0
+1.5
+z (m)
+(E-1)
+2.0
+2.5
+3.0
+0.0
+0.0
+0.5
+1.0
+1.5
+2.0
+R (m)
+(E-2)
+2.5
+3.0
+3.5
+4.0
+4.5
+0.5
+1.0
+1.5
+z (m)
+(E-1)
+2.0
+2.5
+3.0
+Cathode
+Load
+Rods
+Choke
+SWS
+Extractor
+0.0
+0.0
+0.5
+1.0
+1.5
+2.0
+R (m)
+(E-2)
+2.5
+3.0
+3.5
+4.0
+4.5
+0.5
+1.0
+1.5
+z (m)
+(a)
+(b)
+(c)
+(d)
+(E-1)
+2.0
+2.5
+3.0
+FIGURE 7.37
+Structure of the conventional cathode MILO (a) and separate cathode MILO (b). Spatial distribution 
+of the particles for the conventional cathode MILO (c) and separate cathode MILO (d). (From Zhang, 
+X. et al., Rev. Sci. Instrum., 86, 024705, 2015. With permission.)

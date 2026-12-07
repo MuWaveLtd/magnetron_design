@@ -1,0 +1,45 @@
+8
+BWOs, MWCGs, and 
+O-type Cerenkov Devices
+8.1 INTRODUCTION
+The general class of O-type Cerenkov devices includes versions of the relativistic backward wave 
+oscillator (BWO) and the traveling wave tube (TWT), higher-voltage and high-current versions of 
+the conventional BWO and TWT. For their operation, all of these devices depend on some type of 
+slow-wave structure (SWS), which reduces the axial phase velocity of the microwaves within the 
+device to a speed slightly below that of the beam electrons and thus less than the speed of light. 
+Consequently, the electrons radiate in these devices in a manner analogous to electrons emitting 
+Cerenkov radiation when they travel through a medium at a speed greater than the local speed of 
+light. They are called O-type devices because the electrons travel along the axial magnetic field 
+that guides them through the device, rather than across the field as in M-type devices such as the 
+magnetron.
+Typically, the SWS in a relativistic BWO or TWT consists of a waveguide with a radius that 
+varies periodically along the axis, although in some cases the variation is both axial and azimuthal. 
+One can, however, alternatively fill a smooth-walled waveguide with a plasma, creating a device 
+known as the plasma Cerenkov maser (PCM), or insert a high-index-of-refraction material either as 
+a liner on the inner surface of the waveguide or as a rod placed on axis, in which case the device is 
+known as a dielectric Cerenkov maser (DCM). There are instances in which a device with an axially 
+varying wall radius has been filled with plasma, a device typically called a plasma-filled BWO. The 
+plasma fill is meant both to enable higher-current operation, by providing space-charge neutraliza-
+tion for high-current beams, and to enable new beam-structure-plasma interactions, albeit at the 
+expense of including more complicated, time-dependent plasma phenomena.
+More complex variants of the SWS aimed at tailoring the interaction between the fields and the 
+electrons have also been developed by adding resonant cavities at the ends of the interaction region 
+and by separating the SWS into two sections. In one case of separating the SWS, two slow-wave sec-
+tions are separated by a smooth-walled drift section that is not cutoff to wave propagation between 
+the two slow-wave sections. Devices in that class include the large-diameter multiwave Cerenkov 
+generator (MWCG), multiwave diffraction generator (MWDG), and relativistic diffraction genera-
+tor (RDG), high-voltage and high-magnetic-field devices operating at frequencies in X-band and 
+above. This class also includes the overmoded slow-wave HPM generator developed more recently 
+in China to operate at somewhat lower voltages and magnetic fields. In a second case, known as 
+the klystron-like BWO (KL-BWO), the two slow-wave sections are separated by an inductive cavity 
+meant to better define beam bunches at the output end of the device.
+Representative source parameters for BWOs and the multiwave devices are shown in Table 8.1. 
+The parameters in a given column do not come from a single device, but are rather broadly repre-
+sentative of the capabilities of the device types. Devices in this class operate at impedances ranging 
+from 70 to 120 Ω, so that voltages approaching, and exceeding, 1 MV are required for a microwave 
+output in the multi-gigawatt range. BWOs and their derivatives have now demonstrated operation 
+above a gigawatt from L-band up to 60 GHz. An X-band MWCG has radiated a peak power of 
+15 GW. More recently, though, new advances are being made in the production of power levels 
+above 5 GW, with flatter, longer pulses that have energies of hundreds of joules per pulse. Those 
+power levels are all achievable even with the mode converters required to convert the operating 
+modes of these devices to a more plane wave-like TE11 output.

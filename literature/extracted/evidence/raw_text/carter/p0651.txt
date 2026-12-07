@@ -1,0 +1,104 @@
+Magnetrons
+616
+(see Figure 15.33) determines the range of angles from which electrons leaving the 
+cathode can reach the anode. However, because the cathode current is zero in a 
+zero-​order hub, it is necessary to make some assumption about the extent of the 
+bases of the spokes in order to determine the current in them. In addition, the 
+method for determining the current assumes that the radial velocities of the elec-
+trons are zero inside the hub, and non-​zero at the base of the spoke. Thus there are 
+a number of objections to theories based on the zero-​order hub. In principle, the 
+use of a first-order hub could overcome these difficulties. In the rigid spoke model 
+the current drawn from the cathode can be determined directly using the Welch 
+criterion without making any assumptions about the shape of the spoke. The guid-
+ing centre model effectively replaces the Welch criterion. The assumption that the 
+RF fields are zero inside the hub means that the conduction angle calculated using 
+the guiding centre model also applies on the surface of the cathode. At present the 
+rigid spoke model based on a zero-order hub appears to give the best agreement 
+with experiment.
+15.6.6	
+The Rieke Diagram
+If the load is varied we can write the external admittance as
+	
+Y
+G
+j
+j
+G
+jB
+E
+E
+E
+E
+=
++
+−
+
+
+
+=
++
+0
+1
+1
+ρ
+φ
+ρ
+φ
+exp
+exp
+,	
+(15.129)
+where ρ is the voltage reflection coefficient of the load and φ its phase angle. 
+Substituting this expression into (15.128), and applying the same method as before, 
+we can plot the contours of constant power on a Rieke diagram. Also, using 
+(15.129) in combination with (15.89), the frequency shift as a function of reflection 
+coefficient and phase angle is
+	
+∆f
+f
+Q B
+E
+E
+=
+0
+2
+	
+(15.130)
+from which the contours of constant ∆f can be plotted. Figure 15.38 shows the 
+Rieke diagram computed for the 4J50 magnetron, operating with a constant cur-
+rent of 8.8A, for comparison with Figure 15.29 (see Worksheet 15.3). This current 
+was chosen so that the output power into a matched load was the same as in the 
+experimental data. It should be remembered that the zero of the phase is arbitrary 
+because of the convention that the experimental data is referred to the plane of the 
+output flange.
+15.6.7	
+Frequency Pushing
+The RF current in the anode circuit is given by
+	
+I
+V G
+jQ
+g
+L
+L
+1
+0
+0
+1
+=
++
+−
+
+
+
+
+
+
+
+
+ω
+ω
+ω
+ω
+.	
+(15.131)

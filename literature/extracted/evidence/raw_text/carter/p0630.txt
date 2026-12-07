@@ -1,0 +1,57 @@
+Magnetron Anodes
+595
+The output connection is made by connecting the inner conductor of a coaxial 
+line symmetrically to alternate vanes as shown in Figure 15.26. The strength of 
+the coupling is greatest when the connections are made close to the tips of the 
+vanes, and it decreases as the pitch circle diameter of the connections is increased. 
+The effect of the symmetry of the coupler is to couple the modes together in 
+pairs so that the Hn mode is coupled to the H N
+n
+v 2
+(
+) − mode. For example, in a 
+12 cavity anode the n = 0 mode is coupled to the n = 6 mode, the n = 1 mode to 
+the n = 5 mode, and so on. These coupled modes are denoted by H
+H
+0 6
+1 5
+,
+,
+,
+(
+)
+(
+) etc. 
+since the Hn and H N
+n
+v 2
+(
+) − modes do not exist independently. Where one of the 
+component modes is strongly cut off, it represents local storage of energy close 
+to the output coupler, and the axial variation of the electric field strength is 
+determined by the other mode. It is then possible to simplify the notation still 
+further. Thus, if the H0 mode is strongly cut off, the H 0 6,
+(
+) mode can be referred 
+to as the 6 mode or π mode. This mode is strongly coupled to the TEM mode of 
+the output coaxial line. The line propagates all frequencies so that all the π mode 
+resonances π π
+π
+,
+,
+.
+′
+′′
+(
+)
+etc are strongly coupled to the output and have loaded Q 
+values determined by it. The non-​π modes couple to the higher-​order modes of 
+the coaxial line which are cut off, and these modes therefore have high Q fac-
+tors determined by the losses in the anode. The symmetry of the output coupler 
+allows pure π-​modes to be established when the frequency separation from the 
+adjacent modes is as low as 1% so that straps are not necessary. The effect of 
+adding straps was discussed in [34]. The output is coupled directly into a rectan-
+gular waveguide via a capacitive probe enclosed by a hemispherical dielectric 
+window. Further information about the design of long-​anode magnetrons can 
+be found in [31–​33].
+Figure 15.26:  Simplified diagram of a long anode magnetron.

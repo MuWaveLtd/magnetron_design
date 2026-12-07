@@ -1,0 +1,98 @@
+262 HIGH POWER MICROWAVES
+7.6 FUNDAMENTAL LIMITATIONS
+In this section, we consider the fundamental limitations on three magnetron parameters: power, 
+efficiency, and frequency.
+7.6.1 Power Limits
+The output power from a single magnetron is limited fundamentally by a time-dependent analog of 
+the Hull condition, which is defined in the static case in Equation 7.5. Both the RF magnetic field 
+and the external magnetic field are oriented axially, so that insulation fails during a portion of the 
+RF cycle when the peak RF magnetic field cancels the external magnetic field, reducing the total 
+magnetic field to less than B*, the insulating field. In this event, electron loss is enhanced, and the 
+lost electrons strike the anode without producing RF power.
+Lemke et al.26 addressed this issue using computer simulations of rising-sun magnetrons. For a 
+traditional rising-sun magnetron, or for any magnetron with an even number of resonators N, there 
+is a problem with 0th-harmonic contamination, which we explain by noting that the periodicity of 
+the anode structure implies that the electromagnetic fields in the cavity be expanded in a series of 
+the form.*
+ 
+B
+A F
+r
+zn
+m
+m
+m
+iM m n
+i t
+=
+( )
+=−∞
+∞
+(
+)
+−
+∑
+e
+e
+,
+θ
+ω 
+(7.20)
+where:
+Am is the amplitude of the mth spatial harmonic 
+F r
+m( ) is a function describing the radial dependence for the spatial harmonics, and for a rising-
+sun magnetron operating in the nth mode
+ 
+M m n
+n
+m N
+,
+(
+) =
++
+
+
+
+
+2
+ 
+(7.21)
+The expansion in Equation 7.20 is in a series of spatial harmonics, and when m
+n N
+= −2
+, with N 
+even so that m is an integer (and N is always even for a traditional rising-sun configuration), that 
+*  This is the application 
+of Floquet’s theorem to 
+a system with azimuthal 
+symmetry, just as the 
+SWSs of the Cerenkov 
+devices in Chapter 8 
+are described using 
+Floquet’s theorem for 
+systems with axial 
+symmetry.
+3
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+4
+π-mode
+η
+P
+2π/3-mode
+f2π/3 = 2.64 GHz
+f2 = 2.33 GHz
+H00
+H (kOe)
+5
+FIGURE 7.30
+Output power P and efficiency η as functions of magnetic field for the relativistic MDO. The critical 
+magnetic field is H00 = 4.527 kOe. (Courtesy of Dr. M.I. Fuks.)

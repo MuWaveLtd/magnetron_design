@@ -1,0 +1,29 @@
+System Integration
+766
+must then be chosen correctly if oscillations are not to occur. When the tube is 
+pulsed that may be achieved by applying a pulsed cathode voltage (see Section 20.3) 
+or by using a DC high-​voltage supply and applying a pulsed voltage to a control 
+electrode (see Section 9.5). The design of the high-​voltage supply is more compli-
+cated if the tube has a multi-​element depressed collector. The collector electrodes 
+are connected to taps on the high-​voltage supply, and these intermediate voltages 
+must be kept steady when the currents drawn change with the operating conditions 
+of the tube. The possible voltages at the taps of the high-​voltage supply may be 
+determined by its design, and that places constraints on the design of the collector.
+In addition to the main high-​voltage supply there may be DC supplies at lower 
+voltages for the cathode heater, electromagnets, control electrodes, and ion pumps. 
+If these supplies are not accurately calibrated, and well-​regulated, then malfunc-
+tion, and possibly damage, of the tube may result. The heater power is important 
+in ensuring the correct emission from the cathode. Noise in the heater power supply 
+can cause additional noise in the output from the tube. Incorrect magnet currents 
+and control voltages may lead to imperfect control of the electrons leading to add-
+itional power dissipation within the tube, and possible damage to internal struc-
+tures. All the power supplies draw their power from an external AC or DC source 
+which may not be well-​regulated, and may exhibit voltage transients.
+20.2.1	
+High-​Voltage Switches
+All power supplies rely on electronic high-​voltage switches for their operation. 
+These devices can be grouped into three classes:
+•	 switched on and off by the applied voltage;
+•	 switched on by a control signal, and off by the applied voltage;
+•	 switched on and off by a control signal.
+Figure 20.1:  Block diagram of a typical vacuum tube amplifier.

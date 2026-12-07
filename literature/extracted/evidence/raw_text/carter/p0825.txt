@@ -1,0 +1,45 @@
+Appendix: Mathcad Worksheets
+790
+WS 8.1 Electron Trajectories
+WS 8.2 Planar Crossed-​Field Diode
+WS 8.3 Cylindrical Crossed-​Field Diode
+WS 9.1 Pierce Electron Gun
+WS 9.2 PPM Stack Entry
+WS 10.1 Collector Design
+WS 10.2 Collector Depression (Klystron)
+WS 10.3 Collector Depression (IOT)
+WS 10.4 Collector Depression (TWT)
+WS 11.1 Gap Coupling
+WS 11.2 Reduced Plasma Frequency
+WS 11.3 Beam Gap Interaction
+WS 11.4 Continuous TWT
+WS 11.5 Discrete TWT
+WS 11.6 Large Signal Gap Model
+WS 12.1 Amplifier Classes
+WS 12.2 ML-​5681 Triode Characteristics
+WS 12.3 RS 2058 Tetrode
+WS 12.4 Tetrode Design
+WS 12.5 IOT Model
+WS 12.6 IOT Collector Depression
+WS 13.1 Klystron Small Signal
+WS 13.2 Klystron Simplified Small Signal
+WS 13.3 Klystron Large Signal
+WS 13.4 Klystron Efficiency
+WS 13.5 Klystron Spent-​Beam Characteristics
+WS 13.6 Klystron Design
+WS 14.1 Helix TWT Small Signal
+WS 14.2 Helix TWT Large Signal
+WS 14.3 Helix TWT Design
+WS 15.1 Magnetron Anode Worksheet 4J50
+WS 15.2 Rising Sun Anode Worksheet
+WS 15.3 4J50 Magnetron
+WS 15.4 Magnetron Design Sheet
+WS 16.1 SFD-​262 Model
+WS 17.1 Gyrotron Model
+WS 18.1 Two Surface Multipactor Model
+WS 18.2 Crossed Field Multipactor Model
+WS 19.1 Coil Field
+WS 19.2 Permanent Magnet Design
+WS 19.3 PPM Stack Design
+WS 20.1 Power Converters
+WS 20.2 Pulse Shape

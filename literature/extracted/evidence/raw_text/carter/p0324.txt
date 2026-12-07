@@ -1,0 +1,167 @@
+Crossed-Field Electron Flow in Planar Geometry
+289
+289
+8.2.1	
+Electron Motion without Space-​Charge
+Let us suppose that the magnetic field is in the z direction and that the electron is 
+moving in the x y
+,
+(
+) plane. Then from (8.1) the equations of motion in Cartesian 
+co-​ordinates are
+	
+d x
+dt
+e
+m
+dy
+dt B
+dy
+dt
+z
+c
+2
+2
+0
+= −
+= −ω
+	
+(8.2)
+	
+d y
+dt
+e
+m E
+e
+m
+dx
+dt B
+dx
+dt
+E
+B
+y
+z
+c
+y
+z
+2
+2
+0
+0
+= −
++
+=
+−
+
+
+
+
+ω
+,	
+(8.3)
+where ωc
+z
+eB
+m
+=
+0 is the cyclotron frequency. It is easy to show by substitution that 
+a solution of these equations, in the absence of an electric field, is
+	
+x
+r
+t
+y
+r
+t
+c
+c
+= −
+(
+)
+=
+(
+)
+sin
+cos
+,
+ω
+ω
+	
+(8.4)
+when the initial position of the electron is x y
+r
+,
+,
+(
+) = (
+)
+0
+. Equations (8.4) are just 
+the parametric form of a circle centred on the origin. The initial vector veloc-
+ity is  
+x y
+r
+,
+,
+(
+) = −
+(
+)
+ω 0 .
+When a uniform electric field is added in the y direction equation (8.3) shows that 
+the centre of rotation, known as the guiding centre, moves with uniform velocity 
+given by
+	
+u
+E
+B
+y
+z
+0 =
+.	
+(8.5)
+By extension of (8.4) the solution of (8.2) and (8.3) is
+	
+x
+r
+t
+u t
+y
+r
+t
+c
+c
+= −
+(
+)+
+=
+(
+)
+sin
+cos
+,
+ω
+ω
+0
+	
+(8.6)
+where the initial conditions are as before, and the initial velocity components are
+	
+
+
+x
+u
+r
+y
+c
+=
+−
+=
+0
+0
+ω ,
+.
+	
+(8.7)
+Figure 8.2:  Crossed-​field electron trajectory in planar geometry.

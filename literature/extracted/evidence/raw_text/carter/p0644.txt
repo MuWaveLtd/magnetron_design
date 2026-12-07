@@ -1,0 +1,229 @@
+Simple Magnetron Models
+609
+the threshold voltage if the inequality in (15.104) is satisfied. The conduction angle 
+within which an electron can reach the anode ranges from  ′ =
+θ1
+0 to
+	
+′ =
+−
+
+
+
+
+−
+θ2
+1
+1
+1
+n
+V
+V
+V
+T
+a
+cos
+,	
+(15.105)
+and the fraction of the electrons returned to the cathode is
+	
+α
+π
+= −
+−
+
+
+
+
+−
+1
+1
+2
+1
+1
+cos
+.
+V
+V
+V
+T
+a
+	
+(15.106)
+Using the data in Table 15.2 the fractions of the current returned to the cathode 
+given by (15.106) are 0.67, 0.71, and 0.64, respectively, for the three cases. The first 
+two figures are close to those in the table so the rigid spoke model is a valid approxi-
+mation when the current is space-​charge limited.
+When a zero-order hub is assumed, the anode current, obtained from (15.19) and 
+(15.98), is
+	
+I
+n
+L V
+B
+R
+R
+R
+R
+n
+d
+a
+b
+a
+z
+b
+n
+b
+n
+a
+n
+a
+n
+c
+=
+−
+−
+
+
+
+
+′
+(
+)
+′
+−
+−
+′
+∫
+2
+1
+0
+ρ
+θ
+θ
+θ
+sin
+	
+(15.107)
+Evaluating the integral we find that
+	
+I
+n
+L V
+B
+R
+R
+R
+R
+n
+a
+b
+a
+z
+b
+n
+b
+n
+a
+n
+a
+n
+=
+−
+−
+
+
+
+
+−
+′
+(
+)
+−
+−
+ρ
+θ
+1
+2
+1
+cos
+.	
+(15.108)
+For a first-order hub, the anode current is given by (15.102), where α is given by 
+(15.106), and the Child–​Langmuir current has been calculated from (5.70) for a 
+diode with inner radius rc, outer radius rb, length La, and applied voltage Vb. The tip 
+of the spoke is assumed to reach the anode at the angle  ′ =
+′
+θ
+θ
+s
+2 2.
+15.6.3	
+Guiding Centre Orbits
+A more accurate model of the spokes is provided by the motion of the guiding cen-
+tres of the electron trajectories [60, 61, 63]. In this model the rapid cycloidal motion 
+of the electrons in the spokes, and the space-​charge field, are ignored. The papers 
+cited deal only with the case of a planar magnetron but the same approach can also 
+be used for circular geometry. It is assumed that, in the synchronous frame of refer-
+ence, the radial acceleration and the angular velocity are small so that the equations 
+of motion (15.30) and (15.31) can be rewritten using (15.33) and (15.34) as
+	
+ω
+ω
+θ
+θ
+ω
+ω
+ω
+c
+s
+r
+c
+s
+s
+d
+dt
+r d
+dt
+e
+m E
+r
+−
+−
+′
+
+
+′ = −
+−
+−
+{
+}
+2
+0
+,	
+(15.109)
+and
+	
+ω
+ω
+θ
+θ
+c
+s
+d
+dt
+dr
+dt
+e
+m E
+−
+−
+′
+
+
+=
+2
+2
+0
+,	
+(15.110)

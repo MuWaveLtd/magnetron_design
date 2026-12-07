@@ -1,0 +1,6 @@
+ref,year,magnetron,nominal_freq_GHz,single_magnetron_power,combining_ways,combining_power,combining_efficiency
+[67;68],2016,Nanjing Sanle 15 kW magnetron,2.45,12-14 kW,2,25 kW,95%
+[91],2019,Nanjing Sanle 20 kW magnetron,2.45,20 kW,4,60 kW,91.5%
+[92],2020,Panasonic 2M167B-M32,2.45,0.98 kW,2,1.8 kW,94.5%
+[93],2021,Panasonic 2M167B-M32,2.45,1 kW,2,1.2-1.58 kW,95.7%
+[11],2024,Panasonic M5802,5.8,Adjustable below 360 W,4,1.2 kW,95-97.7%

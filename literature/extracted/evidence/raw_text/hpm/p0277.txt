@@ -1,0 +1,47 @@
+274 HIGH POWER MICROWAVES
+little frequency variation with variation of rc when it operated in the π-mode. 
+explain why, in qualitative terms.
+7.12. an L-band magnetron operating at a 25 Ω impedance, driven by a 25 Ω Marx 
+bank/waterline pulsed power driver, produces 3.6 GW when the open-circuit driv-
+ing voltage of the pulsed power is 2 MV (so that the voltage across the magnetron 
+is 1 MV). What is the efficiency of the magnetron? If the open-circuit pulsed power 
+voltage is held constant at 2 MV, but a linear induction driver with a 75 Ω imped-
+ance is used, instead of the Marx bank/waterline system mentioned earlier, to 
+what level does the output power drop if the magnetron impedance remains con-
+stant at 25 Ω? assume the same efficiency.
+7.13. (1) Describe how an N-emitter transparent cathode provides magnetic prim-
+ing. (2) Derive an expression for the self-magnetic field produced by an individual 
+emitter. (3) estimate typical values for this self-magnetic field for a six-emitter 
+transparent cathode in an a6 magnetron.
+7.14. prove equation 7.23.
+7.15. (1) For a coaxial MILO with an inner conductor radius of 5.7 cm and an outer 
+conductor radius of 8.7 cm, plot the minimum insulating current, assuming the 
+parapotential flow model of equation 7.38  for voltages between 500  kV and 
+2 MV. (2) For the same MILO, plot the parapotential impedance of the line Zp over 
+the same voltage range (500 kV to 2 MV). (3) estimate the drift velocity of the 
+electrons in the line using equation 7.39.
+7.16. For a coaxial MILO with an inner conductor radius of 5.7 cm and an outer con-
+ductor radius of 8.7 cm, operating at a voltage of 700 kV, using the parapotential 
+flow model of equation 7.39, compute the drift velocity of the electrons in the 
+line. For a line operating at a π-mode frequency of 2 Ghz, estimate the spacing 
+between vanes on the anode.
+7.17. Consider the MILO of the previous problem, operating at a voltage of 700 kV. 
+assume that the inner line of the MILO is terminated in a flat cathode of circular 
+shape that faces a flat anode. If the full voltage of 700 kV is imposed across 
+that a-K gap, and if the emission of electron current from the cathode is uniform 
+across the circular face at the space-charge-limited current density, what anode–
+cathode gap spacing is required in order for the current across the gap to equal 
+the parapotential current for the line, IP?
+REFERENCES
+ 1. Gilgenbach, r.M. et al., Crossed Field Device,
+ 2. Fleming, t.p. et al., Virtual prototyping of novel cathode designs for the relativistic 
+magnetron, Comput. Sci. Eng., 9, 18, 2007 (and references therein).
+ 3. Fuks, M.I. and Schamiloglu, e., 70% efficient relativistic magnetron with axial 
+extraction of radiation through a horn antenna, IEEE Trans. Plasma Sci., 38, 1302, 
+2010.
+ 4. Leach, C., prasad, S., Fuks, M., and Schamiloglu, e., Suppression of leakage cur-
+rent in a relativistic magnetron using a novel design cathode endcap, IEEE Trans. 
+Plasma Sci., 40, 2089, 2012.
+ 5. Leach, C., prasad, S., Fuks, M., and Schamiloglu, e., Compact a6 magnetron with 
+permanent magnet, in Proceedings of the IEEE International Vacuum Electronics 
+Conference, Monterey, Ca, 2012, p. 24.

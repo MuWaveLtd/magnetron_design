@@ -1,0 +1,741 @@
+[
+{
+"id": "gauss_g1",
+"mode": "col",
+"x0": 200,
+"y0": 273,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 7040 G (top line; possibly also the 4J78 operating line - see note)",
+"magnetic_field_gauss": 7040,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g2",
+"mode": "col",
+"x0": 200,
+"y0": 301,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "thick line ending at the '4J50*' label: operating line of the 4J50 attached magnet (field not labelled; lies between the 7040 G and 6700 G lines)",
+"magnetic_field_gauss": null,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g3",
+"mode": "col",
+"x0": 200,
+"y0": 323,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 6700 G",
+"magnetic_field_gauss": 6700,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g4",
+"mode": "col",
+"x0": 200,
+"y0": 409,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 6340 G",
+"magnetic_field_gauss": 6340,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g5",
+"mode": "col",
+"x0": 200,
+"y0": 476,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 5850 G",
+"magnetic_field_gauss": 5850,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g6",
+"mode": "col",
+"x0": 200,
+"y0": 577,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 5200 G",
+"magnetic_field_gauss": 5200,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g7",
+"mode": "col",
+"x0": 200,
+"y0": 632,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "thick line ending at the '4J52*' label: operating line of the 4J52 attached magnet (~4900 G; Table 15.2 gives Bz=4900 G for the 4J52)",
+"magnetic_field_gauss": null,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g8",
+"mode": "col",
+"x0": 200,
+"y0": 705,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 4450 G",
+"magnetic_field_gauss": 4450,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "gauss_g9",
+"mode": "col",
+"x0": 200,
+"y0": 846,
+"x1": 1468,
+"meta": {
+"kind": "gauss_line",
+"description": "Gauss line labelled 3600 G",
+"magnetic_field_gauss": 3600,
+"x_range_traced": "2.3-31.9 A"
+}
+},
+{
+"id": "power_50kW",
+"x0": 295,
+"y0": 222,
+"theta": 75,
+"color": [
+0,
+160,
+0
+],
+"tol": 6,
+"max_gap": 40,
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 50kW",
+"power_kW": 50.0
+}
+},
+{
+"id": "power_100kW",
+"mode": "wp",
+"wp": [
+[
+472,
+172
+],
+[
+500,
+200
+],
+[
+552,
+300
+],
+[
+620,
+397
+],
+[
+705,
+495
+],
+[
+750,
+537
+],
+[
+900,
+645
+],
+[
+1000,
+680
+],
+[
+1100,
+707
+],
+[
+1300,
+737
+],
+[
+1468,
+740
+]
+],
+"color": [
+0,
+160,
+0
+],
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 100kW",
+"power_kW": 100.0
+}
+},
+{
+"id": "power_150kW",
+"mode": "wp",
+"wp": [
+[
+676,
+148
+],
+[
+750,
+235
+],
+[
+795,
+285
+],
+[
+865,
+360
+],
+[
+970,
+440
+],
+[
+1030,
+495
+],
+[
+1100,
+517
+],
+[
+1200,
+555
+],
+[
+1300,
+580
+],
+[
+1468,
+597
+]
+],
+"color": [
+0,
+160,
+0
+],
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 150kW",
+"power_kW": 150.0
+}
+},
+{
+"id": "power_200kW",
+"mode": "wp",
+"wp": [
+[
+860,
+125
+],
+[
+900,
+168
+],
+[
+960,
+235
+],
+[
+1100,
+345
+],
+[
+1165,
+387
+],
+[
+1250,
+425
+],
+[
+1300,
+445
+],
+[
+1400,
+462
+],
+[
+1468,
+480
+]
+],
+"color": [
+0,
+160,
+0
+],
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 200kW",
+"power_kW": 200.0
+}
+},
+{
+"id": "power_250kW",
+"mode": "wp",
+"wp": [
+[
+1030,
+105
+],
+[
+1090,
+150
+],
+[
+1140,
+190
+],
+[
+1220,
+245
+],
+[
+1300,
+290
+],
+[
+1375,
+325
+],
+[
+1468,
+361
+]
+],
+"color": [
+0,
+160,
+0
+],
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 250kW",
+"power_kW": 250.0
+}
+},
+{
+"id": "power_300kW",
+"mode": "wp",
+"wp": [
+[
+1247,
+78
+],
+[
+1300,
+107
+],
+[
+1380,
+160
+],
+[
+1468,
+194
+]
+],
+"color": [
+0,
+160,
+0
+],
+"meta": {
+"kind": "constant_RF_output_power_contour",
+"description": "contour of constant peak RF output power 300kW",
+"power_kW": 300.0
+}
+},
+{
+"id": "eff_50pct",
+"mode": "wp",
+"wp": [
+[
+305,
+235
+],
+[
+345,
+248
+],
+[
+380,
+260
+],
+[
+450,
+280
+],
+[
+500,
+292
+],
+[
+570,
+300
+],
+[
+600,
+300
+],
+[
+700,
+297
+],
+[
+800,
+287
+],
+[
+870,
+258
+],
+[
+915,
+245
+],
+[
+955,
+222
+],
+[
+1010,
+192
+],
+[
+1060,
+160
+],
+[
+1100,
+135
+],
+[
+1145,
+105
+]
+],
+"color": [
+0,
+0,
+255
+],
+"spacing": 6,
+"tol": 5,
+"maxthick": 8,
+"meta": {
+"kind": "constant_efficiency_contour",
+"description": "dashed contour of constant efficiency 50pct",
+"efficiency_percent": 50.0
+}
+},
+{
+"id": "eff_45pct",
+"mode": "wp",
+"wp": [
+[
+190,
+513
+],
+[
+310,
+520
+],
+[
+385,
+520
+],
+[
+545,
+521
+],
+[
+640,
+516
+],
+[
+750,
+505
+],
+[
+800,
+500
+],
+[
+865,
+482
+],
+[
+915,
+470
+],
+[
+975,
+452
+],
+[
+1045,
+430
+],
+[
+1110,
+407
+],
+[
+1165,
+385
+],
+[
+1235,
+357
+],
+[
+1295,
+330
+],
+[
+1365,
+302
+],
+[
+1405,
+285
+],
+[
+1465,
+260
+]
+],
+"color": [
+0,
+0,
+255
+],
+"spacing": 6,
+"tol": 5,
+"maxthick": 8,
+"meta": {
+"kind": "constant_efficiency_contour",
+"description": "dashed contour of constant efficiency 45pct",
+"efficiency_percent": 45.0
+}
+},
+{
+"id": "eff_40pct",
+"mode": "wp",
+"wp": [
+[
+190,
+665
+],
+[
+245,
+672
+],
+[
+325,
+682
+],
+[
+425,
+689
+],
+[
+480,
+690
+],
+[
+525,
+687
+],
+[
+595,
+685
+],
+[
+645,
+681
+],
+[
+750,
+672
+],
+[
+820,
+658
+],
+[
+915,
+640
+],
+[
+1010,
+621
+],
+[
+1090,
+600
+],
+[
+1190,
+568
+],
+[
+1260,
+545
+],
+[
+1340,
+517
+],
+[
+1400,
+497
+],
+[
+1468,
+478
+]
+],
+"color": [
+0,
+0,
+255
+],
+"spacing": 6,
+"tol": 5,
+"maxthick": 8,
+"meta": {
+"kind": "constant_efficiency_contour",
+"description": "dashed contour of constant efficiency 40pct",
+"efficiency_percent": 40.0
+}
+},
+{
+"id": "eff_35pct",
+"mode": "wp",
+"wp": [
+[
+175,
+867
+],
+[
+290,
+866
+],
+[
+357,
+862
+],
+[
+420,
+855
+],
+[
+485,
+850
+],
+[
+557,
+839
+],
+[
+632,
+823
+],
+[
+697,
+812
+],
+[
+765,
+794
+],
+[
+800,
+785
+],
+[
+865,
+772
+],
+[
+955,
+757
+],
+[
+1030,
+730
+],
+[
+1100,
+711
+],
+[
+1205,
+682
+],
+[
+1270,
+661
+],
+[
+1330,
+642
+],
+[
+1390,
+623
+],
+[
+1468,
+597
+]
+],
+"color": [
+0,
+0,
+255
+],
+"spacing": 6,
+"tol": 5,
+"maxthick": 8,
+"meta": {
+"kind": "constant_efficiency_contour",
+"description": "dashed contour of constant efficiency 35pct",
+"efficiency_percent": 35.0
+}
+}
+]

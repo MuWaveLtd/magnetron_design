@@ -1,0 +1,48 @@
+References
+627
+[36]	 C. R. Schumacher, ‘Frequency pushing’, in E. Okress, ed., Crossed-​Field Microwave 
+Devices, vol. 2. New York: Academic Press, pp. 401–​422, 1961.
+[37]	 H. W. Welch, ‘Prediction of traveling wave magnetron frequency characteristics: fre-
+quency pushing and voltage tuning’, Proceedings of the IRE, vol. 41, pp. 1631–​1653, 1953.
+[38]	 W. L. Pritchard, ‘Long-​line effect and pulsed magnetrons’, IRE Transactions on 
+Microwave Theory and Techniques, vol. 4, pp. 97–​110, 1956.
+[39]	 R. Yokoyama and A. Yamada, ‘Development status of magnetrons for microwave 
+ovens’, in Microwave Power Symposium, pp. 132–​135, 1996.
+[40]	 J. M. Osepchuk, ‘The cooker magnetron as a standard in crossed-​field device research’, 
+in 1st Int. Workshop on Crossed-​Field Devices, University of Michigan, USA, 
+pp. 159–177, 1995.
+[41]	 C. R. Schumacher, ‘Spectrum shape’, in E. Okress, ed., Crossed-​Field Microwave 
+Devices, vol. 2. New York: Academic Press, pp. 457–​471, 1961.
+[42]	 R. G. Carter et  al., ‘Magnetron frequency twinning’, IEEE Transactions on Plasma 
+Science, vol. 28, pp. 905–​909, June 2000.
+[43]	 ‘Preamble: Magnetrons’, Chelmsford, UK: EEV Ltd., 1974.
+[44]	 Varian, ‘Technical Manual: Installation, Operation, Maintenance, Care and Handling 
+Instructions, General:  Microwave Tubes, Magnetron Tubes, Electron Tubes’, 1 
+October 1979.
+[45]	 R. Adler, ‘A study of locking phenomena in oscillators’, Proceedings of the IRE, vol. 34, 
+pp. 351–​357, 1946.
+[46]	 H. L. Thal and R. G. Lock, ‘Locking of magnetrons by an injected RF signal’, IEEE 
+Transactions on Microwave Theory and Techniques, vol. 13, pp. 836–​846, 1965.
+[47]	 I. Tahir et al., ‘Noise performance of frequency-​ and phase-​locked CW magnetrons 
+operated as current-​controlled oscillators’, IEEE Transactions on Electron Devices, vol. 
+52, pp. 2096–​2103, September 2005.
+[48]	 I. Tahir et al., ‘Frequency and phase modulation performance of an injection-​locked 
+CW magnetron’, IEEE Transactions on Electron Devices, vol. 53, pp. 1721–​1729, 
+July 2006.
+[49]	 W. C. Brown, ‘The sophisticated properties of the microwave oven magnetron’, in IEEE 
+MTT- S International Microwave Symposium Digest, vol. 3 , pp. 871–874, 1989.
+[50]	 E. E. David, Jr., ‘Phasing by RF signals’, in E. Okress, ed., Crossed-​Field Microwave 
+Devices, vol. 2. New York: Academic Press, pp. 375–​399, 1961.
+[51]	 H. Kim and J. Choi, ‘Characterization of a 16-​vane strapped magnetron oscillator by 
+three-​dimensional particle-​in-​cell code simulations’, Current Applied Physics, vol. 6, 
+pp. 66–​70, 2006.
+[52]	 A. D. Andreev and K. J. Hendricks, ‘ICEPIC simulation of a strapped nonrelativistic 
+high-power CW UHF magnetron with a solid cathode operating in the space-charge 
+limited regime’, IEEE Transactions on Plasma Science, vol. 40, pp. 1551–​1562, 2012.
+[53]	 Y. Alfadhl et al., ‘Advanced computer modelling of magnetrons’, in 2010 International 
+Conference on the Origins and Evolution of the Cavity Magnetron (CAVMAG), 
+pp. 67–​70, 2010.
+[54]	 G. E. Dombrowski, ‘Simulation of magnetrons and crossed-​field amplifiers’, IEEE 
+Transactions on Electron Devices, vol. 35, pp. 2060–​2067, 1988.
+[55]	 G. E. Dombrowski, ‘Computer simulation study of primary and secondary anode load-
+ing in magnetrons’, IEEE Transactions on Electron Devices, vol. 38, pp. 2234–​2238, 1991.

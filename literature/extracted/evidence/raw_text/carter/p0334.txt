@@ -1,0 +1,84 @@
+The Planar Magnetron Diode
+299
+29
+From equation (8.12) we know that, for fixed h, the cut-​off voltage increases with 
+increasing magnetic field. It follows that the effect of increasing the magnetic field 
+at constant anode voltage is to reduce d. All practical crossed field devices are oper-
+ated below cut-​off with a ratio d h of the order of 0.5.
+Brillouin flow is not the only possible solution to this problem. If it is supposed 
+that the motion of the electrons is cycloidal, as in the space-​charge-​free case, then 
+alternative solutions exist. The electron flow is treated as the superposition of elec-
+tron currents having equal and opposite y components J+ and J− [4]. This is known 
+as two-​stream flow. Since the space-​charge density is independent of the direction 
+of motion of the electrons, each current component must be half the current in a 
+conducting diode. Thus (8.28) becomes
+	
+
+
+
+
+y d
+dy y dy
+dy
+y
+eJ
+m
+c
+
+
+
++
+= −
++
+ω
+ε
+2
+0
+0
+2
+,	
+(8.50)
+where J+ is y component of the outward flow of current. The solution to the prob-
+lem can then be derived directly from that in the previous section by replacing Jy by 
+2J+ in (8.34) to give
+	
+y
+eJ
+m
+t
+A
+t
+c
+c
+c
+=
+(
+) −
+(
+)+
+(
+)
++
+2
+1
+0
+0
+2
+ε
+ω
+ω
+ω
+cos
+sin
+,	
+(8.51)
+where we have, again, assumed that the electron starts from rest on the cathode 
+surface. This type of solution was first discussed by Slater [4] who assumed space-​
+charge limited emission from the cathode. Then the normal component of the elec-
+tric field is zero at the cathode surface and A = 0. The normalised (Slater) electron 
+orbits can then be obtained from (8.47) with the substitution of 2J+ for Jy as shown 
+in Figure 8.8. The points of inflexion of the curve are branching points at which 
+the trajectory may continue to move upwards, or follow a downwards path, which 
+is the mirror image of the initial upward path. There is an infinity of such possi-
+ble Slater orbits corresponding to transit angles from the cathode to the anode of 
+Figure 8.8:  Two-​stream electron orbit in a cut-​off planar magnetron diode.

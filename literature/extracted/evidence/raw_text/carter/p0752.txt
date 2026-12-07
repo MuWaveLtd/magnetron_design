@@ -1,0 +1,85 @@
+Voltage Breakdown
+717
+result is sometimes used in high voltage systems by pressurising them to reduce the 
+risk of voltage breakdown. High power waveguide systems may also be pressurised 
+for the same reason. The breakdown voltage can also be increased by using a gas 
+such as SF6 which readily attaches electrons to form negative ions, so reducing the 
+build-​up of the discharge. This gas is inert and non-​toxic but it breaks down into 
+components which are corrosive and highly toxic when subjected to sparking. It is 
+also expensive and it has been found that results which are nearly as good can be 
+obtained by adding a small fraction of SF6 to N2 [79]. Moreover, it is a greenhouse 
+gas that is extremely long-​lived in the atmosphere and its use is therefore subject to 
+restrictions. It should be noted that the breakdown voltage decreases as the pressure 
+is reduced, and this is important in the design of systems for use at high altitudes. 
+For further information on voltage breakdown in gases see [78, 83, 84].
+To develop an expression for the Paschen curve we consider a pair of plane par-
+allel electrodes with separation d, and potential difference V between them, sur-
+rounded by a uniform gas at pressure P. Let us suppose that electrons are liberated 
+from the surface of the negative electrode (cathode) at a steady rate n0 per second. 
+The actual cause of emission (themionic emission, photo-​electric emission etc.) is 
+not important to the argument. These electrons are accelerated towards the anode 
+and collide with the gas molecules. Some of these collisions will result in positive 
+ionisation of the molecules so that the number of electrons moving through the gas 
+increases with distance towards the anode. If the rate of electron flow is n at a plane 
+distant x from the cathode then the number of additional electrons produced in a 
+distance dx is proportional to n so that
+	
+dn
+dx
+n
+= α ,	
+(18.33)
+where α is the fraction of electrons which make ionising collisions in unit distance. 
+Integrating (18.33) with respect to x from the cathode to the anode gives the num-
+ber of electrons per second reaching the anode as
+	
+n
+n e
+a
+d
+=
+0
+α .	
+(18.34)
+Thus the current reaching the anode is
+	
+I
+I e
+a
+d
+=
+0
+α ,	
+(18.35)
+where I0 is the initial electron current leaving the cathode. The positive ions formed 
+by the collisions drift towards the cathode under the influence of the electric field. 
+In the steady state the total current must be the same at the cathode and the anode. 
+Thus the number of positive ions striking the cathode per second must be n
+e d
+0
+1
+α −
+(
+). 
+The impact of the ions on the cathode may liberate secondary electrons, which are 
+added to the initial electron current. Thus, the total electron current leaving the 
+cathode is
+	
+I
+I
+I
+e
+c
+c
+d
+=
++
+−
+(
+)
+0
+1
+γ
+α
+,	
+(18.36)

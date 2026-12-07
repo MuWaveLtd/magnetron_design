@@ -1,0 +1,129 @@
+Magnetron Properties
+599
+admittance is GE so that the external loading conductance is GE when the transmis-
+sion line is matched. When the line is terminated by a mismatch, the external admit-
+tance loading the resonator may be written
+	
+Y
+S
+j
+jS
+G
+E
+E
+=
++
++
+tan
+tan
+,
+θ
+θ
+1
+	
+(15.90)
+where S is the VSWR on the line and θ its electrical length. It is usual to specify 
+the effect of a mismatched load for S = 1 5. , and it is then found that the imaginary 
+part of (15.90) is maximum when θ = ±0 588
+.
+ and Y
+j G
+E
+E
+=
+±
+(
+)
+1 083
+0 417
+.
+.
+. When 
+the external load is connected to the resonator the imaginary part of Y
+Y
+U
+E
++
+ is zero 
+at resonance so that
+	
+Q G
+G
+U
+U
+E
+ω
+ω
+ω
+ω
+0
+0
+0 417
+0
+−
+
+
+
+±
+=
+.
+.	
+(15.91)
+Now Q G
+Q G
+U
+U
+E
+E
+=
+ so that (15.91) may be written
+	
+2
+0 417
+0
+∆ω
+ω
+= ± .
+,
+QE
+	
+(15.92)
+where ω
+ω
+ω
+=
++
+0
+∆. The frequency pulling figure fp
+(
+) is defined as the change in the 
+frequency when a load for which S = 1 5. is varied through all possible phases. Thus
+	
+f
+f
+Q
+p
+E
+= 0 417
+0
+.
+.	
+(15.93)
+This derivation assumes that there is only one possible frequency at which the sum 
+of the imaginary parts of the admittances is zero. When the transmission line con-
+necting the load to the magnetron is long, as may be the case when an antenna is 
+connected directly to the tube, multiple solutions are possible. The frequency of 
+oscillation may then be unstable or show hysteresis effects. These long line effects 
+can be avoided by careful design, or by placing an isolator between the magnetron 
+and the transmission line [38].
+15.4.4	
+Spectrum
+The frequency spectrum of a magnetron normally includes some output at har-
+monics of the fundamental frequency. Since the electronic charge does not vary 
+sinusoidally with angle, but is concentrated in the spokes, the RF current flowing 
+to the anode has a high harmonic content. The extent to which this is reflected in 
+the output from the tube depends upon the coincidence between any higher-order 
+modes of the anode with the harmonics of the signal frequency, and also on how 
+well such modes are coupled to the output waveguide. Since these frequencies are 
+tuned by changes in the output match it may be expected that those changes will 
+also affect the harmonic output. It is possible to suppress harmonic emissions by 

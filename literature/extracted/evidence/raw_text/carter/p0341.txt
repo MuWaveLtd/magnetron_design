@@ -1,0 +1,133 @@
+Electron Flow in Crossed Fields
+306
+306
+	
+d
+dR RE
+J
+u
+r
+L
+(
+) =
++
+2
+0ε ω
+,	
+(8.79)
+where u
+dR d
+=
+τ, or
+	
+d
+d
+RE
+J
+r
+L
+τ
+ε ω
+(
+) =
++
+2
+0
+.	
+(8.80)
+Then, integrating (8.79) along a trajectory
+	
+RE
+E
+J
+d
+r
+c
+L
+R
+R
+−
+=
++
+=
+∫
+2
+0
+1
+ε ω
+τ,	
+(8.81)
+where Ec is the radial electric field on the surface of the cathode. Now, using the 
+normalised electric field defined in (8.74), equation (8.81) becomes
+	
+RE
+E
+J
+r
+c
+′ −
+′ =
+′
++ τ,	
+(8.82)
+where J+′ is the normalised cathode current density given by
+	
+J
+e m
+J
+r
+L c
++
++
+′ = −(
+)
+2
+0
+0
+3
+ε ω
+.	
+(8.83)
+Then, substituting for ′
+Er from (8.82), equation (8.73) becomes
+	
+d R
+d
+R
+R
+E
+R
+J
+R
+c
+2
+2
+3
+1
+τ
+τ
+=
+−
++
+′ +
+′
++
+.	
+(8.84)
+This equation can be solved numerically to give 
+′+
+J as a function of 
+′
+Ec and 
+R
+r r
+a
+a
+c
+=
+. It is found that, if the normalised field at the cathode ′ =
+Ec
+0, equation 
+Figure 8.12:  The relationship between the cathode current density and the electric field on 
+the surface of the cathode in a cylindrical magnetron diode 
+(copyright 1973, IEE, reproduced, with permission, from [10]).

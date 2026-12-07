@@ -1,0 +1,14 @@
+Crossed-Field Amplifiers
+630
+space-​harmonic [6]. The circular geometry means that care must be taken to avoid 
+positive feedback through RF coupling between the ends of the slow-​wave struc-
+ture, by allowing sufficient separation between them.
+The interaction in a CFA resembles that in a magnetron. The electrons retarded 
+by the RF electric field move outwards towards the slow-​wave structure, while those 
+accelerated move inwards towards the cathode. The resemblance is especially close 
+Figure 16.2:  CFA dispersion diagrams, normalised to the upper cut-​off frequency, showing 
+the electron velocity line intersecting at π 2 phase shift per cell: (a) forward wave, and 
+(b) backward wave.
+Figure 16.1:  Arrangement of: (a) emitting cathode CFA, and (b) injected beam crossed-​field 
+amplifiers 
+(copyright 1973, IEEE, reproduced, with permission, from [5]).

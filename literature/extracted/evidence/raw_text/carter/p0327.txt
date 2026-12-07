@@ -1,0 +1,94 @@
+Electron Flow in Crossed Fields
+292
+292
+potential varies with y. In the absence of space-​charge the electric field is uniform 
+and, from the results of the preceding section, we see that motion in a straight line 
+is only possible for those electrons which satisfy (8.5) and which therefore enter the 
+focusing system at a particular value of y. All other electrons must exhibit cycloidal 
+motion with guiding centre velocity u0.
+8.2.2	
+Injected Beam with Space-​Charge
+When space-​charge is taken into consideration the electric field is no longer inde-
+pendent of y. We therefore wish to find whether a sheet electron beam can exist in 
+which all quantities are independent of x [4–​5]. The x component of the electron 
+velocity is given by (8.8). If the flow is uniform, the electric and magnetic forces 
+must balance, so that
+	
+E
+xB
+y
+z
+= 
+.	
+(8.13)
+Eliminating x between (8.8) and (8.13) we obtain
+	
+E
+e
+m B y
+y
+z
+= −
+0
+2 .	
+(8.14)
+But the electric field must also satisfy the one-​dimensional form of Gauss’ Law
+	
+∂
+∂
+=
+E
+y
+y
+ρ
+ε0
+.	
+(8.15)
+Differentiating (8.14) with respect to y and combining it with (8.15) gives
+	
+−
+= 
+
+
+
+e
+m
+e
+m Bz
+ρ
+ε0
+0
+0
+2
+,	
+(8.16)
+which may be written using (7.47) as
+	
+ω
+ω
+p
+c
+2
+2
+=
+.	
+(8.17)
+This is the condition for smooth Brillouin flow in a planar crossed-​field diode [6]. 
+Note that, since the magnetic field is constant everywhere, (8.16) shows that the 
+charge density must be constant within the electron beam. The electron velocity is 
+not constant but depends upon y. The beam current density is
+	
+J
+x
+x = ρ,	
+(8.18)
+where the x component of the velocity is obtained from (8.13) and (8.14) as
+	
+x
+e
+m B y
+z
+= −
+0
+,	
+(8.19)

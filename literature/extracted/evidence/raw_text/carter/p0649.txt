@@ -1,0 +1,92 @@
+Magnetrons
+614
+15.6.5	
+Calculation of the Output Power
+The energy with which the electrons strike the anode is
+	
+V
+m
+e r
+r
+ia
+a
+=
++
+(
+)
+0
+2
+2
+2
+
+θ
+.	
+(15.126)
+Substituting for the radial and angular velocities at the tip of the spoke, from 
+(15.112) and (15.111), and multiplying by the anode current, gives the power dissi-
+pated on the anode. This calculation avoids the arbitrary assumption about the tan-
+gential velocity made by Vaughan [13]. It should be noted that the angular velocity 
+of the electrons at the tip of the spoke is normally slightly greater than ωs. It is 
+not possible to calculate the power dissipated on the cathode in the same manner. 
+Vaughan [13] proposed the empirical expression
+	
+P
+I V
+n
+c
+a
+a
+=
+(
+)
+0 04
+.
+cos
+θ 	
+(15.127)
+on the basis that this power is typically around 5% of the input power at the nor-
+mal operating point, but it may be up to 50% at very low inputs when n
+sθ
+π
+→
+2. 
+Because the power dissipated on the cathode is usually small, errors in its estima-
+tion do not result in major errors in the calculated performance. In the trajectory 
+calculations the impact energies on the anode and the cathode can be calculated 
+directly. Since the anode current is known, the RF power transferred to the anode, 
+and the electronic efficiency, can be calculated from (15.45) and (15.46) as functions 
+of the anode voltage, the RF wave voltage, and the magnetic field.
+A second expression for the RF power delivered to the anode is
+	
+P
+G
+G
+V
+a
+U
+E
+g
+=
++
+(
+)
+1
+2
+2	
+(15.128)
+where GU and GE are the conductances of the anode, and of the external load, and 
+Vg is the magnitude of the RF voltage as measured between adjacent vane tips. 
+Now Vg is related to the wave voltage by (15.20) and therefore (15.128) gives the RF 
+power delivered to the anode as a function of V1. The operating point can then be 
+determined by solving the simultaneous equations (15.45) and (15.128) for Va and 
+V1, given the values of Ia and Bz. Figure 15.37 shows the performance chart calcu-
+lated for the 4J50/​4J52 magnetron for comparison with the experimental results 
+in Figure 15.27. The rigid spoke model with a zero-order hub was used for this 
+calculation. Note that the magnetic fields represented by the Gauss lines are not 
+identical in the two figures, also that this tube differs from the Litton 4J50 modelled 
+by Vaughan [13]. Overall, the rigid spoke model produces results which are close 
+enough to those obtained from experiment for initial exploration of the properties 
+of a proposed design.
+Table 15.3 shows a comparison between the results given by these models (see 
+Worksheet 15.3). Overall the results from both models with zero-order hubs 
+agree with experiment to a similar extent. Both sets are closer than the results 

@@ -1,0 +1,106 @@
+Review of Theory
+737
+where the integral is taken over a closed surface, and
+	
+H dl
+J
+D
+⋅
+=
++ ∂
+∂
+
+
+
+⋅
+∫
+⌠
+⌡⌠
+⌡
+
+t
+dS,	
+(19.5)
+where J is the current density, and D
+E
+= ε is the electric flux density. The integral 
+on the left-​hand side of (19.5) is taken around a closed path, and the integral on the 
+right-​hand side is taken over a surface which spans the path. For steady currents 
+flowing in conductors the right-​hand side is the total current enclosed by the path 
+of integration. The equation can then be written
+	
+H dl
+⋅
+=
+∫
+∑
+=
+
+In
+n
+N
+1
+	
+(19.6)
+where N is the number of conductors and the current in the nth conductor is In. 
+This form is known as the Magnetic Circuit Law. The application of this law to the 
+analysis and design of magnets is discussed in Section 19.3.
+The differential forms of equations (19.4) and (19.5) are
+	
+∇⋅
+=
+B
+0	
+(19.7)
+and
+	
+∇×
+=
++ ∂
+∂
+H
+J
+D
+t .	
+(19.8)
+It is convenient to define a magnetic scalar potential U by analogy with the electro-
+static potential so that
+	
+H = −∇U.	
+(19.9)
+The magnetic scalar potential difference between two points is
+	
+U
+U
+2
+1
+1
+2
+−
+= −
+⋅
+∫H dl,	
+(19.10)
+where the integral is taken along any convenient path joining them. The magnetic 
+scalar potential difference only has a unique value if the path does not encircle any 
+current. In that case, substituting into (19.7) from (19.9) we obtain
+	
+∇⋅∇
+=
+µ U
+0.	
+(19.11)
+For a homogeneous material µ is constant and U satisfies Laplace’s equation
+	
+∇
+=
+2
+0
+U
+.	
+(19.12)
+Then the magnetic field can be determined from the gradient of the scalar potential.
+19.2.1	
+Ferromagnetism
+Iron, cobalt, and nickel, and alloys based on these metals, are known as ferromag-
+netic materials. They have magnetic properties which make them important for 

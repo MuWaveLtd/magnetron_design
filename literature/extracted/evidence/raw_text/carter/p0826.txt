@@ -1,0 +1,84 @@
+Index
+absolute instability, 16, 417
+aliasing, 144
+AM/​AM characteristics, 8, 11, 29
+crossed-​field amplifier, 643, 651
+travelling-​wave tube, 8, 539
+AM/​AM conversion, 29
+travelling-​wave tube, 541, 543
+AM/​PM characteristics, 8, 11, 29
+travelling-​wave tube, 540
+AM/​PM conversion 
+travelling-​wave tube, 541, 552
+Amplitron, 631
+analogue modulation, 20, 23–6
+amplitude, 24
+double sideband, 24
+double sideband suppressed  
+carrier, 24
+frequency, 26
+phase, 24
+anisotropic boron nitride, 508
+Anti-​Karp structure, 148
+Applegate diagram, 419, 456
+modified, 419, 524
+applications of vacuum tubes, 17–18
+communications systems, 508, 510
+electronic counter-​measures, 508, 633
+instrumentation, 508
+medical linear accelerators, 565
+microwave ovens, 565
+nuclear fusion, 468
+particle accelerators, 456, 468
+plasma heating, 468
+radar, 468, 510, 565, 631, 684
+satellite communications, 28, 468, 550
+tropospheric scatter, 468
+UHF television transmitters, 456, 468
+Babinet’s principle, 152
+backward-​wave 
+amplification, 416
+interaction, 415–17
+two-​wave approximation, 415
+oscillation, 16, 416
+growth rate, 416
+in higher-​order mode, 544
+start current, 416
+suppression in travelling-​wave tube, 543
+in travelling-​wave tube, 543
+oscillator, 668
+band edge oscillation 
+in coupled-​cavity travelling-​wave tubes, 544
+in crossed-​field amplifier, 641
+bandwidth 
+definition, 11
+efficiency, 23, 26
+beam filling factor, 265, 530, 533, 545, 660
+beam spreading, 266–9
+universal beam spreading curve, 267
+with angular velocity, 268
+without angular velocity, 266
+beam stiffness, 263–6
+beam-​gap interaction 
+ballistic theory, 376–85
+beam loading, 380–2, 400–2
+conductance, 381, 400, 423
+susceptance, 381, 400
+coupling factor, 378
+axial, 384, 400
+radial, 384
+electric field of gap, 383
+equivalent circuit, 402
+induced current, 377, 399
+large-​signal, 419–29
+coupling factor, 428
+induced current, 423
+induced gap voltage, 425
+maximum power transfer, 427, 429
+power transfer, 426–9
+velocity modulation, 422
+matrix representation, 402–4
+space-​charge wave amplitude, 398
+space-​charge wave theory, 397–404
+transit angle, 378
+velocity modulation, 376, 378

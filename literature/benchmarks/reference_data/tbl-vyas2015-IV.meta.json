@@ -1,0 +1,3 @@
+{"table_id": "tbl-vyas2015-IV", "source": "Vyas, Maurya, Verma, Singh, IEEE Trans. Plasma Sci. 43(10), 3615-3619 (2015), Table IV", "method": "table (transcribed from the rendered page image; values read by eye, not OCR)",
+ "status": "extracted (single reader, not independently re-checked)",
+ "caveats": ["Table I rows 1-2 of 9.4 GHz and 3.00 GHz N=8 share identical B/B0, b, v (2.26, 2.34, 3.39) - printed that way.", "Table I 9.4 GHz N=20 row lists P=100 kW with V*I = 0.12 kW (as printed; probably a peak or different operating point).", "Table IV: printed Q0 and Qext do not satisfy eq. (10) exactly with the printed VSWR(beta); eta_c column is consistent with 1-Ql/Q0 to ~0.1 %."]}

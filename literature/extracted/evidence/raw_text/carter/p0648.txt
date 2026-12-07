@@ -1,0 +1,10 @@
+Simple Magnetron Models
+613
+Figure 15.35:  Spokes computed for the 4J52 magnetron at its normal operating point with 
+the RF voltage and the threshold voltage normalised with respect to the anode voltage. The 
+rotation of the spokes is counter-​clockwise. The position of the spoke tip given by the rigid 
+spoke model is shown for comparison.
+Figure 15.36:  Detail of the trajectories of the 4J52 magnetron in one RF cycle plotted using 
+Cartesian co-​ordinates for convenience, together with the spokes predicted by the simple 
+and the guiding centre models. Note that counter-​clockwise rotation of the spokes is 
+represented by motion to the right in this figure.

@@ -1,0 +1,123 @@
+The Spherical Space-Charge Limited Diode
+209
+209
+Thus, for a given geometry and applied voltage, the current is reduced by relativistic 
+effects. It is found that U decreases when a decreases so that relativistic effects only 
+become important for more extreme values of R.
+5.6	
+The Spherical Space-​Charge Limited Diode
+The problem of space-​charge limited flow between concentric spheres when the initial 
+electron velocity is zero is discussed in [13] for the non-​relativistic case and in [8] for 
+the relativistic case. For symmetrical flow in a spherical diode Poisson’s equation is
+	
+1
+2
+2
+0
+r
+r r
+V
+r
+∂
+∂
+∂
+∂
+
+
+
+= −ρ
+ε .	
+(5.78)
+The total current I is independent of the radius so the current density is
+	
+J
+I
+r
+= 4
+2
+π
+.	
+(5.79)
+Then, from equations (5.11), (5.55) and (5.78)
+	
+1
+4
+1
+1
+1
+2
+2
+0
+2
+2
+1
+2
+r
+r r
+V
+r
+I
+cr
+V VR
+∂
+∂
+∂
+∂
+
+
+
+= −
+−
++
+(
+)
+
+
+
+
+
+
+
+
+−
+πε
+.	
+(5.80)
+Again we set R
+r rc
+=
+, where rc is the radius of the cathode, and U
+V VR
+=
+ so that 
+(5.80) can be written
+	
+d U
+dR
+R
+dU
+dR
+k
+R
+U
+U
+U
+2
+2
+2
+2
+2
+2
+1
+2
++
+⋅
+=
+⋅
++
++
+,	
+(5.81)
+Figure 5.9:  Comparisons between the relativistic and non-​relativistic solutions for a 
+cylindrical space-​charge-​limited diode when a = 1 and the anode is: (a) outside, and 
+(b) inside, the cathode.

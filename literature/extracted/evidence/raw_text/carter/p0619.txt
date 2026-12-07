@@ -1,0 +1,142 @@
+Magnetrons
+584
+been designed with respect to the π-mode the excitation of other modes usually 
+shows itself as a reduction in the output power in addition to a shift in frequency. 
+The change in the interaction may also cause damage to the cathode and arcing 
+within the tube because the impedance is mismatched to that of the power supply. 
+Various techniques for ensuring operation in the correct mode are discussed in 
+Section 15.4.5.
+The resonant frequency of the cavities in the anode in Figure 15.13(b) can be 
+estimated by assuming that the depth of each cavity is a quarter of a wavelength so 
+that λ =
+−
+(
+)
+4
+2
+1
+r
+r . It is found that this formula overestimates the frequency by about 
+20%. A more exact solution is obtained from the input admittance of a wedge-​
+shaped cavity with open ends given by
+	
+Y
+j
+L
+r
+J
+kr Y kr
+J
+kr Y
+kr
+J
+kr Y kr
+a
+a
+=
+⋅
+⋅
+(
+)
+(
+) −
+(
+)
+(
+)
+(
+)
+(
+) −
+ε
+µ
+ψ
+0
+0
+0
+1
+1
+2
+1
+2
+0
+1
+1
+1
+1
+2
+J
+kr Y kr
+1
+2
+1
+1
+(
+)
+(
+)
+
+
+
+
+
+
+,	
+(15.57)
+where k
+c
+= ω
+ is the free-​space propagation constant at frequency ω, La is the axial 
+length of the anode and ψ
+π
+= 2
+Nv [15]. The length of the anode is normally less 
+than half of the free-​space wavelength to avoid the excitation of modes having axial 
+variation of the RF field strength. The radii r1 and r2 are measured from the point of 
+intersection of the projections of the vanes (see Figure 15.13(b)) so that
+	
+r
+r
+t
+a
+1 =
+−ψ ,	
+(15.58)
+where ψ
+π
+= 2
+Nv. At resonance, k
+k
+c
+=
+=
+0
+0
+ω
+, Y = 0 and (15.57) reduces to
+	
+J
+k r Y k r
+J
+k r Y
+k r
+0
+0 1
+1
+0 2
+1
+0 2
+0
+0 1
+0
+(
+)
+(
+) −
+(
+)
+(
+) = .	
+(15.59)
+Figure 15.16:  Alternative orientations of the maxima of the radial electric field for the n = 4 
+mode of a 12-​resonator anode.

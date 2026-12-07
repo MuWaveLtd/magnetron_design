@@ -1,0 +1,64 @@
+Slow-Wave Structures
+152
+152
+4.2.3	
+Inter-digital Line
+The boundary conditions for the inter-digital line shown in Figure 4.9(d) are [24]
+	
+V l
+V
+l
+I
+l
+I
+l
+1
+2
+1
+2
+2
+2
+0
+2
+2
+0
+(
+) =
+−
+(
+) =
+−
+(
+) =
+(
+) =
+
+
+
+.
+	
+(4.64)
+The period of the inter-digital line is 2p like that of the meander line. The disper-
+sion equation is the same as that for a meander line if the widths of the strips 
+and the gaps are interchanged. This is because the two structures are duals of one 
+another so that the electric field lines in one case correspond to the magnetic field 
+lines in the other and vice-​versa. This is an application of Babinet’s principle [6]. 
+The interdigital line does not require dielectric support [25, 26].
+4.3	
+Helix Slow-​Wave Structures
+The planar structures discussed in the previous section are useful for interaction 
+with sheet beams, and in crossed-​field devices, but their arrangement is not ideal for 
+interaction with the cylindrical beams used in most linear-​beam tubes. Also, because 
+they are periodic structures, they are dispersive and have limited bandwidth. These 
+problems are avoided in the helix slow-​wave structure shown in Figure 4.13. In this 
+structure a helical conducting tape is held within a metal shield by three dielectric 
+support rods. The support rods also provide a path for heat to flow from the helix 
+to the shield. This structure can be regarded as a coaxial line with a helical inner 
+conductor. Thus the series inductance is increased and the phase velocity decreased 
+as discussed in Section 4.1.1. The dielectric loading is kept as small as possible, 
+consistent with adequate thermal conduction, to avoid increasing the shunt cap-
+acitance and thereby reducing the characteristic impedance. The support rods are 
+usually made of materials such as anisotropic boron nitride and CVD diamond 
+[27]. Beryllia, which has high thermal conductivity, is toxic and its use is now gener-
+ally avoided. The helix is made of tungsten or molybdenum to ensure dimensional 
+Figure 4.13:  Arrangement of a helix slow-​wave structure.

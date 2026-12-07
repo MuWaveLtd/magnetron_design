@@ -1,0 +1,21 @@
+Emission and Breakdown Phenomena
+702
+by a universal curve having the shape shown in Figure 18.7 for θi = 0. This curve 
+is defined by the maximum value of the secondary emission coefficient δm
+(
+) and 
+the primary electron energy at which it occurs E pm
+(
+). The value of E pm usually 
+lies between 200 and 1000 V [23, 24]. When the angle of incidence of the primary 
+electrons is not zero it is found that the coefficient of secondary electron emission 
+increases, and the peak of the curve moves to higher primary energies, as shown in 
+Figure 18.7. The effect of increasing the angle of incidence is that the primary elec-
+trons stay closer to the surface for longer so that the secondary electrons generated 
+can escape more readily.
+Figure 18.6:  Fraction of elastically-​reflected, rediffused and secondary electrons as a function 
+of primary electron energy for oxidised beryllium 
+(copyright 1994, IEEE, reproduced, with permission, from [17]).
+Figure 18.5:  Typical distributions of the energies of secondary and reflected primary 
+electrons from a gold surface for various primary electron energies 
+(copyright1996, Elsevier, reproduced, with permission, from [15]).

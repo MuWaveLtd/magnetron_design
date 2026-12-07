@@ -1,0 +1,36 @@
+Basic Principles
+567
+is always operated at an anode voltage which is less than the Hull cut-​off voltage 
+VH
+(
+) given by (8.59). Thus, no current can flow through the tube in the absence of 
+an interaction with the RF field of the anode. The properties of the space-​charge 
+hub are reviewed in Section 15.2.1.
+The anode supports a number of resonant modes which can be decomposed 
+into pairs of counter-​rotating slow electromagnetic waves. These have radial and 
+tangential components of the electric field, as discussed in Section 15.2.2. If the 
+angular velocities of the electrons are approximately synchronous with one of the 
+travelling waves on the anode a collective interaction can take place. The modes 
+are initially excited by the fluctuations in the electron cloud. There is competition 
+between different possible modes of oscillation which grow at different rates. It is 
+therefore important to ensure that the desired mode eventually dominates. Because 
+the slow-​wave structure is a closed circle the device is an oscillator. The strength of 
+the interaction grows until it is limited by non-​linear effects.
+The nature of the interaction between the electrons in the hub and the RF field 
+of the anode is illustrated in Figure 15.2. This shows the motion of the electrons in 
+a frame of reference which is moving with their steady velocity u0 which is greater 
+than the phase velocity of the RF electric field of the anode. Planar geometry has 
+been assumed for simplicity. In this frame of reference the steady electric and mag-
+netic forces are in balance. Electrons, which are on the surface of the electron cloud, 
+move under the combined influence of the RF electric field, and the static magnetic 
+field, as shown by the arrows in Figure 15.2(a). Their new positions and the new 
+shape of the electron cloud are shown in Figure 15.2(b). The charge density in 
+the electron cloud is approximately constant so that the electrons are concentrated 
+regions of retarding field. The wave on the perturbed cloud resembles a slow space-​
+charge wave on a Brillouin focused linear electron beam. Electrons which are in a 
+retarding phase of the tangential RF electric field of the anode transfer energy to it. 
+Because their tangential velocity is reduced there is an imbalance between the out-
+ward electric force and the inward magnetic force on them and they drift outwards 
+towards the anode. In so doing they move into a region where their potential energy 
+is lower so that they gain kinetic energy and are able to maintain synchronism with 
+Figure 15.2:  Motion of electrons in a magnetron.

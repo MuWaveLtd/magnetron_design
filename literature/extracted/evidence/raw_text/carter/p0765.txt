@@ -1,0 +1,48 @@
+Emission and Breakdown Phenomena
+730
+[26]	 C. Walker et al., ‘The secondary electron emission yield for 24 solid elements excited 
+by primary electrons in the range 250–​5000 eV:  a theory/​experiment comparison’, 
+Scanning, vol. 30, pp. 365–​380, 2008.
+[27]	 C. Walker et al., ‘The secondary electron emission yield for 24 solid elements excited 
+by primary electrons in the range 250–​5000 eV:  a theory/​experiment comparison’, 
+Scanning, vol. 30, pp. 365–​380, 2008.
+[28]	 K. Kanaya et  al., ‘Secondary electron emission from insulators’, Journal of Physics 
+D: Applied Physics, vol. 11, p. 2425, 1978.
+[29]	 A. Dallos et al., ‘Effects of ionized oxygen on primary and secondary emission, and total 
+current of a CFA’, IEEE Transactions on Electron Devices, vol. 34, pp. 1201–​1208, 1987.
+[30]	 J. Lorkiewicz et al., ‘Surface TiN coating of TESLA couplers at DESY as an antimulti-
+pactor remedy’, in The 10th Workshop on RF Superconductivity, 2001.
+[31]	 S. Michizono et  al., ‘Secondary electron emission of sapphire and anti-​multipactor 
+coatings at high temperature’, Applied Surface Science, vol. 235, pp. 227–​230, 2004.
+[32]	 G. Fuentes et al., ‘Spectroscopic investigations of Cr, CrN and TiCr anti-​multipactor 
+coatings grown by cathodic-​arc reactive evaporation’, Applied Surface Science, vol. 253, 
+pp. 7627–​7631, 2007.
+[33]	 M. Pivi et al., ‘Sharp reduction of the secondary electron emission yield from grooved 
+surfaces’, Journal of Applied Physics, vol. 104, p. 104904, 2008.
+[34]	 A. N. Curren and K. A. Jensen, ‘Secondary electron emission characteristics of ion-
+textured copper and high-​purity isotropic graphite surfaces’, NASA Lewis Research 
+Center, Cleveland OH, July 1984.
+[35]	 M. Ye et al., ‘Suppression of secondary electron yield by micro-​porous array structure’, 
+Journal of Applied Physics, vol. 113, p. 074904, 2013.
+[36]	 V. Nistor et al., ‘Multipactor suppression by micro-​structured gold/​silver coatings for 
+space applications’, Applied Surface Science, vol. 315, pp. 445–​453, 2014.
+[37]	 A.-​G. Xie et al., ‘Maximum secondary electron yield and parameters of secondary elec-
+tron yield of metals’, Surface Review and Letters, vol. 23, p. 1650039, 2016.
+[38]	 B. K. Agarwal, ‘Variation of secondary emission with primary electron energy’, 
+Proceedings of the Physical Society, vol. 71, p. 851, 1958.
+[39]	 J. R. M. Vaughan, ‘A new formula for secondary emission yield’, IEEE Transactions on 
+Electron Devices, vol. 36, pp. 1963–​1967, 1989.
+[40]	 G. F. Dionne, ‘Effects of secondary electron scattering on secondary emission yield 
+curves’, Journal of Applied Physics, vol. 44, pp. 5361–​5364, 1973.
+[41]	 G. F. Dionne, ‘Origin of secondary-​electron-​emission yield-​curve parameters’, Journal 
+of Applied Physics, vol. 46, pp. 3347–​3351, 1975.
+[42]	 M. Salehi and E. Flinn, ‘An experimental assessment of proposed universal yield 
+curves for secondary electron emission’, Journal of Physics D: Applied Physics, vol. 13, 
+p. 281, 1980.
+[43]	 Z. Insepov et al., ‘Comparison of candidate secondary electron emission materials’, 
+Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with 
+Materials and Atoms, vol. 268, pp. 3315–​3320, 2010.
+[44]	 R. Vaughan, ‘Secondary emission formulas’, IEEE Transactions on Electron Devices, 
+vol. 40, p. 830, 1993.
+[45]	 A. Shih and C. Hor, ‘Secondary emission properties as a function of the electron inci-
+dence angle’, IEEE Transactions on Electron Devices, vol. 40, pp. 824–​829, 1993.

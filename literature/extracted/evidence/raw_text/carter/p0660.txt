@@ -1,0 +1,90 @@
+References
+625
+References
+[1]‌	 E. Okress, Ed., Crossed-​Field Microwave Devices. New York: Academic Press, 1961.
+[2]‌	 A. S. Gilmour, Jr., Klystrons, Traveling Wave Tubes, Magnetrons, Crossed-​Field 
+Amplifiers and Gyrotrons. Norwood, MA: Artech House, 2011.
+[3]‌	 L. Sivan, Microwave Tube Transmitters. Kluwer Academic Publishers, 1994.
+[4]‌	 W. C. Brown, ‘The microwave magnetron and its derivatives’, IEEE Transactions on 
+Electron Devices, vol. 31, pp. 1595–​1605, 1984.
+[5]‌	 G. Faillon et al., ‘Microwave tubes’, in J. A. Eichmeier and M. K. Thumm, eds, Vacuum 
+Electronics: Components and Devices. Berlin: Springer-​Verlag, pp. 1–​84, 2008.
+[6]‌	 S. H. Gold and G. S. Nusinovich, ‘Review of high-​power microwave source research’, 
+Review of Scientific Instruments, vol. 68, p. 3945–3974, 1997.
+[7]‌	 J. Benford et al., High Power Microwaves. CRC Press, 2015.
+[8]‌	 J. F. Hull, ‘Inverted Magnetron’, Proceedings of the IRE, vol. 40, pp. 1038–​1041, 1952.
+[9]‌	 J. C. Slater, Microwave Electronics. New York: D. van Nostrand, 1950.
+[10]	 J. F. Skowron, ‘The continuous-​cathode (emitting-​sole) crossed-​field amplifier’, 
+Proceedings of the IEEE, vol. 61, pp. 330–​356, 1973.
+[11]	 W. A. Smith, ‘A wave treatment of the continuous cathode crossed-​field amplifier’, IRE 
+Transactions on Electron Devices, vol. 9, pp. 379–​387, 1962.
+[12]	 R. G. E. Hutter, Beam and Wave Electronics in Microwave Tubes. Princeton, NJ: D. van 
+Nostrand, 1960.
+[13]	 J. R.  M. Vaughan, ‘A model for calculation of magnetron performance’, IEEE 
+Transactions on Electron Devices, vol. 20, pp. 818–​826, 1973.
+Table 15.6:  Leading parameters and performance characteristics of a 500 kW magnetron
+Parameter
+Calculated
+Calculated [66]
+Measured [66]
+Va (kV)
+44.0
+44
+44
+Ia (A)
+15.2
+15
+16
+Bz (T)
+0.121
+0.10
+0.10
+V0 (kV)
+3.7
+3.7
+B0 (T)
+0.019
+0.0153
+V
+V
+T
+0
+11.9
+12.0
+B
+B
+z
+0
+6.4
+6.5
+Nv
+14
+14
+14
+r r
+a
+c
+1.41
+1.59
+rc (mm)
+31
+27.7
+ra (mm)
+44
+44
+La (mm)
+53
+(50)
+t (mm)
+12
+(12.1)
+Y0 (1/​Ω)
+0.47
+QU
+1000
+Prf (kW)
+510 kW
+421
+ηO
+81%
+72.5%

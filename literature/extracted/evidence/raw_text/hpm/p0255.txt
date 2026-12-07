@@ -1,0 +1,38 @@
+252 HIGH POWER MICROWAVES
+Levine et al. developed a family of high-power, mechanically tunable, ten-resonator rising-sun 
+magnetrons operating in the L- and S-bands.55 The remarkable anode structure, shown in Figure 7.20, 
+was made from a single piece of stainless steel by electron discharge machining. Without the joints 
+and cracks of a device assembled from separate pieces, and using ceramic insulators and cryopumps 
+in the vacuum system, the magnetron can be pumped down to 10−8 torr after it has been cleaned and 
+vacuum baked. Note that the vanes are arranged in five closely spaced pairs. Tuning is effected by 
+moving a sliding short in the narrow cavities with parallel walls, varying the depth of those cavities; 
+that variation in depth, which changes the frequency of the device, requires a corresponding adjust-
+ment of the magnetic field. In the figure, we can see the circular holes in the outside of the anode 
+block, through which the pins that push the tuning shorts pass. The tuning range for the L-band 
+magnetron is approximately 24% about a center frequency of 1.21 GHz, while that for the S-band 
+magnetron is 33% about a center frequency of 2.82 GHz. One of two extraction ports is seen at the 
+top of the anode block in Figure 7.20. Extraction is thus from cavities with nonparallel walls. Arter 
+and Eastwood’s simulations show that the output power remains approximately the same even when 
+additional extraction ports are added.56
+Recently researchers at NUDT proposed a tunable MILO based on simulation results.57 Tuning 
+is achieved by mechanically adjusting the radius of the MILO vanes. When the MILO is driven by 
+a 430 kV, 40.6 kA electron beam, a peak output power of 3.0 GW at 1.51 GHz, is generated with a 
+power conversion efficiency of 17.2%. The 3 dB tunable frequency range (the relative output power 
+is above half of the peak output power) is 2.25–0.825 GHz when the outer radius of the SWS vanes 
+ranges from 77 to 155 mm, and the 3 dB tuning bandwidth is 92%, which is sufficient for the aim of 
+large-scale tuning and high-power output.
+Researchers at NUDT have also demonstrated a frequency-agile MDO where tuning is 
+achieved by loading the cavity vanes with ceramic dielectrics.58 (Of course, this requires opening up 
+the MDO, inserting the dielectrics, and restoring vacuum conditions.) In experiments with 605 kV 
+voltage, 80 Ω impedance, and 0.3 T, 200 MW at 1.98 GHz was radiated from an A6 type MDO 
+when 95% Al2O3 ceramic with total thickness of 0.9 cm were used in the vanes. Compared with the 
+240 MW at 3.72 GHz obtained without the ceramic, frequency agility (discrete, not continuous) 
+from S-band to L-band was demonstrated.
+7.4.3 Repetitive High-Average-Power Magnetrons
+The original single-shot experiments with relativistic magnetrons were conducted with the aim of 
+exploring basic physics and engineering issues. In shifting to repetitive operation, one must address 
+several additional engineering and physics issues. On the engineering end, one must provide ade-
+quate prime power and the requisite magnetic field on either a continuous or pulsed basis. Further, 
+FIGURE 7.20
+photograph of an anode structure for the mechanically tunable rising-sun magnetron. (Courtesy of 
+L-3 Communications pulse Sciences, formerly physics International, San Leandro, Ca.)

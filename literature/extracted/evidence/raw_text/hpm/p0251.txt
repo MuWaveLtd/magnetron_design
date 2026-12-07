@@ -1,0 +1,63 @@
+248 HIGH POWER MICROWAVES
+motion of this plasma causes gap closure at velocities typically greater than 1 cm/μs, limiting pulse 
+lengths to something in the order of 100 ns in the absence of special measures. In conventional 
+magnetrons, on the other hand, pulse lengths are typically limited by anode heating. Consistent with 
+the higher operating voltages and currents, relativistic magnetrons operate around 1 GW, about 
+100 times higher than conventional magnetrons, although at comparable efficiencies when using 
+novel cathode topologies.
+In the previous section, we discussed the theoretical design considerations in choosing, for 
+example, the dimensions of the cathode and anode structure, and the operating voltage and magnetic 
+field. Here, we discuss the operational considerations for several situations: single fixed- frequency 
+magnetrons, tunable magnetrons, and repetitively operated magnetrons.
+7.4.1 Fixed-Frequency Magnetrons
+The cross section of a typical relativistic magnetron is shown in Figure 7.16.38 The magnet coils, 
+along with the high-voltage electrical feed from the bottom of the figure, dominate the volume and 
+mass of the magnetron itself. Experimental magnetrons have employed pulsed field coils, but water-
+cooled or superconducting magnets are needed in repetitively fired magnetrons operating at high 
+average powers. Operation with permanent magnets has been proposed,5 although experimental 
+data is yet to be published.
+Operationally, the cathode must be built to promote the process of explosive emission, with the 
+rapid and uniform production of the surface plasma that provides the high current densities—in the 
+order of kA/cm2—required for space-charge-limited current flow in the radial direction. In addi-
+tion, the cathode must be designed to maximize the ratio of radial to axial current flow, because 
+axial electron flow does not contribute to microwave generation. A number of cathode materials 
+TABLE 7.5  typical Operating parameters for Conventional and relativistic 
+Magnetrons
+Parameter
+Conventional Magnetrons
+Relativistic Magnetrons
+Voltage
+100 kV
+500 kV
+Current
+~100 a
+5–10 ka
+Cathode process
+thermionic and secondary emission
+explosive emission
+pulse duration
+~1 μs
+~100 ns
+rise time
+200 kV/μs
+~100 kV/ns
+power
+10 MW
+~1 GW
+efficiency
+>50%
+~>50%
+Endloss
+current collector
+Magnetron
+vanes
+Endcap
+Waveguide
+Waveguide
+Cathode
+Magnet
+coils
+FIGURE 7.16
+Cross section of a typical relativistic magnetron. the power feed is at the bottom of the picture. 
+the cylindrical axis of the magnetron runs along the cathode stalk, and the magnet coils encircle 
+the axis. (From Lopez, M.r. et al., IEEE Trans. Plasma Sci., 30, 947, 2002. With permission.)

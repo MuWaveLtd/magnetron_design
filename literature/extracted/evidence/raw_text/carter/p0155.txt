@@ -1,0 +1,43 @@
+Resonators
+120
+120
+difference between the fields for the different profiles but smaller radial variation. 
+Overall, setting g a = 1 gives a good compromise between field uniformity in the 
+radial direction and insensitivity to the field profile in the gap.
+3.5.4	
+Practical Re-​entrant Cavities
+In the cavities used in practical tubes it is common for all, or part, of the outside 
+of the drift tube to be conical, and for the tips of the drift tubes to be rounded to 
+reduce the peak electric field on the surface. The gap length is often approximately 
+equal to the inner radius of the drift tube but the actual dimensions are chosen to 
+achieve a compromise between:
+•	 the electrical properties of the cavity;
+•	 the axial space available;
+•	 avoiding voltage breakdown in the gap and multipactor discharges;
+•	 thermal conduction and mechanical strength of the cavity.
+The multipactor discharge is discussed in Section 18.8. The risk of gap breakdown 
+may be further reduced by changes to the shape of the drift tube noses and by the 
+application of coatings having low secondary electron emission coefficients [24].
+If it is necessary to be able to change the frequency of a cavity this can be done 
+by adding a tuner. This typically takes the form of a metal plate parallel to the 
+drift tube whose position can be changed so that the capacitance between it and 
+the drift tubes can be varied as shown in Figure 3.18(a) [25]. In some UHF kly­
+strons and inductive output tubes the drift tube is surrounded by a ceramic cylinder, 
+which forms the vacuum envelope of the tube as shown in Figure 3.18(b). The outer 
+part of the cavity is then formed in two halves, which are bolted around the tube. 
+Because the outer part of the cavity is at atmospheric pressure it is possible to make 
+parts of the cavity wall moveable with spring fingers to maintain good electrical 
+contact. This type of cavity is called an external cavity.
+3.6	
+External Coupling to Cavities
+The external connections to cavity resonators used in tubes can be made using 
+either coaxial lines or metallic waveguides. The strength of the coupling is adjusted 
+to achieve the desired external Q.
+A coaxial line may be terminated in either an electric, or a magnetic, antenna. 
+An electric antenna is made by removing a short section of the outer conductor 
+and the insulation so that the exposed central conductor couples to the electric 
+field in the cavity. A magnetic antenna is made in a similar manner by forming 
+the exposed central conductor into a loop which may be connected to the outer 
+conductor (see Figure 3.19(a) and (b)). The loop is inductively coupled to the com-
+ponent of the magnetic field in the cavity that is normal to the plane of the loop. 
+Both of these techniques are used to make probes for experimental measurements 

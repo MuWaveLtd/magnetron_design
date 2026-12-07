@@ -1,0 +1,13 @@
+External Coupling to Cavities
+121
+121
+on cavity resonators. The strength of the coupling between the antenna and the 
+mode is affected by
+•	 the size of the antenna;
+•	 the depth of insertion of the antenna into the cavity;
+•	 the angle between the plane of the loop of a magnetic antenna, and the direction 
+of the local magnetic field.
+Figure 3.18:  The arrangement of cavity tuners in: (a) internal cavities and (b) external 
+cavities.
+Figure 3.19:  Loop-​coupled cavity: (a) arrangement with a closed loop, (b) arrangement with 
+an open loop, and (c) equivalent circuit.

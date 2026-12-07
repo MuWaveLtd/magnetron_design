@@ -1,0 +1,157 @@
+Voltage Breakdown
+719
+The fraction of electrons per unit length which cause ionisation α
+( ) is then the 
+product of the fraction which make collisions in unit length 1 λ
+(
+) and the fraction 
+which have sufficient energy to cause ionisation from (18.42). Hence
+	
+α
+λ
+λ
+=
+−
+
+
+
+
+1 exp
+.
+V
+E
+i
+x
+	
+(18.43)
+Now the mean free path is inversely proportional to the density of the gas and, 
+therefore, inversely proportional to the pressure. Thus we can write (18.43) as
+	
+α =
+−
+
+
+
+
+AP
+BP
+Ex
+exp
+	
+(18.44)
+where P is the gas pressure and A and B
+AVi
+=
+ are constants for the gas. This equa-
+tion gives results which agree with measurements for values of E
+P
+x
+ from 450 to 
+7500 V kPa−1 cm−1 [82].
+The condition for electric breakdown is found by setting the denominator in 
+(18.37) to zero so that
+	
+α
+γ
+d =
++
+
+
+
+
+ln
+.
+1
+1
+	
+(18.45)
+We note that this condition does not depend upon the initial current I0. Also, from 
+(18.44),
+	
+E
+BP
+AP
+x =
+(
+)
+ln
+.
+α 	
+(18.46)
+Setting E
+V
+d
+x
+b
+=
+, where Vb is the breakdown voltage, and substituting for α from 
+(18.45) we find that the breakdown voltage is given by
+	
+V
+BPd
+APd
+b =
++
+(
+)
+
+
+ln
+ln
+.
+1 1 γ
+	
+(18.47)
+In this equation the constants A and B depend only on the properties of the gas 
+while γ depends also on the properties of the cathode surface. We note that, if all 
+these are constant, then the breakdown voltage depends only on the product Pd, in 
+conformance with Paschen’s Law. The graph of Vb against Pd has a minimum when
+	
+Pd
+e
+A
+min
+ln
+=
++
+(
+)
+1 1 γ 	
+(18.48)
+and
+	
+V
+eB
+A
+min
+ln
+.
+=
++
+(
+)
+1 1 γ 	
+(18.49)
+Then (18.47) can be expressed in normalised form as
+	
+V
+V
+Pd
+Pd
+Pd
+Pd
+b
+min
+min
+min
+ln
+.
+=
+(
+)
+(
+)
+
++1
+	
+(18.50)

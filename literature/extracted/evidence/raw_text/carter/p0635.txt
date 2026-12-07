@@ -1,0 +1,46 @@
+Magnetrons
+600
+including a filter in the output waveguide either inside, or outside, the tube [39]. 
+However, since the filter reflects the harmonic signals back into the anode, there 
+may be unexpected changes in the output at the fundamental frequency.
+The spectrum of a pulsed magnetron is normally determined by the Fourier 
+Transform of the RF pulse. It is found, however, that the spectrum can be much 
+broader if the magnetron is operated at a low anode current where there is strong 
+frequency pushing. This effect can be explained by the variation in the frequency of 
+oscillation during the pulse. The spectrum of continuous wave cooker magnetrons 
+is found to vary with the operating current. A study of magnetrons, operating at 
+2.45 GHz, for use in domestic microwave ovens showed three distinct regimes [40]. 
+At low currents (~20% of normal operating current) broadband random noise was 
+observed with a bandwidth of up to 600 MHz. The noise showed distinct peaks 
+corresponding to modulation at a frequency in the range 150 to 300 MHz, which 
+increased with anode current. This low frequency noise can be conducted, and radi-
+ated, by the high-​voltage cathode leads and its harmonics can cause interference 
+with UHF TV reception. At an anode current around 50% of the normal operating 
+current the noise could take the form of discrete sidebands at frequencies about 
+300 MHz above and below the fundamental, with power about 30 dB below it. This 
+condition, involving spurious oscillation, was associated with Gauss line discon-
+tinuities where a discontinuity in the characteristic curve corresponds to an abrupt 
+change in the spectrum. Finally, at high currents, the spectrum showed no noise 
+above the noise floor of the spectrum analyser. All cooker magnetrons show low-​
+current, high-​noise, and high-​current, low-​noise, regions with a discontinuous tran-
+sition between them. Where spurious oscillation is associated with the transition it 
+is strongly affected by the external VHF impedance between the cathode and the 
+anode. In particular, it is possible to lock the frequency to a VHF resonant circuit 
+in the cathode leads. The spectrum of a magnetron tends to deteriorate with age 
+showing increasing levels of broadband noise. This change is presumably correlated 
+with decreasing thermionic emission from the cathode and consequent changes in 
+the relative proportions of thermionic and secondary emission.
+Some pulsed magnetrons exhibit a phenomenon known as twinning in which the 
+spectrum shows two distinct peaks, and two different levels of RF output power 
+and anode current, as shown in Figure 15.30 [41, 42]. This phenomenon is clearly 
+distinguishable from moding (see Section 15.4) because the frequency difference 
+between the two modes is much smaller (typically only a few MHz). It is still not 
+completely understood, but appears to be related to changes in the space-​charge 
+cloud that alter the electronic loading of the anode. The changes probably arise 
+from changes in the proportions of thermionic and secondary electrons emitted by 
+the cathode. A detailed study of twinning in pulsed magnetrons showed that the 
+two states do not coexist, but that the tube may switch from one to the other during 
+the pulse. On occasion multiple transitions were observed [42]. It was found that 
+the conditions under which a tube twinned could be altered by changes in the out-
+put match, the magnetic field, the heater power, and the cathode coating. However, 
+none of these would completely eliminate the problem from tubes which showed 

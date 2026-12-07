@@ -1,0 +1,99 @@
+Introduction
+139
+139
+This structure, which is a useful model for the helix slow-​wave structure, is dis-
+cussed in detail in Section 4.3.1.
+4.1.2	
+Periodic Slow-​Wave Structures
+The previous section has shown that uniform slow-​wave structures are of limited 
+use. All the types of slow-​wave structure which are used in microwave tubes are 
+periodic and the interaction space is bounded by sections of metal separated by 
+gaps as shown in Figure 4.3. The gaps have length g, the period of the structure is 
+p, and the electric fields in the gaps are determined by the wave propagating in the 
+structure to which they are coupled. The details of practical slow-​wave structures 
+are discussed in later sections. Here we restrict our attention to the general prop-
+erties of structures of this kind. Thus no assumptions are made about the region 
+outside the conducting rings other than that it is capable of supporting a travelling 
+electromagnetic wave with a propagation constant β0 at frequency ω.
+Any periodic structure can be represented at a single frequency by a uniform trans-
+mission line, having propagation constant β0 and characteristic impedance Zc, which 
+is tapped at regular intervals p as shown in Figure 4.4(a). A general external connec-
+tion to the line can be represented by an ideal transformer whose ratio is 1: N together 
+with a lumped susceptance Z3 which represents the storage of electromagnetic energy 
+in the junction [10]. Figure 4.4(b) shows a single junction in this structure in which 
+the signs of the voltages and currents on the transmission line are chosen so that the 
+cells can be cascaded. It is convenient to represent this by the hybrid transfer matrix
+	
+V
+I
+V
+Y
+N
+N
+V
+I
+I
+G
+V
+I
+2
+2
+3
+3
+1
+1
+3
+1
+1
+1
+0
+0
+1
+0
+0
+
+
+
+
+
+
+
+= −
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+= [ ]
+I3
+
+
+
+
+
+
+
+,	
+(4.18)
+where Y
+Z
+3
+3
+1
+=
+. In this representation the circuit is driven by the voltage and cur-
+rent at port 1 and the current induced by the electron beam at port 3. The outputs 
+are the voltage and current at port 2 and the voltage acting on the beam at port 3.
+Figure 4.3:  Arrangement of a periodic slow-​wave structure.

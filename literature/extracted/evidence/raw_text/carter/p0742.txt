@@ -1,0 +1,67 @@
+X-ray Emission
+707
+where h is Planck’s constant. The fraction of the power carried by the electrons that 
+is converted into X-​rays is given approximately by
+	
+F
+ZVa
+=
+×
+−
+7
+10 4
+,	
+(18.26)
+where Z is the atomic number of the target and Va is the accelerating voltage. The 
+remainder of the power is dissipated as heat. Thus the X-​ray intensity increases 
+with increasing electron energy, and with increasing current striking the surface.
+When X-​rays with energies less than 1 MeV pass through materials they experi-
+ence coherent, and incoherent, scattering and photo-​electric absorption. Additional 
+loss mechanisms apply at higher energies. The intensity of the radiation I( ) as a 
+function of depth into the material is given by
+	
+I
+I
+x
+=
+−
+(
+)
+0 exp
+,
+µ
+	
+(18.27)
+where I0 is the initial intensity, x is the thickness of the material, and µ is the attenu-
+ation coefficient. Equation (18.27) applies to the attenuation of monochromatic 
+X-​rays incident normally on a plane sheet of material. The attenuation coefficient 
+increases rapidly with atomic number. It decreases with increasing photon energy, 
+as shown in Figure 18.10, which is based on data from [49]. The absorption edges, at 
+which the value of µ is discontinuous, correspond to the lines in the spectra of the 
+elements. It can be seen that, at a photon energy of 50 keV, the thickness of copper 
+required to produce a given attenuation is about four times that of lead. Similarly 
+the thickness of aluminium must be 24 times that of copper. Equation (18.27) can 
+also be written
+	
+I
+I
+x
+=
+−
+
+
+(
+)
+
+
+
+
+0 exp
+,
+µ
+ρ
+ρ
+	
+(18.28)
+Figure 18.9:  X-​ray emission spectrum for a silver target with 40 keV electrons 
+(copyright 2017, AMPTEK Inc., reproduced with permission, from [48]).

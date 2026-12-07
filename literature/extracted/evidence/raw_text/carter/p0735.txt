@@ -1,0 +1,69 @@
+Emission and Breakdown Phenomena
+700
+Thus, for a given material, the maximum wavelength of light for which photo-​
+electric emission is possible is determined by the work function [2, 10]. The energies 
+of photons in the visible region of the spectrum are in the range 1.6 to 3.3 eV. The 
+work functions of metals are mostly greater than 4 eV so it is necessary to irradiate 
+them with ultra-​violet light to obtain photo-​electric emission. The optical power 
+incident on the surface is
+	
+P
+n hc
+opt
+p
+=
+λ
+,	
+(18.15)
+where np is the number of photons per second. The ratio of the number of electrons 
+emitted to the number of incident photons is known as the quantum efficiency ηq
+(
+) 
+of the surface. The electron current is then
+	
+I
+n
+e
+P
+e
+hc
+p
+q
+opt
+q
+=
+=
+
+
+
+
+η
+η
+λ
+.	
+(18.16)
+The quantum efficiencies of clean metal surfaces are of the order of 10–​4 to 10–​5 but 
+values as high as 0.3 have been obtained from compound surfaces.
+In order to get an electron current high enough to be useful in an electron tube it 
+is necessary to illuminate the surface with a high power laser. Since the light from 
+the laser can be in very short pulses it is possible to produce a bunched stream 
+of electrons. Photo-​cathodes are used as electron sources in particle accelerators 
+but are not yet suitable for use in microwave tubes. Unwanted photo-​electric emis-
+sion can occur in a microwave tube as a result of the bombardment of surfaces by 
+X-​rays produced within the tube (see Section 18.4). Further information on photo-​
+emission can be found in [10–​13].
+18.3	
+Secondary Electron Emission
+When electrons strike a solid surface in a vacuum they may be reflected elastically, 
+or penetrate the surface and exchange energy with the electrons in the material [1]. 
+An incident electron entering a solid material makes a series of collisions losing 
+energy of about 30 eV each time. The electrons which gain energy through colli-
+sions may make further collisions so that a cascade of secondary electrons moves 
+through the material as a result of the impact of a primary electron. One or more 
+secondary electrons may reach the surface and escape. In addition the primary elec-
+tron may re-​emerge with reduced energy. Secondary electrons can also be generated 
+by ion bombardment [14]. Secondary electron emission is possible from metals, and 
+from insulating and semi-​conducting materials. The ways in which the phenom-
+enon is important in vacuum tubes include:
+•	 the influence on the performance of a magnetron of the relative proportions of 
+primary and secondary emission from the cathode (see Chapter 15);

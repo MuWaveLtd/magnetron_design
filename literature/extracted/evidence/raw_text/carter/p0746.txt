@@ -1,0 +1,34 @@
+Thermionic Cathodes
+711
+The way in which the saturated current available from a dispenser cathode 
+changes with life can be modelled by supposing that it depends upon the relative 
+proportions of the surface in which the emission is limited by space-​charge, and 
+by temperature (see (5.9)). Where there is space-​charge limited emission, a low 
+work function is maintained by a thin layer of the active material on the surface 
+of the matrix. In an impregnated cathode this layer can be thought of as a balance 
+between the rate of evolution of active material from the matrix and the rate of 
+evaporation. It has been shown that this model gives a good fit to experimental 
+data [60]. The balance is strongly affected by the geometry of the diode in which 
+the measurements are made. Lifetime measurements made using a closely spaced 
+parallel diode are not representative of the lifetime achieved when the same cathode 
+is incorporated in an electron gun. This is because evaporated barium is refluxed 
+to the cathode in a closely spaced parallel diode so that the active layer is main-
+tained [61]. In an M-​type cathode the diffusion of tungsten, from the matrix, into 
+the surface layer changes the properties of the layer over time. With this addition, 
+the model is a good fit to experimental data. An interesting feature of the model is 
+that it predicts that at temperatures exceeding 1400 °K the saturated current falls 
+with increasing temperature. This is because the rate of evaporation exceeds that at 
+which the surface layer can be replenished from the matrix. The shape of the curve 
+showing the transition between space-​charge limited and temperature limited emis-
+sion depends upon the parameter α in (5.9). This parameter, which is related to the 
+uniformity of the emitting surface, decreases with time so that knee of the curve in 
+Figure 5.2 becomes more rounded. The rate at which α decreases is increased as the 
+temperature of the cathode is raised [61].
+Dispenser cathodes can deliver DC current densities up to 4 A cm−2 at around 
+1300 °K with lifetimes of over 100,000 hours. The addition of Sc2O3 to the barium 
+mixture in a dispenser cathode has been found to decrease the work function and 
+increase the current density (the scandate cathode). Although these cathodes have 
+delivered current densities of 60 A cm−2 at around 1250 °K it has been found that 
+they are sensitive to ion bombardment, from which they do not readily recover [52]. 
+Figure 18.11:  Arrangements of dispenser cathodes: (a) impregnated cathode, (b) reservoir 
+cathode, and (c) impregnated cathode with a thin surface film.

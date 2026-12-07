@@ -1,0 +1,43 @@
+Re-entrant Cavities
+115
+15
+we see that, as the height of the cavity increases, R Q
+c
+U increases initially as the 
+capacitance is reduced, and the inductance increased, to maintain the correct fre-
+quency. However, when the normalised height of the cavity is greater than 5, R Q
+c
+U 
+decreases because the side wall is close enough to the drift tube to increase the 
+capacitance. This is not desirable because the increased radial component of the 
+electric field reduces the axial component available for interaction with electrons 
+passing through the cavity. The unloaded Q and the shunt resistance of the cavity 
+show similar behaviour with an initial increase followed by a decrease. Figure 3.16 
+shows the electric field distribution in one quarter of a transverse plane of a cavity 
+for which h
+g
+= 4 .
+Table 3.5 shows the comparison between the properties of a pill-​box cavity with, 
+and without, a beam hole, and a re-​entrant cavity whose height is four times the 
+interaction gap. These results need to be interpreted with a little caution. In the first 
+place they only illustrate the behaviour of cavities having the dimensions chosen. 
+Results similar to these but with differences in detail may be expected for cavities 
+designed for other electron velocities and other frequencies. Secondly, no account 
+has been taken of the effects of surface roughness which will reduce both QU and 
+Rc in practice.
+3.5.2	
+Fujisawa’s Model of Re-​entrant Cavities
+The design of klystrons and inductive output tubes requires the design of cavity 
+resonators which have a given frequency, interaction gap length, and drift tube 
+radius. As can be seen from Figure 3.15 the height, or the radius of the cavity, may 
+be chosen freely. The remaining parameter is then fixed by the resonant frequency. 
+The method of moments model described in the preceding section provides a quick 
+way of calculating the properties of a cavity. However, for parametric studies it 
+may be faster to use an approximate equivalent circuit model [22]. In this method 
+a doubly re-​entrant cavity without a beam hole is modelled by the circuit shown in 
+Figure 3.15:  Variation in the theoretical properties of a re-​entrant cavity resonator with h g 
+normalised to those of a pill-​box cavity  h
+g
+=
+(
+).

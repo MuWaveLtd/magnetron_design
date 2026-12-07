@@ -1,0 +1,26 @@
+Emission and Breakdown Phenomena
+712
+Because the thin surface layer in Figure 18.12(c) is also readily eroded by ion bom-
+bardment, cathodes have been developed in which the coating material is added to 
+the tungsten matrix. The result is a mixed-​matrix (MM) cathode [62]. Fuller infor-
+mation about all these types of cathode, including details of their manufacture, can 
+be found in the references cited.
+18.6	
+Field Emission Cathodes
+A thermionic cathode requires a heater which has a finite warm-​up time and adds 
+to the power consumption of a tube. Hence there is continuing interest in the possi-
+bility of using cold cathodes employing field emission. The most successful embodi-
+ment of this concept is the Spindt cathode shown in Figure 18.12 [13, 63, 64]. This 
+cathode comprises an array of field emitter tips, made using micro-​electronic tech-
+nology, arranged in holes in a gate electrode. The emitting tips are made from metals 
+with high melting points, such as tungsten and molybdenum, from semiconductors, 
+or from carbon nanotubes [13]. The presence of a gate electrode allows the electron 
+beam to be pulsed, and gives the potential for modulation of the beam at micro-
+wave frequencies. This has been demonstrated in experimental tubes, but the cath-
+ode lifetime is short [65–​67]. In one example a cathode with 50,000 tips delivered a 
+current of 120 mA for several days at a current density of 13 A cm 2
+−. The reliability 
+is limited by local overheating and voltage breakdown leading to short-​circuiting 
+of the structure. Research into improved reliability is continuing [68, 69]. This type 
+Figure 18.12:  The Spindt cathode 
+(copyright 1991, IEEE, reproduced, with permission, from [63]).

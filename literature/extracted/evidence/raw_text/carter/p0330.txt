@@ -1,0 +1,195 @@
+The Planar Magnetron Diode
+295
+295
+This equation has the particular integral
+	
+y
+eJ
+m
+y
+c
+= −ε
+ω
+0
+0
+2 	
+(8.30)
+and the complementary function
+	
+y
+A
+t
+B
+t
+c
+c
+=
+(
+)+
+(
+)
+sin
+cos
+,
+ω
+ω
+	
+(8.31)
+where A and B are constants. Thus the general solution of (8.29) is
+	
+y
+A
+t
+B
+t
+eJ
+m
+c
+c
+y
+c
+=
+(
+)+
+(
+) −
+sin
+cos
+.
+ω
+ω
+ε
+ω
+0
+0
+2 	
+(8.32)
+Now y = 0 for an electron which leaves the cathode when t = 0 so
+	
+B
+eJ
+m
+y
+c
+= ε
+ω
+0
+0
+2 	
+(8.33)
+and
+	
+y
+eJ
+m
+t
+A
+t
+y
+c
+c
+c
+=
+(
+) −
+(
+)+
+(
+)
+ε
+ω
+ω
+ω
+0
+0
+2
+1
+cos
+sin
+.	
+(8.34)
+For space-​charge-​limited flow the normal component of the electric field is zero at 
+the surface of the cathode so that y = 0 when t = 0. Then A = 0 and
+	
+y
+eJ
+m
+t
+y
+c
+c
+=
+(
+) −
+(
+)
+ε
+ω
+ω
+0
+0
+2
+1
+cos
+.	
+(8.35)
+Integrating (8.35) with respect to t we obtain
+	
+y
+eJ
+m
+t
+t
+y
+c
+c
+c
+=
+(
+) −
+(
+)
+ε
+ω
+ω
+ω
+0
+0
+3 sin
+,	
+(8.36)
+where y = 0 when t = 0. In the limit Bz →0 the trigonometric functions in (8.35) and 
+(8.36) can be expanded as power series to give
+	
+y
+e
+J
+m t
+y
+→
+−(
+)
+6
+0
+0
+3
+ε
+	
+(8.37)
+and
+	
+y
+e
+J
+m t
+y
+→
+−(
+)
+2
+0
+0
+2
+ε
+.	
+(8.38)

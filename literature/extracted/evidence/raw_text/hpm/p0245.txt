@@ -1,0 +1,138 @@
+242 HIGH POWER MICROWAVES
+current flow in the cathode and radial current flow from the spokes. In addition, for the case of a 
+transparent cathode (which will be introduced later), the axial current from each emitter is also 
+important.25 Current flows axially into the magnetron to support both axial current flow off the oppo-
+site end of the cathode to the wall at anode potential and radial current flow carried by the spokes in 
+the A-K gap. When flow off the end of the cathode is minimized, and when the azimuthal field from 
+the axial current is relatively small, the magnetic field is predominantly axial. According to the left 
+side of Equation 7.2, the drift velocity of an electron in this case is thus largely azimuthal, approxi-
+mately given by E
+B
+r
+z
+0
+, which decreases as Bz increases. Therefore, for a given voltage, there is some 
+maximum Bz above which the electrons will be too slow to achieve resonance with the phase velocity 
+of the electromagnetic wave supported by the anode structure. The relationship between the voltage 
+and magnetic field at this threshold is called the Buneman–Hartree condition, which for a relativistic 
+magnetron with an axial magnetic field, ignoring axial geometrical variations, is given by28
+ 
+eV
+mc
+eB
+mc n r d
+r
+cn
+z
+n
+a
+e
+a
+n
+2
+2
+2
+1
+1
+=
+−+
+−
+
+
+
+ω
+ω
+ 
+(7.8)
+In this expression, ωn is the frequency in radians per second of the nth azimuthal mode. For a given 
+voltage, this expression gives the maximum Bz for which high-power output is expected; alterna-
+tively, it is the minimum V, given Bz, for high-power operation (see Problems 7.9 and 7.10).
+When the field from the axial current flow Iz becomes significant, the Buneman–Hartree condi-
+tion for long cathodes is modified to
+ 
+eV
+mc
+eB
+mc n r d
+b
+r
+cn
+z
+n
+a
+e
+a
+n
+2
+2
+2
+2
+1
+1
+1
+=
+−+
++
+(
+)
+−
+
+
+
+
+
+
+
+
+
+
+
+ω
+ω
+ϕ
+ 
+(7.9)
+where:
+ 
+b
+I
+r
+r
+z
+a
+c
+ϕ =
+(
+)
+
+
+
+
+kA
+8 5.
+ln
+ 
+(7.10)
+This is a dimensionless quantity. This expression can also be modified to take account of contribu-
+tions to bϕ in the event that the magnetic field component due to radial current flow became compa-
+rable to Bz in magnitude, although that contribution to the field will vary axially.
+Figure 7.11 shows the operating domain of the magnetron in B
+V
+z −
+ parameter space. For a 
+given voltage, if the magnetic field is too weak, electrons are allowed to cross the gap and break-
+down occurs; if it is too strong, the oscillations are cut off. The space between the Hull cutoff 
+requirement in Equation 7.5 and the Buneman–Hartree condition of Equation 7.8 or 7.9 is the region 
+of oscillation. Efficient operation usually occurs just to the left of the Buneman–Hartree threshold.
+Voltage
+Conducting
+Hull cutoﬀ
+Oscillating
+Cutoﬀ
+Magnetic ﬁeld
+Buneman–Hartree threshold
+FIGURE 7.11
+Magnetron operating domains in B
+V
+z −
+ parameter space.

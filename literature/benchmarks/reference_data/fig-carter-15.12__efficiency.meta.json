@@ -1,0 +1,28 @@
+{
+  "figure_id": "fig-carter-15.12",
+  "curve_id": "efficiency",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "Bz/B0",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "electronic efficiency",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x": "gridlines x=1..5 at pixel columns 119,365.5,613,860.5,1111",
+    "y": "gridlines y=0..1 at pixel rows 776.5,626.5,470.5,319.5,165.5,11.5",
+    "image": "PDF p616 (printed 581) embedded raster 1133x891"
+  },
+  "fixed_parameters": {},
+  "estimated_uncertainty": {
+    "x": 0.01,
+    "y": 0.006
+  },
+  "derived_from_equation": null,
+  "notes": "Curve is itself plotted from eq. 15.49 in the book; the digitised points are an independent check of the transcribed equation."
+}

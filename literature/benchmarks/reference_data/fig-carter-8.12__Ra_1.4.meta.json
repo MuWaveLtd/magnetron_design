@@ -1,0 +1,41 @@
+{
+  "figure_id": "fig-carter-8.12",
+  "curve_id": "Ra_1.4",
+  "panel": "single",
+  "method": "digitised from figure",
+  "x": {
+    "quantity": "E'_c (normalised cathode field)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "y": {
+    "quantity": "J'_+ (normalised cathode current density)",
+    "unit": "1",
+    "scale": "linear"
+  },
+  "calibration": {
+    "x_pixels": {
+      "E'c=0": 127.5,
+      "E'c=0.3": 1090.5
+    },
+    "x_values": {},
+    "y_pixels": {
+      "J'=0": 822.0,
+      "J'=1": 21.5
+    },
+    "y_values": "axis tick marks",
+    "image_pixels_per_pdf_point": 6.2,
+    "line_thickness_px": 4
+  },
+  "fixed_parameters": {
+    "R_a": 1.4,
+    "orbit": "first-order Slater",
+    "equation": "8.84"
+  },
+  "estimated_uncertainty": {
+    "x": 0.002,
+    "y": 0.005
+  },
+  "derived_from_equation": null,
+  "notes": "Solid line from the envelope (left end) to E'_c = 0.3; every 25th pixel column plus the end point."
+}

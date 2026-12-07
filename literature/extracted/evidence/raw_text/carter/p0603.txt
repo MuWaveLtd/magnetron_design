@@ -1,0 +1,39 @@
+Magnetrons
+568
+the rotating RF field. Conversely, those electrons which are accelerated by the RF 
+field move inwards towards the cathode. The perturbation of the charge cloud, and 
+the growth in the magnitude of the RF electric field, are mutually reinforcing. It is 
+found that the electrons can only reach the anode as a result of the interaction if 
+the anode voltage is greater than the threshold voltage VT
+(
+) which depends upon the 
+magnetic field. The RF power delivered to the anode is very small until this volt-
+age is exceeded. Thus a working magnetron operates at an anode voltage such that 
+V
+V
+V
+T
+a
+H
+<
+<
+. The equation for the threshold voltage is derived in Section 15.2.3.
+When stable oscillation has been established the electron bunches take the form 
+of ‘spokes’ of charge based on a space-​charge hub, as shown in Figure 15.3. A more 
+detailed view is shown in Figure 15.36. The spokes move with an angular velocity 
+which is synchronous with the wave, and the potential energy lost by the electrons 
+is converted directly into RF energy in the field of the anode. Those electrons which 
+return to the cathode may strike it with high energies and liberate secondary elec-
+trons. The back-​bombardment of the cathode caused in this way means that the 
+emission from the cathode is a combination of thermionic and secondary electron 
+emission. It is difficult to determine the fraction of electrons falling into each cat-
+egory, but it is known that this can have important effects on the properties of the 
+magnetron [9]. Electron bombardment also causes heating of the cathode, which 
+may be compensated by reducing the current in the cathode heater. In some cases it 
+is possible to operate a magnetron without any external heating of the cathode. The 
+way in which the electronic efficiency depends upon the magnetic field is explored 
+in Section 15.2.4.
+The description of the operation of a magnetron in terms of an inner space-​
+charge hub and spokes of charge is satisfactory as a basis for understanding the 
+operation of a magnetron and the principal features of its performance. But it is 
+Figure 15.3:  The space-​charge hub and spokes in an oscillating magnetron.

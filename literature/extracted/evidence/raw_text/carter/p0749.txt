@@ -1,0 +1,97 @@
+Emission and Breakdown Phenomena
+714
+voltage also depends upon surface finish, the metal from which the electrodes are 
+made, and on any contamination present. It is usual for a high-​voltage system to 
+be conditioned by gradually raising the voltage and allowing breakdown events to 
+remove the sources of emission. The criterion in (18.29) applies when the voltage is 
+pulsed with a pulse length is 1 ms or more. For shorter pulses the breakdown volt-
+age increases by a factor of 3 when the pulse length is reduced to 1 μs [73]. When 
+the ion energy is greater than 100 keV there is a marked decline in secondary elec-
+tron yield and the breakdown voltage is greater than that predicted by (18.29) [71].
+For an RF voltage V1
+( ) the maximum ion energy W
+(
+) in (18.29) is reduced by 
+transit time effects. A graph for the ion transit time correction for higher voltages 
+is given in [70] as a plot of W V1 against V V
+1
+* where the normalising voltage is 
+defined by
+	
+V
+g
+M c
+e
+*
+,
+= 
+
+
+
+
+
+
+
+2
+2
+0
+2
+π
+λ
+π
+	
+(18.30)
+where g is the gap between plane electrodes, λ is the free space wavelength and M0 
+is the rest mass of a hydrogen atom. If V V
+1
+1
+* ≤ the correction can be expressed as
+	
+W
+V
+V
+V
+1
+1
+0 63
+.
+.
+* 	
+(18.31)
+Substituting for W in (18.29) and rearranging gives
+	
+f MHz
+E
+E
+(
+) =
+−
+(
+)
+1 63
+8 5
+2
+.
+exp
+.
+,	
+(18.32)
+where the electric field E is in MV m−1 [71]. The maximum electric field is found 
+to be proportional to the square root of the frequency up to about 1 GHz [74]. 
+At higher frequencies the increase is more gradual. In the range 20 GHz to 40 
+GHz the maximum attainable surface field has been found to be independent of 
+frequency [75].
+The breakdown process described above may lead to the generation of a full vac-
+uum arc [72, 76, 77]. An arc may be initiated in various ways including the explosion 
+of a microscopic protrusion on the negative electrode, and the presence of loose 
+particles within the gap. The material of the negative electrode is vaporised and ion-
+ised so that a plasma cloud is formed, which provides a conducting path between 
+the electrodes. On the negative electrode the arc terminates at one, or more, small 
+spots a few micrometres in diameter. The intense local heating causes thermionic 
+emission of electrons, liberates adsorbed gases, and releases metal vapour, all of 
+which sustain the plasma in the arc. At arc currents up to a few hundred amps the 
+anode spot is the passive collector of the cathode plasma jet, and is therefore fixed.
+The cathode spots, however, move rapidly over the surface producing a char-
+acteristic pattern of erosion. The arc voltage is usually 10–​30 volts and it varies 
+little with the current. The extent to which material is removed from the negative 
+electrode by the arc depends upon the current, the duration of the arc, and the 

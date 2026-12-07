@@ -1,0 +1,125 @@
+Magnetrons
+590
+anode has 16 vanes and two strapping rings at each end. The characteristic admit-
+tance of the straps was adjusted to give the correct π-​mode frequency [13]. The fre-
+quency of the π −1 mode then agreed with the figure given in [13] to three significant 
+figures. It can be seen that the effect of the straps is to reduce the frequency of the 
+π-​mode and to increase the separation between the π and π −1 modes. The admit-
+tance of the straps is capacitive at the π-​mode so that the frequency of this mode 
+is lower than in an unstrapped anode. It should be noted that the strapped anode 
+is a bi-​periodic structure so that the π-​mode corresponds to a phase shift of 2π in 
+one period (two cavities). The dispersion diagram has a forward-​wave characteristic 
+when the phase shift per cavity is small. This must be the case because the structure 
+is a heavily modified form of two-​wire line whose dispersion curve therefore passes 
+through the origin. At larger values of phase shift the characteristic becomes back-
+ward wave. The technique is limited to frequencies below 16 GHz by manufacturing 
+difficulties. It is not suitable at the highest lower power levels because of problems 
+with voltage breakdown between the straps and the vanes.
+We have seen that the modes other than the π-​mode exist as pairs whose orienta-
+tions are determined by the position of the output coupler. If a break is made in the 
+straps at an angle of 45° to the output waveguide, then the orientations of the two 
+modes are determined by it. Both modes are then coupled to the output waveguide to 
+some extent, the Q factors of the modes are reduced, and oscillations are less likely.
+15.3.2	
+Rising Sun Anodes
+An alternative anode structure which also makes use of bi-​periodicity to increase 
+the separation between the π and π −1 modes is the Rising Sun structure, shown in 
+Figure 15.20. This structure is useful at high frequencies and high powers where 
+construction of straps is difficult, or they suffer from voltage breakdown. The 
+ratio of the depths of the two resonators d1/​d2 (where d = (r2 –​ r1) is known as the 
+circuit ratio.
+The equivalent circuit of the rising sun structure is shown in Figure  15.21. 
+Analysis of this circuit shows that the dispersion curves are given by
+	
+Z
+Z
+Z
+j
+Z
+j
+Z
+Z
+1
+0
+0
+0
+2
+0
+2
+1
+2
+1
+2
+2
+0
++
+−
++
+(
+)
+(
+)
+−
++
+−
+(
+)
+(
+)
++
+=
+exp
+exp
+,
+φ
+φ
+	
+(15.83)
+where φ is the phase shift per cavity,
+	
+Z
+j C
+j L
+1
+1
+1
+1
+1
+=
++
+(
+)
+−
+ω
+ω
+,	
+(15.84)
+	
+Z
+j C
+j L
+2
+2
+2
+1
+1
+=
++
+(
+)
+−
+ω
+ω
+,	
+(15.85)
+and
+	
+Z
+j C
+0
+0
+1
+=
+ω
+.	
+(15.86)

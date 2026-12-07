@@ -1,0 +1,130 @@
+Magnetrons
+578
+both vanishingly small at the threshold voltage is seen to be false. Nevertheless, the 
+threshold voltages computed from (15.39) are found to be close to the results of 
+experimental measurements. It must be concluded that the effect of the finite RF 
+electric field is balanced by the impact energy of the electron on the anode.
+The requirement that the RF electric field should be finite means that the initiation 
+of oscillations cannot be explained by the theory described above. An alternative pos-
+sibility is to consider the threshold condition in terms of the synchronism between the 
+slow space-​charge wave on the hub and the wave on the anode [11]. We have seen that, 
+in a circular magnetron, the angular velocity of the electrons on the surface of the 
+hub ωb
+(
+) exceeds the synchronous velocity. The angular velocity is synchronous at the 
+characteristic voltage and magnetic field, and the difference increases as the magnetic 
+field, and the anode voltage, are increased. In the example shown in Figure 15.10 
+where V
+V
+a
+T
+≈
+ and B
+B
+z = 3 34
+0
+.
+ it was calculated that ω
+ω
+b
+s
+= 1 46
+.
+.
+Space-​charge waves on electron beams in crossed-​fields take the form of pertur-
+bations of the surface of the electron beam with constant charge density. Thus they 
+resemble the space-​charge waves on linear beams with Brillouin focusing. It has 
+been shown that the propagation constants in a planar magnetron take the form
+	
+u
+d
+c
+c
+p
+0
+2
+2
+1
+2
+2
+2
+1
+β
+ω
+ω
+ω
+ω
+β
+± =
+−
+
+
+
++ +
+
+
+
+
+
+
+
+
+
+coth
+,	
+(15.41)
+where d is the distance between the anode and the surface of the hub [12]. We will 
+assume that this equation is approximately correct for a cylindrical magnetron. The 
+plasma frequency on the surface of the hub is given by (8.67) so that (15.41) becomes
+	
+u
+r
+r
+r
+r
+c
+c
+c
+b
+a
+b
+0
+4
+4
+1
+2
+2
+2
+1
+2 1
+1
+β
+ω
+ω
+ω
+β
+± =
+−
++
++
+(
+)
++
+−
+(
+)
+(
+)
+
+
+
+
+
+
+
+
+
+coth
+.	
+(15.42)
+Figure 15.10:  Electron trajectories in a magnetron which is just conducting.

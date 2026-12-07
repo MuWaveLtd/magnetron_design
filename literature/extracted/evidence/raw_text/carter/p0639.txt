@@ -1,0 +1,25 @@
+Magnetrons
+604
+•	 In the third case there is no secondary emission and the cathode current falls 
+below around three times that required to supply the anode current. It is then 
+limited by the primary emission from the cathode. This state is characterised by 
+a complete absence of fluctuations. It appears to correspond to the low-​noise 
+state observed in microwave oven magnetrons when the heater power is reduced.
+Table 15.2 shows a summary of the results obtained for a 4J52 magnetron [56] 
+with experimental data for comparison [35]. The computed results differ consider-
+ably from the experimental data so that conclusions drawn from the model must be 
+treated with caution.
+15.6	
+Simple Magnetron Models
+Because the modelling of magnetrons using PIC codes is very time-​consuming 
+it is useful to have simpler models which can give approximate results quickly. 
+The images in Figure 15.32, and the discussion in the previous section, illustrate 
+the complexity of the problem of modelling a magnetron, and the danger of 
+making assumptions about, for example, the shapes of the spokes. It has been 
+observed that magnetrons may exhibit chaotic behaviour in the sense that very 
+small changes in the operating conditions produce appreciable changes in per-
+formance. Twinning is an example of this (see Section 15.4.4). Despite these 
+Figure 15.32:  Space-​charge distribution in a 16-​cavity magnetron where the emission is 
+dominated by: (a) thermionic emission, and (b) secondary emission. The spokes rotate in 
+the clockwise direction
+(copyright 2004, IEEE, reproduced, with permission, from [57]).

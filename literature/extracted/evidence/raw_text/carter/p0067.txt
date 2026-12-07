@@ -1,0 +1,59 @@
+Overview
+32
+32
+close to the empirical figures so that it is possible to use them as a useful approxima-
+tion. In the same way it may be tentatively suggested that the function required to 
+generate the even harmonics might be written
+	
+B r
+r
+r
+h
+h
+( ) =
++
+(
+)
+α
+β
+2
+2
+2
+1
+.	
+(1.58)
+The curves shown in Figures  1.4 and 1.15 were generated using this non-​linear 
+model (see Worksheet 1.3).
+The ratio C I3 is commonly used for specifying the intermodulation distortion 
+in an amplifier, not least because it is straightforward to measure it experimentally. 
+However, it is at best, a proxy for the intermodulation effects because, when there 
+are more than two carriers, the overall performance depends upon the signal levels 
+of all the carriers. Since the phases of the phase-​modulated carriers vary in a quasi-​
+random manner it may be assumed that all phase combinations are equally prob-
+able. Where only two carriers are used it is sufficient to consider unmodulated sine 
+waves because all possible phases arise in one period of the difference frequency. 
+Then the peak power is twice the mean power. However, with three or more carriers 
+this is not the case, and it is necessary to use Monte Carlo methods to examine all 
+possible phases [47]. As the number of carriers increases, the probability that all the 
+signals will be in phase simultaneously decreases. In the limit, a large number of 
+uncorrelated phase-​modulated carriers can be represented by band-​limited white 
+noise [45, 48]. This leads to an alternative measure of intermodulation distortion in 
+which the input to the amplifier is band-​limited white noise from which the portion 
+in a small frequency range has been removed by a notch filter. The non-​linearity of 
+the amplifier causes some signals to be generated in this frequency range. The ratio 
+of the amplitude of these to that of the white noise at the output of the amplifier is 
+the Noise Power Ratio (in dB). This is a measure of the level of interference which 
+would be experienced by a signal at the centre of the notch [49, 50]. An approxima-
+tion to this can be achieved experimentally, or in simulations, by using a comb of 
+carriers at equal frequency intervals such that one carrier has been omitted from 
+the centre of the set as shown in Figure 1.17(a) [47, 51]. Figure 17(b) shows a typi-
+cal output spectrum and the definition of the noise power ratio. Intermodulation 
+products are also generated on the edges of the input spectrum so increasing its 
+bandwidth. If the power in these is great enough then it may cause interference with 
+other systems operating in adjacent frequency bands. For this reason the permitted 
+bandwidth may be expressed as a spectrum envelope [52].
+1.7	
+Engineering Design
+The design of any engineering product can be divided into three phases:
+i)	 Conceptual design, in which the principal dimensions and operating param-
+eters are established.

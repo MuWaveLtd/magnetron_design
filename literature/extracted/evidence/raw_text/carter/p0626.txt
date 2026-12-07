@@ -1,0 +1,55 @@
+Magnetron Anodes
+591
+Equation (15.83) can be expanded to give
+	
+cos
+,
+cos
+cos
+2
+1
+0
+2
+0
+1
+2
+1
+2
+1
+2
+φ
+φ
+φ
+=
++
+
+
+
+
++
+
+
+
+
+=
+Z
+Z
+Z
+Z
+	
+(15.87)
+where φ1 and φ2 are the phase shifts per cavity of uniform structures in which the 
+one set of cavities is replaced by a short circuit, as shown in Figure 15.22. This 
+is not quite accurate because short-​circuiting a set of cavities also makes a small 
+change in C0. Each structure has half as many elements as the full anode and the π
+-​modes of these structures therefore correspond to the π 2 modes of the full anode. 
+Figure 15.23 shows an example of the coupled, and uncoupled, dispersion curves 
+(see Worksheet 15.2). The coupling between the modes produces a pair of pass-​
+bands with a stop band between them. The upper pass-​band is cut-​off at φ = 0 
+and φ
+π
+=
+ with a frequency somewhat above the resonant frequencies of the large 
+Figure 15.20:  Arrangement of a rising sun magnetron anode
+(reproduced, with permission, from [15]).
+Figure 15.21:  Equivalent circuit of a rising sun anode.

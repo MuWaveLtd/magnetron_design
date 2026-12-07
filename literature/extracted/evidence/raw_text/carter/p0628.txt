@@ -1,0 +1,36 @@
+Magnetron Anodes
+593
+with the mode for which φ
+π
+=
+2. Further information about the properties of rising 
+sun anodes can be found in [16].
+15.3.3	
+Coaxial Anodes
+Conventional magnetrons have mode and frequency stabilities which are inad-
+equate for some purposes. Their tuning ranges are also rather restricted. These 
+problems can be overcome by coupling the anode to another resonator having a 
+very high Q factor [28–​30]. The additional cavity is placed around the anode result-
+ing in the coaxial magnetron, shown in Figure 15.25. The coaxial cavity is coupled 
+to alternate cavities by slots, so that the π-​mode of the anode is coupled to the TE011 
+(circular electric) mode of the coaxial cavity. The energy stored in the cavity is much 
+greater than that stored around the vanes. This means that the operating frequency 
+is determined by the resonant frequency of the cavity and can be tuned over a 
+greater range than that of a conventional magnetron. Because the TE011 mode does 
+not have any current flow across the end walls of the cavity, it is possible for the tun-
+ing plunger to be made non-​contacting. The space behind the tuner can hold lossy 
+material to damp out unwanted modes. A comparison between a conventional and 
+a coaxial magnetron is shown in Table 15.1. It is seen that the latter is superior in its 
+tuning range and stability (frequency pushing and pulling are discussed in Sections 
+15.4.2 and 15.4.3). The disadvantages of the coaxial magnetron are its large size, 
+for a given frequency, and the slow rise of the anode voltage pulse needed to allow 
+time for the energy stored in the coaxial cavity to build up as oscillation commences.
+15.3.4	
+Long Anodes
+The power output of a conventional magnetron is limited by heat dissipation in 
+the cathode. To increase the output power it is necessary to increase the diameters 
+Figure 15.24:  Dependence of the π and π −1 mode frequencies of a rising sun anode with 18 
+vanes on the circuit ratio d
+d
+2
+1.

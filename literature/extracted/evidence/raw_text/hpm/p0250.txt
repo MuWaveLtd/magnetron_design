@@ -1,0 +1,64 @@
+7 Relativistic Magnetrons and MILOs 247
+7.3.4 Summary of Magnetron Design Principles
+One can scope out many of the basic parameters of a magnetron using the expressions in this 
+chapter. With the dispersion relation derived using the procedure in the reference, we can find the 
+expected operating frequency for a desired operating mode, given the cathode and anode radii 
+and the geometrical parameters of the cavities. With the mode number and frequency in hand, 
+we can find the operating region in V
+Bz
+−
+ parameter space using the Hull cutoff and Buneman–
+Hartree criteria. The optimal voltage for a given magnetic field will be close to, but above, the 
+Buneman–Hartree voltage, rising farther above that voltage as the magnetic field increases. If we 
+wish to predict the impedance (or, at lower voltages, perveance), efficiency, and output power in 
+advance of an experiment, we must either work empirically, perhaps making small excursions 
+from known designs and measuring the resulting currents, or employing a simulation that is nor-
+malized to experiment. Nevertheless, we know that the impedance will be within a factor of two 
+of about 100 Ω, and an efficiency of perhaps 20%–30% can be attained, from which we can pre-
+dict an expected output power. Use of novel cathode topologies have been shown to dramatically 
+increase these efficiencies, and use of virtual prototyping is essential to proper design.
+7.4 OPERATIONAL FEATURES
+Table 7.5 compares the typical operating parameters for conventional and relativistic magnetrons. 
+Conventional pulsed, high-power magnetrons typically operate at power levels up to about 5 MW, 
+although a 60 MW rising-sun magnetron was built with conventional technology.37 Voltages and 
+currents in 5 MW conventional magnetrons are typically 50 kV or less and about 200 A, respec-
+tively, so that impedance Z ∼
+−
+200
+250 Ω and perveance* K ∼20 micropervs. The 60 MW mag-
+netron, by comparison, with a secondary-emission dispenser cathode, operated at about 120 kV and 
+800 A, has impedance Z ∼150 Ω with perveance about the same as other conventional magne-
+trons. Referring back to Table 7.2, voltages in relativistic magnetrons are about an order of magni-
+tude higher, and currents are one to two orders of magnitude higher, with impedance ranging more 
+broadly from 30 Ω upward, which at the lower end matches well with pulsed power machines. 
+Besides the order-of-magnitude difference in operating voltage, the key difference is the much 
+larger operating currents of relativistic magnetrons that are enabled by the explosive emission mech-
+anism from cold cathodes. Unfortunately, explosive emission creates a cathode plasma, and the 
+*  perveance is many times 
+expressed in units of 
+pervs, with dimensions 
+of a/V3/2, or micropervs 
+(= 10–6 pervs).
+Magnetron A6
+Hull cutoﬀ
+800
+600
+400
+200
+Voltage V (kV)
+0
+0
+2
+4
+6
+Magnetic ﬁeld Bz (kG)
+8
+10
+Buneman–Hartree
+threshold
+n = 6, f = 4.55 GHz
+FIGURE 7.15
+Buneman–hartree diagram for the 2π-mode (N = 6) in the MIt a6 magnetron. the solid dot is the 
+peak power operating point, and voltages at which maximum power is achieved at a given magnetic 
+field between about 0.4 and 1.0 t (4–10 kG) are shown along the dashed curve. (From palevsky, a. 
+and Bekefi, G., Phys. Fluids, 22, 986, 1979. With permission.)

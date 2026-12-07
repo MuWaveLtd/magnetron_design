@@ -1,0 +1,86 @@
+Planar Slow-Wave Structures
+145
+145
+4.2	
+Planar Slow-​Wave Structures
+Planar slow-​wave structures find some use in crossed-​field amplifiers, and are of 
+interest for their potential use in millimetre wave travelling-​wave tubes. We shall see 
+below that the concepts are helpful for the understanding of helix and helix-​derived 
+structures. All the planar structures to be discussed are based on a microstrip array, 
+as shown in the cross-​section in Figure 4.7. At a height h2 above the ground plane 
+there may be another earthed conducting plane or a symmetry boundary. The strips 
+have finite thickness, as shown, and the array is assumed to be of infinite extent in 
+the x z
+,
+(
+) plane. If there is a dielectric present it is normally in contact with the strips 
+to provide mechanical support and a path for the conduction of heat. However, the 
+theory to be described can also be applied to cases where the dielectric layer does 
+not make contact with the strips. In many practical structures the dielectric is not 
+continuous but comprises an array of rods at right angles to the strips. It is found 
+that such an array of dielectric rods may be replaced, for modelling purposes, by an 
+equivalent uniform dielectric without serious loss of accuracy.
+We wish to investigate the case where the lines propagate a TEM wave in the x 
+direction such that there is a phase difference φ between adjacent strips. Strictly 
+speaking, a pure TEM wave cannot exist because of the shear caused by the diffe-
+rence between the phase velocities in the dielectric and in free space. However, in 
+many cases, this effect is small and it is possible to assume that there is a quasi-​TEM 
+wave [13]. Figure 4.8 shows the self capacitance of one line, the mutual capaci-
+tances coupling it to the adjacent lines, and the voltage on each line. Consider, first, 
+the case where there is no dielectric substrate [14]. The charge per unit length on 
+the line is
+	
+q
+C V
+C V
+jn
+jn
+n
+n
+N
+=
++
+−
+−
+(
+) −
+(
+)
+(
+)
+=∑
+0
+1
+2
+exp
+exp
+φ
+φ 	
+(4.38)
+so that the effective capacitance per unit length of the line is
+	
+C
+C
+C
+n
+n
+n
+N
+φ
+φ
+( ) =
++
+−
+(
+)
+(
+)
+=∑
+0
+1
+2
+1
+cos
+,	
+(4.39)
+Figure 4.7:  Cross-​section of a microstrip array.

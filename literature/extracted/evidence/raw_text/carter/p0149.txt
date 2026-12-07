@@ -1,0 +1,88 @@
+Resonators
+114
+14
+and
+	
+hh
+Q
+hh
+II
+III
+[
+] = [
+][
+]
+2
+.	
+(3.75)
+The forms of the connection matrices P
+[ ] and Q
+[ ] are given in [20]. Using (3.68), 
+(3.69), (3.71), and (3.72) to (3.75) all the coefficients except eII and eeII can be elimi-
+nated to give
+	
+W k
+e
+ee
+II
+II
+( )
+
+
+
+
+
+
+
+
+
+
+
+
+=
+
+0,	
+(3.76)
+so that the resonant frequency is given by the solution of
+	
+W k( ) = 0.	
+(3.77)
+The eigenvector containing the electric field amplitudes in region II can also be 
+found and, from them, the electric and magnetic fields throughout the cavity. Once 
+these are known the stored energy and power dissipation can be calculated for any 
+given gap voltage and, hence, the QU and R Q
+c
+U can be found. This method is 
+implemented in Worksheet 3.3. The termination of the beam hole by a conducting 
+boundary has no effect on the results if the depth of the beam hole is large enough.
+It can be shown that, if the number of terms in the series in region II is finite, 
+while the number of terms in regions I and III tend to infinity, then the solution is 
+an upper bound on the frequency. The reverse procedure leads to a lower bound 
+so that the accuracy of the solution is known. It is also found that, if the numbers 
+of terms in the series are chosen so that the smallest wavelength in each region is 
+approximately the same, then the result converges very rapidly with increasing num-
+bers of terms to a very accurate figure. When this method was used with 8 terms in 
+the series representation of the fields within the gap it was found that the resonant 
+frequency, R Q
+c
+U and QU could be computed to accuracy better than 0.01% for a 
+wide range of cavity shapes [20]. When the same cavities were modelled using a 
+commercial electromagnetics code it was found that considerable care, and much 
+greater computational time, were needed to achieve the same accuracy. Thus the 
+method of moments is valuable for rapid computation of the properties of cavi-
+ties with the shape shown in Figure 3.14, and for benchmarking calculations using 
+computational electromagnetics.
+Figure 3.15 shows the results obtained when Worksheet 3.3 was used to investi-
+gate the properties of re-​entrant cavities having a resonant frequency of 3 GHz and 
+an interaction gap of 5 mm. These can be compared with the results for a pill-​box 
+cavity with u
+c
+0
+0 3
+= . in the third column of Table 3.4. The inner and outer radii of 
+the drift tube were chosen to be 5 mm and 7 mm respectively. These values are typi-
+cal of those encountered in practice. The height of the cavity (h) was increased in 
+steps and the outer radius A
+( ) adjusted so that the correct frequency was obtained. 
+Because the increase in height increases the inductance more than it decreases the 
+capacitance it is found that the outer radius decreases steadily. From Figure 3.15 

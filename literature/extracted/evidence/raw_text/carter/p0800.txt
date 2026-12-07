@@ -1,0 +1,34 @@
+20	 System Integration
+20.1	
+Introduction
+The previous chapters of this book have provided a detailed discussion of the prin-
+ciples of vacuum tube amplifiers and oscillators. The purpose of this chapter is to 
+review the factors affecting the satisfactory integration of a tube into the system of 
+which it is a part. The principal elements of a high power RF system employing a 
+vacuum tube amplifier are shown in Figure 20.1. The arrangement is similar if the 
+tube is an oscillator, except that there is no low-​level RF system.
+The key to satisfactory operation of any system is good integration of all the 
+parts. Usually the different elements are obtained from a number of sources and 
+successful system integration requires good communication between all the engin-
+eers concerned. This is particularly important where vacuum tubes are concerned 
+because the knowledge bases of the tube and the system engineers are not usu-
+ally the same (see Section 1.5) [1]. Some of the interface problems can be avoided 
+if a single organisation takes responsibility for the design and manufacture of a 
+packaged amplifier incorporating the tube and its subsystems. A good example is 
+provided by the microwave power module in which a solid-​state driver amplifier, a 
+miniature TWT and its power supply are combined into a single unit [2].
+The sections that follow consider how each of the blocks in Figure 20.1 contrib-
+utes to the successful operation of the system. A detailed analysis of the nature and 
+causes of reliability problems in tube-​based systems can be found in [3]. Although 
+great advances have since been made in tube manufacturers’ quality assurance it is 
+to be suspected that many of the other problems identified still remain. An over-
+view of the factors affecting the reliability of systems incorporating vacuum tubes 
+is in given in Section 20.9. More detailed information can be found in [4–​6] and in 
+other sources cited in this chapter.
+20.2	
+DC Power Supplies
+The high-​voltage supply is the source of DC power to the tube, and any instability 
+or noise in it is likely to lead to degradation of the tube performance. There may be 
+combinations of voltage and current which must be avoided because the tube does 
+not work correctly (see Sections 14.3.8 and 15.4.1) [7]. Some tubes have regions 
+with negative resistance characteristics, and the impedance of the power supply 

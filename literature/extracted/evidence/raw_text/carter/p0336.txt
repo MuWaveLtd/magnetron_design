@@ -1,0 +1,67 @@
+Crossed-Field Electron Flow in Cylindrical Geometry
+301
+301
+8.4	
+Crossed-​Field Electron Flow in Cylindrical Geometry
+Figure 8.10 shows the arrangement of a cylindrical crossed-​field diode in which the 
+anode lies outside the cathode. The alternative arrangement with the anode inside 
+the cathode is not much used and will not be discussed further here. When the diode 
+is cut off it is assumed that the space-​charge is confined into a cylindrical layer (or 
+hub) surrounding the cathode.
+8.4.1	
+Electron Motion without Space-​Charge
+The analysis of a cylindrical, crossed-​field diode, in which the outer electrode is the 
+anode, proceeds in the same manner as that for a planar diode. The non-​relativistic 
+equations of motion of the electrons are (7.11) and (7.12)
+	
+d r
+dt
+e
+m E
+r
+e
+m r B
+r
+z
+2
+2
+0
+2
+0
+= −
++
+−
+
+
+θ
+θ
+	
+(8.53)
+and
+	
+d
+dt r
+e
+m rrBz
+2
+0
+
+
+θ
+(
+) =
+. 	
+(8.54)
+Table 8.1:  Ratio of the injected current to the   
+Child–​Langmuir current for the first few Slater orbits
+n
+J+ /​ JC
+1
+0.358
+2
+0.179
+3
+0.119
+4
+0.090
+Figure 8.10:  Arrangement of a cylindrical magnetron diode.

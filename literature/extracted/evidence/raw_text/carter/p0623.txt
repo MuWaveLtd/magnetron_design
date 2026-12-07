@@ -1,0 +1,179 @@
+Magnetrons
+588
+When x = 0
+	
+V
+V
+V
+V
+1
+0
+=
+=
++
++
+−	
+(15.71)
+and, when x
+p
+= 2
+	
+V
+V
+j
+V
+jkp
+V
+jkp
+1
+0
+2
+2
+2
+=
+=
+−
+(
+)+
+(
+)
++
+−
+exp(
+)
+exp
+exp
+.
+φ
+	
+(15.72)
+Substituting for V− in (15.72) from (15.71) gives
+	
+V
+j
+jkp
+jV
+kp
+0
+2
+2
+2
+2
+exp(
+)
+exp
+sin
+.
+φ −
+(
+)
+
+= −
+(
+)
++
+	
+(15.73)
+Similarly, substituting for V+ gives
+	
+V
+j
+jkp
+jV
+kp
+0
+2
+2
+2
+2
+exp(
+)
+exp
+sin
+.
+φ −
+−
+(
+)
+
+=
+(
+)
+−
+	
+(15.74)
+The current flowing in the positive x direction when x is just greater than zero is 
+given by
+	
+I
+Y V
+V
+c
++
++
+−
+=
+−
+(
+),	
+(15.75)
+where Yc is the characteristic admittance of the transmission line formed by strap 
+1. Substituting for V+ and V− in (15.75) from (15.73) and (15.74) gives
+	
+I
+jYV
+kp
+j
+kp
+c
++ =
+(
+)
+−
+(
+)
+(
+)
+0
+2
+2
+2
+sin
+exp(
+)
+cos
+.
+φ
+	
+(15.76)
+Similarly, the current flowing in the negative x direction when x is just less than zero 
+is given by
+	
+I
+jYV
+kp
+j
+kp
+c
+−=
+(
+)
+−
+−
+(
+)
+(
+)
+0
+2
+2
+2
+sin
+exp(
+)
+cos
+.
+φ
+	
+(15.77)
+Figure 15.18:  Equivalent circuit for a strapped anode.

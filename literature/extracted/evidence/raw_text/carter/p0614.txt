@@ -1,0 +1,80 @@
+Basic Principles
+579
+Making use of the synchronous condition
+	
+β−= n
+rb
+	
+(15.43)
+we find that the threshold voltage is the root of
+	
+ω
+ω
+ω
+ω
+−
+−
++
++
++
+(
+)
++
+−
+(
+)
+(
+)
+
+
+
+
+
+
+
+
+=
+n
+r
+r
+n r r
+b
+c
+c
+c
+b
+a
+b
+2
+2
+1
+2 1
+1
+1
+0
+4
+4
+1
+2
+coth
+	
+(15.44)
+for a given value of Bz, since ωb and rb are then functions of Va only. Figure 15.11 
+shows an example of the threshold voltage computed from this equation, compared 
+with that given by (15.39). There is excellent agreement between the two curves for 
+small values of the magnetic field. The difference at larger magnetic fields can be 
+attributed to the difference between the results for planar and cylindrical magne-
+trons as the distance between the anode and the surface of the hub increases. We 
+saw in Section 8.6 that, in the absence of external RF fields, the space charge hub 
+is perturbed by oscillations that are strongest when there is an integral number of 
+wavelengths around the hub. If the anode voltage is set to the value given by (15.44) 
+then the slow space-​charge wave with mode number n is synchronous with the wave 
+on the anode. The currents induced in the anode by the space-​charge wave transfer 
+energy from the wave to the anode. There it is dissipated in resistive losses and in 
+the external load. Because the slow space-​charge wave carries negative energy its 
+amplitude increases through the transfer of energy until the point is reached where 
+the fields are strong enough for spoke formation. Thus space-​charge wave theory 
+explains why the threshold voltage is given correctly by (15.39) even when the RF 
+fields are vanishingly small.
+Figure 15.11:  Comparison between threshold voltages computed for the 4J50 magnetron 
+using: (a) (15.39) and (b) (15.44).

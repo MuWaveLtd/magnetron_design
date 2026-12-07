@@ -1,0 +1,178 @@
+Re-entrant Cavities
+111
+1
+The stored energy is
+	
+W
+h
+E
+x
+a
+y
+b
+dy dx
+b
+a
+=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+⌠
+⌡
+⌠
+⌡
+
+
+2
+0
+0
+2
+2
+2
+0
+0
+ε
+π
+π
+sin
+sin
+,	
+(3.61)
+which can be integrated to give
+	
+W
+abhE
+= ε0
+0
+2
+8
+.	
+(3.62)
+Then, since V
+E h
+0
+0
+=
+	
+R
+Q
+h
+a
+b
+=
+⋅
++
+4
+2
+2
+0
+0
+π
+µ
+ε .	
+(3.63)
+The Q of the cavity can be found in the same way as that for the pill-​box cavity [3]. 
+The result in our notation is
+	
+Q
+R
+h a
+b
+ab a
+b
+h a
+b
+s
+=
++
+(
+)
++
+(
+)+
++
+(
+)
+
+
+
+
+
+
+
+
+π
+µ
+ε
+4
+2
+2
+0
+0
+2
+2 3 2
+2
+2
+3
+3
+.	
+(3.64)
+Rectangular cavities support higher-​order modes similar to those of the pill-​box cavity.
+3.5	
+Re-​entrant Cavities
+Pill-​box cavities are not commonly used in microwave tubes. The reason for this can 
+be understood by considering the time t
+g u
+=
+(
+)
+0 taken for an electron travelling 
+with velocity u0 to cross a cavity gap of length g. The change in the phase of the 
+electric field in the cavity during this time is ωt and it is desirable that this should 
+have a value of less than, say, π 3 to ensure that the field seen by each electron is 
+approximately constant as it crosses the cavity. Thus
+	
+ω
+π
+u
+g
+0
+3
+≤
+.	
+(3.65)
+Combining this equation with (3.44) for a pill-​box cavity where g
+h
+=
+, we find that, 
+in order to keep the transit angle within the limits specified,
+	
+h
+a
+u
+c
+≤0 435
+0
+.
+.	
+(3.66)
+Most linear-​beam tubes operate in the region from 5 to 100 kV and the corre-
+sponding range of u
+c
+0
+ is 0.1 to 0.5. Table 3.4 shows the theoretical parameters of 
+a copper pill-​box cavity at 3 GHz for a range of beam voltages. The cavity radius 
+is 38.2 mm and the skin depth is 1.22 μm in each case. It can be seen that the low 

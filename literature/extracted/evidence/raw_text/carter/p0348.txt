@@ -1,0 +1,30 @@
+Experimental Behaviour of Magnetron Diodes
+313
+313
+‘The experimental results described above have shown the presence of oscillations in the 
+space-​charge cloud down to extremely low voltages. Thus for all practical purposes the 
+space-​charge can be considered as being always in a state of oscillation, and a true steady 
+state therefore never really exists. The question of whether a single-​ or double-​stream steady 
+state is present is thus largely an academic one (my emphasis)’
+(copyright 1955, IEE, reproduced, with permission from [16]).
+Despite this, authors have continued to argue the claims of these theoretical states 
+to be the stable state existing in a magnetron diode. Further experimental evidence 
+on oscillations in magnetron diodes was presented by Osepchuk [17] who noted 
+that, although violation of cut-​off is not always accompanied by detectable oscilla-
+tions, it was possible that oscillations were present under most conditions.
+At the same period a number of authors reported measurements of the space-​
+charge distribution between the cathode and the anode [18]. A very careful set of 
+results was obtained by Nedderman [19] who used the radiation from low-​ pres-
+sure helium within the magnetron to calculate the charge density. A representa-
+tive set of results is shown in Figure 8.19 with the edge of the space-​charge layer 
+according to the Hull equation indicated by a dotted line for each anode voltage. 
+The position of the cathode coincides with the left-​hand edge of the figure. The 
+method of measurement was unable to detect electrons having energies less than 
+about 20 eV and, for that reason, the space-​charge density appears to be very low 
+close to the cathode. Nedderman estimated the charge which had been missed by 
+the measurements and showed that it could mostly be accounted for by continuing 
+the curves to the left of their peaks with constant charge density. It is evident from 
+these results that the space-​charge occupies most of the space between the edge 
+of the theoretical space-​charge layer and the anode. This is particularly noticeable 
+Figure 8.19:  Distribution of space-​charge in a cut-​off magnetron diode for various voltages
+(copyright 1955, AIP Publishing, reproduced, with permission, from [19]).

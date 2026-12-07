@@ -1,0 +1,17 @@
+Resonators
+94
+94
+The properties of pill-​box cavity resonators and rectangular cavity resonators 
+are discussed in Sections 3.3 and 3.4. Cylindrical re-​entrant cavities, which are 
+commonly used in vacuum tubes, are considered in Section 3.5. Section 3.6 dis-
+cusses external coupling to cavity resonators from coaxial lines and waveguides. 
+The last section of the chapter describes methods for measuring the properties of 
+cavities.
+3.2	
+Resonant Circuits
+The properties of parallel resonant circuits are well-​known and they are only sum-
+marised here [1]. We shall concentrate on those issues which are important when 
+using equivalent circuits to model cavity resonators in microwave tubes.
+Figure 3.1:  Fields, charges and currents in a pill-​box cavity resonator.
+Figure 3.2:  Equivalent circuits of a cavity resonator with conduction losses represented by 
+(a) a series resistor, and (b) a parallel resistor.

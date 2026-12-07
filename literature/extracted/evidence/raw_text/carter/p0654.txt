@@ -1,0 +1,79 @@
+Magnetron Design
+619
+or
+	
+I
+V
+G
+G
+I
+g
+g
+U
+E
+gr
+s
+s
+θ
+φ
+φ
+=
++
+(
+) −
+sin
+cos
+,	
+(15.141)
+and
+	
+tan
+sin
+cos
+,
+φ
+φ
+φ
+θ
+=
+−
++
+(
+)
+I
+I
+V
+G
+G
+g
+s
+gr
+s
+g
+U
+E
+	
+(15.142)
+so that the frequency pushing curve can be calculated by substitution in (15.132). 
+Figure 15.40 shows the frequency pushing curves calculated for the 4J50/​4J52 mag-
+netron for various values of the magnetic field.
+15.7	
+Magnetron Design
+The conceptual design of a magnetron is based on the theory described above. For 
+further information about the design of magnetrons see [1, 64]. Discussion of the 
+design of magnetrons of different types can also be found in [29, 33, 65–​67].
+15.7.1	
+Dimensionless Parameters
+Magnetrons, like other tubes, are commonly designed by scaling from existing 
+designs. We have seen in previous chapters that this means that geometric similarity 
+and dynamic similarity must both be maintained. The first requirement is that all 
+dimensions, and the wavelength at the π mode, are scaled by the same factor. The 
+second requirement means that the tubes must be described by the same normalised 
+parameters. The anode voltage and the magnetic field can be normalised by divid-
+ing them by the characteristic voltage V0
+(
+) given by (15.22) and the characteristic 
+field B0
+(
+) given by (15.23). We recall that the point defined by these values lies on 
+Figure 15.40:  Calculated frequency pushing curves for the 4J50/​4J52 magnetron.

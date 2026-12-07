@@ -1,0 +1,121 @@
+Emission and Breakdown Phenomena
+706
+emission coefficient as a function of the energy of the primary electrons and the 
+angle of incidence
+	
+δ
+δ
+θ
+θ
+θ
+m
+i
+p
+pm
+i
+p
+pm
+i
+s
+s E
+E
+s
+E
+E
+( )
+=
+( )
+(
+)
+−+
+( )
+(
+)
+1
+.	
+(18.22)
+Alternative expressions, given by Vaughan [44], are
+	
+δ
+θ
+δ
+θ
+π
+δ
+m
+i
+m
+s
+i
+k
+( ) =
+( )
++
+
+
+
+
+0
+1
+2
+2
+	
+(18.23)
+and
+	
+E
+E
+k
+pm
+i
+pm
+sV
+i
+θ
+θ
+π
+( ) =
+( )
++
+
+
+
+
+0
+1
+2
+2
+,	
+(18.24)
+where ksδ and ksV are constants which depend upon the surface roughness. The 
+default value of both constants is unity for normal machined surfaces. The range 
+is from zero, for deliberately roughened surfaces, such as textured carbon, up to 2 
+for exceptionally smooth, clean, surfaces [44, 45]. The curves given by these two 
+equations are close to those from (18.20) and (18.21) if the constants are set to 1.6 
+and 1.9, respectively. The curves in Figure 18.7 were computed using (18.19) and 
+(18.22). The effect of surface layers was studied by Yu et al. who were able to show 
+agreement with experimental results for layers of silicon dioxide of different thick-
+nesses on silicon substrates [46]. In any particular case the model used should, if 
+possible, be validated by reference to experimental measurements of the properties 
+of the surface. It is also desirable that it should correctly model all three groups of 
+electrons leaving the surface in both energy and angular distribution [18, 19].
+18.4	
+X-​ray Emission
+X-​rays are generated whenever electrons with energies greater than about 5 keV 
+strike solid surfaces. Tubes which are designed to generate X-​rays are outside the 
+scope of this book, but X-​ray generation is of more general importance because of 
+its implications for safety [47]. The rapid deceleration of the electrons as they enter 
+the material generates a broad spectrum of brehmsstrahlung (brake radiation) as 
+shown in Figure 18.9. The spectrum has a sharp cut-​off at the photon energy eVp
+(
+) 
+equal to that of the incident electrons. In addition there are spectral lines, arising 
+from transitions between the electron energy levels of atoms within the material. 
+The wavelength of X-​rays is related to the photon energy  Vp
+(
+) by
+	
+λ = hc
+eVp
+.	
+(18.25)

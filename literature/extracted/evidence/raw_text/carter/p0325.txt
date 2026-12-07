@@ -1,0 +1,16 @@
+Electron Flow in Crossed Fields
+290
+290
+The electron trajectories calculated from (8.6) are shown in Figure 8.3 for a number 
+of different initial velocities. It can be seen that the choice of initial position of the 
+electron with respect to the guiding centre (which lies on the x axis) determines the 
+initial velocity and that the motion of the electron is cycloidal. Strictly speaking 
+the trajectory in Figure 8.3(a) is a lengthened cycloid, 8.3(b) is a cycloid and 8.3(c) 
+is a shortened cycloid [2]. When r = 0 then the electric and magnetic forces are bal-
+anced, x
+u
+=
+0, and the electron moves in a straight line parallel to the x axis. The 
+solutions for other initial conditions can be derived from (8.6) by changes of origin 
+(see Worksheet 8.1).
+Figure 8.3:  Electron trajectories in crossed fields in Cartesian geometry.

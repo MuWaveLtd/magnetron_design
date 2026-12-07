@@ -1,0 +1,283 @@
+Basic Principles
+575
+To show that oscillations can still start when B
+B
+z >
+0 we consider the dynamics 
+of the electrons in the presence of the RF field of the wave on the anode. The equa-
+tions of motion of an electron in cylindrical polar co-​ordinates are [9]
+	
+m
+d r
+dt
+r d
+dt
+Fr
+0
+2
+2
+2
+−
+
+
+
+
+
+
+
+
+
+
+
+=
+θ
+	
+(15.26)
+	
+d
+dt m r d
+dt
+rF
+0
+2
+θ
+θ
+
+
+
+=
+,	
+(15.27)
+where Fr and Fθ are the components of the force acting on the electron. Multiplying 
+(15.26) by dr dt and (15.27) by d
+dt
+θ
+ and adding gives
+	
+d
+dt
+m
+dr
+dt
+r
+d
+dt
+F dr
+dt
+F
+r
+0
+2
+2
+2
+2
+
+
+
++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
++
+θ
+θ
+θ
+r d
+dt .	
+(15.28)
+This equation is a statement of the work-​energy theorem. The left-​hand side is the 
+rate of change of the kinetic energy of the electron with time and the right-​hand side 
+is the rate of working of the forces acting on it. If the forces are derived from a poten-
+tial field the equation can be integrated to obtain the law of conservation of energy. 
+Unfortunately this is not possible in the present case because the forces vary with time 
+in a fixed coordinate system. This difficulty can be overcome by changing to a coord-
+inate system which is rotating with the synchronous velocity, so that the RF electric 
+field of the wave can be derived from a static potential. To do this we define
+	
+′ =
+−
+θ
+θ
+ωst	
+(15.29)
+then (15.26) and (15.27) become
+	
+m
+d r
+dt
+r d
+dt
+r
+d
+dt
+r
+F
+s
+s
+r
+0
+2
+2
+2
+2
+2
+−
+′
+
+
+
+−
+′ −
+
+
+
+
+
+
+
+
+=
+θ
+ω
+θ
+ω
+	
+(15.30)
+and
+	
+d
+dt m r d
+dt
+m r
+rF
+s
+0
+2
+0
+2
+′ +
+
+
+
+=
+θ
+ω
+θ.	
+(15.31)
+Then, by the same procedure as before, we obtain the equation in the rotating frame 
+of reference, which is equivalent to (15.28).
+	
+d
+dt
+m
+dr
+dt
+r
+d
+dt
+F dr
+dt
+r
+0
+2
+2
+2
+2
+
+
+
++
+′
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=
++
+θ
+F r d
+dt
+d
+dt
+m
+r
+s
+θ
+θ
+ω
+′ +
+
+
+
+
+1
+2
+0
+2
+2 .	 (15.32)
+Now
+	
+F
+e E
+r d
+dt B
+e E
+r d
+dt B
+r
+B
+r
+r
+z
+r
+z
+s
+z
+= −
++
+
+
+
+= −
++
+′
++
+
+
+
+
+θ
+θ
+ω
+	
+(15.33)

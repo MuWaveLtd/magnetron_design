@@ -1,0 +1,126 @@
+266 HIGH POWER MICROWAVES
+the effect. The result is that there is effectively a lower bound on the impedance at which a rela-
+tivistic magnetron can operate. Combining Equation 7.30 with Equation 7.8 requires Z >16 Ω 
+for an S-band magnetron. Lovelace and Young derived Equation 7.9 to account for axial cur-
+rent flow, and limited experimental data indicate that this condition is followed for high-power 
+operation.77
+Additional explanations for the lower efficiencies seen in Figure 7.33 include two others we 
+have already discussed: possibly suboptimal extraction methods, a topic that has not yet been 
+fully explored, and downstream efficiency issues with antenna coupling and, if included, mode 
+conversion. In addition, we speculate that nonlinear interactions with electrode plasmas dissi-
+pate energy, although these interactions are not yet understood. Finally, resonators may not be 
+optimally designed at this stage, just as conventional magnetrons were nonoptimal in their initial 
+embodiments.
+The dramatic increase in efficiency when using novel cathode topologies, such as the trans-
+parent cathode, can be attributed to three effects. First, as discussed earlier, we have the three 
+types of priming that the transparent cathode provides: cathode priming, electric priming, and 
+magnetic priming. Second, the first order azimuthal wave electric field, which is responsible 
+for sweeping electrons into spokes, is much stronger for the case of the transparent cathode 
+than for a traditional solid cathode. Third, as was mentioned earlier, not all electrons are prop-
+erly phased to give up their energy into microwaves and those are considered as loss. Using 
+transparent cathode decreases the number of such poorly phased electrons through the cathode 
+priming effect.
+It appears that the relativistic magnetron will soon demonstrate efficiencies comparable with 
+those routinely achieved in conventional magnetrons.
+7.6.3 Frequency Limits
+Relativistic magnetrons have been shown to scale to X-band.22,50 In experiments with the MDO 
+variant, the efficiency in X-band was relatively poor, and given the small size of the device, anode 
+damage severely limited the lifetime, although as described in this chapter, the design was flawed 
+in this experiment.44
+Another drawback is the scaling of the magnetic field with wavelength or frequency that 
+increases the magnetic field requirement. To see this, consider the Buneman–Hartree relation, 
+which we rewrite in the form
+ 
+V
+B
+r
+n
+r
+r
+mc
+e
+a
+c
+a
+ph
+BH
+BH
+=
+−
+
+
+
+
+
+−
+−
+−
+(
+)
+π
+λ
+β
+2
+2
+2
+2
+2
+1
+1
+1
+ 
+(7.31)
+where:
+v
+r
+n
+ph
+a
+n
+= ω
+ is the azimuthal rotation velocity of the operating mode of the magnetron and 
+βph
+ph
+v
+c
+=
+Provided the far right term in parentheses is small compared to the first term, and given that π n is 
+of order unity, we consider the term
+ 
+V
+B
+r
+n
+r
+r
+a
+c
+a
+BH
+BH
+2
+2
+2
+1
+λ
+−
+
+
+
+
+
+ 
+(7.32)
+Therefore, for constant voltage and radial aspect ratio,
+ 
+B
+ra
+BH
+2
+λ
+~ constant 
+(7.33)
+Now, since ra ~λ, BBH ∝1 λ, so for a fixed voltage, higher magnetic fields are required at high 
+frequencies, whereas the anode block becomes smaller. Gap alignment becomes more difficult, and 
+heating and anode erosion become more substantial. The X-band radiator is already quite small 
+(see Figure 7.8), making extrapolation to even shorter wavelengths doubtful.

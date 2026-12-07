@@ -1,0 +1,37 @@
+Emission and Breakdown Phenomena
+722
+the discharge increases the process is limited by space-​charge debunching so that 
+the current saturates [88]. In resonant RF structures saturation may also be caused 
+by detuning of the resonator [87]. A two-​surface multipactor discharge typically 
+involves currents of less than 1 A and voltages of a few hundred volts. The theory 
+of two-​surface multipactor is discussed in Section 18.8.1.
+When a magnetic field is present the electron trajectories are bent by the field 
+so that the impacts made on the surfaces are oblique. This type of discharge 
+can involve impacts on either one or two surfaces. When the primary electrons 
+strike a surface obliquely the peak value of δ is greater than for normal incidence 
+and the range of energies over which δ is greater than unity is increased (see 
+Figure 18.7). Thus crossed-​field multipactor discharges can occur at much higher 
+energies than the simple multipactor and they are, in consequence, potentially 
+much more damaging. The theory of multipactor in crossed fields is discussed 
+in Section 18.8.3. Because strong magnetic fields are used to focus linear-​beam 
+tubes it is quite possible for the conditions for crossed-​field multipactor to exist 
+somewhere within the tube. The manufacturer will normally have taken steps to 
+ensure that this is not the case. However, if the magnetic field around the tube is 
+disturbed in any way, for example by the field of a circulator, then it is possible 
+for a destructive discharge to occur. It is also possible for multipactor discharges 
+to occur on ceramic surfaces such as vacuum windows where surface charging 
+produces a static electric field [87]. A discharge of this kind changes the match 
+of the window and the energy transferred may be sufficient to crack the ceramic.
+It is probable that multipactor discharges occur in most vacuum tubes. They 
+have been observed in klystrons [86, 89] and magnetrons [90]. They also occur in 
+transmission lines of many kinds including rectangular waveguides [91, 92] and 
+coaxial lines [93, 94], and in components such as windows [95, 96] and filters [97]. 
+Signs of multipactor discharges include heating, and the emission of light and 
+X-​rays. They are sources of noise, and can produce appreciable changes in the 
+RF performance of a tube by loading the RF circuit. The energy transferred to the 
+surfaces by the impact of electrons can cause window failure, and local outgassing, 
+which may lead to the formation of arcs. Multipactor discharges can sometimes 
+be suppressed by changing the shapes of surfaces, by surface coatings to reduce 
+the secondary electron yield, and by the imposition of static electric and magnetic 
+fields [86, 87, 98].
+Figure 18.16:  Principle of the two-​surface multipactor discharge.

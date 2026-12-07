@@ -1,0 +1,117 @@
+Simple Magnetron Models
+607
+Then anode current is given by
+	
+I
+n
+r L
+E
+B d
+a
+b b
+a
+z
+=
+′
+′
+′
+⌠
+⌡
+ρ
+θ
+θ
+θ
+θ
+1
+2
+	
+(15.98)
+where the integration is carried out over the angles for which current can flow to a 
+spoke. Three different methods for determining this range of angles are described 
+in the sections which follow. This model suffers from the difficulty that, because 
+there is no radial current within a zero-order hub, the electrons must be assumed 
+to diffuse through the hub from the surface of the cathode. It also assumes that 
+the charge density in the hub is not perturbed by the RF field of the anode. The 
+calculation in (15.98) avoids the assumptions about the shape of the spoke made 
+in [13].
+An alternative model of the space-​charge hub, suggested by the results obtained 
+by McDowell [56], is to assume that the electrons in the hub follow first-order 
+Slater orbits which start from the cathode and return to it. The radius of the hub 
+and the angular velocities of the electrons on its surface are close to those of a 
+zero-order hub. However, the radial electrostatic field is reduced so that the elec-
+trons experience a net inward force. When their tangential velocities are reduced, 
+by interaction with the RF electric field, they can move outwards into the spokes. 
+If it is assumed that the total cathode emission is the maximum possible for a 
+given ratio r r
+b
+c
+(
+), then the cathode current in a cut-​off diode is approximately 
+0.35 of the space charge limited current in the absence of a magnetic field (see 
+Figure 8.13). When the diode is just conducting, the fraction is 0.7 because no 
+electrons return to the cathode and the cathode current is doubled for given space 
+charge. Thus, if the space-​charge hub is essentially the same as that in a diode at 
+the point of cut off, the charge density and the electrostatic potential are cylindri-
+cally symmetrical, so we can write
+	
+1
+2
+0 7
+−
+(
+)
++
+≈
+α
+α
+I
+I
+I
+c
+c
+CL
+.
+,	
+(15.99)
+where ICL is determined using the Child–​Langmuir law (5.70). Note that this 
+assumes that the current density has azimuthal variation because the hub is cut off 
+between the spokes but not at their bases. The multiplying constant on the right-​
+hand side can be determined more precisely from r r
+b
+c , if necessary (see Figure 8.13 
+with ra set to the hub radius). The fraction of the cathode current which flows to 
+the anode (
+)
+1−α is obtained from the range of angles over which current can enter 
+the spokes so that
+	
+α
+θ
+θ
+π
+= −
+′ −′
+(
+)
+1
+2
+2
+1
+n
+.	
+(15.100)
+From (15.99) the current drawn from the cathode is
+	
+I
+I
+c
+CL
+≈
++
+0 7
+1
+.
+.
+α
+	
+(15.101)

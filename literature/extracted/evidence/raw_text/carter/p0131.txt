@@ -1,0 +1,83 @@
+Resonators
+96
+96
+these parameters to be calculated from the circuit parameters and vice versa. It 
+should be noted that QU is the only parameter which depends upon the properties 
+of the material from which the cavity is constructed. The resonant frequency and 
+the R Q of a cavity resonator therefore depend only upon its geometry.
+The amplitude of the cavity impedance Z is readily derived from (3.5) as
+	
+Z
+R
+Q
+c
+U
+=
++
+−
+
+
+
+
+1
+1
+2
+0
+0
+2
+ω
+ω
+ω
+ω
+.	
+(3.8)
+Figure 3.3 shows the amplitude of the normalised impedance Z Rc in decibels 
+as a function of normalised frequency and QU (see Worksheet 3.1). When the fre-
+quency of the signal applied to the circuit is equal to the resonant frequency the 
+impedance is purely resistive and equal to Rc. It is clear from (3.8) that Z
+Rc
+<
+ at 
+all other frequencies and that the width of the curve decreases as QU increases. This 
+relationship is usually expressed in terms of the width of the curve at the points 
+which are 3 dB below the peak amplitude. Then found that
+	
+QU = ω
+ω
+0
+2∆
+,	
+(3.9)
+where Z
+R
+=
+2 when ω
+ω
+ω
+=
+±
+0
+∆ provided that ∆ω
+ω
+
+0. Modern test equipment 
+can display the response curve with the vertical scale in decibels as shown in Figure 3.3. 
+This makes it easy to measure the unloaded Q factor of a resonator (see also Section 3.7).
+From (3.7) we see that to obtain a high unloaded Q factor the circuit must have 
+a high shunt resistance (i.e low loss) and that leads to a useful alternative definition 
+of QU. When an alternating voltage V
+V
+t
+=
+0 cosω is applied to the terminals of the 
+circuit shown in Figure 3.2(b) the maximum energy stored in the capacitor is
+	
+W
+CV
+= 1
+2
+0
+2.	
+(3.10)
+Figure 3.3:  Amplitude of the impedance of a parallel resonant circuit as a function of 
+normalised frequency and QU.

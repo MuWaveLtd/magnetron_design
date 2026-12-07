@@ -1,0 +1,58 @@
+234 HIGH POWER MICROWAVES
+ •
+The cathode, which is separated by a gap from the anode structure. The application of a large 
+voltage across the gap causes the explosive emission of electrons from a plasma layer created 
+on the cold cathode (see Chapter 5).
+ •
+The interaction region between the cathode and anode, which during operation contains the 
+drifting electrons.
+ •
+The anode and the cavity structure that, together with the dimensions of the interaction region 
+between the anode and cathode, plays the primary role in determining the operating frequen-
+cies and output modes. The axial length of the device and any cavities at the end of the device 
+play a secondary role in determining the frequency.
+ •
+An applied axial magnetic field Bz, which must be strong enough to prevent electrons from 
+immediately crossing the A-K gap, but not so strong that the azimuthal drift velocity of the elec-
+trons, which scales roughly as 1 Bz, is too slow to allow the resonance described in Equation 7.2.
+Microwaves are extracted either axially, on the side opposite the pulsed power feed to the device, 
+or radially from one or more of the anode cavities. The configuration of a CFA is similar in basic 
+concept to that of a magnetron, as we can see in the schematic of Figure 7.2, which shows a coaxial 
+CFA with a second cavity located outside of the inner, vane-loaded microwave cavity. In detail, 
+however, there are several additional differences in this amplifying device: microwaves are fed 
+in through one cavity and then circulate around to be extracted at higher amplitude from another 
+cavity; an absorbing sever between the input and output feeds prevents the microwaves from going 
+around a second time; and the number of vanes is greater than that for many relativistic magnetrons.
+A MILO, depicted schematically in Figure 7.3, differs in two ways. First, it is a linear device 
+with an azimuthal, rather than axial, magnetic field, so that the electrons and microwaves propagate 
+axially rather than azimuthally. Second, there is no external magnetic field; the magnetic field is 
+created by axial current flow in the device.
+Electrons emitted from the cathode into the interaction region initially form a layer of elec-
+trons that drift azimuthally in the magnetron and CFA, and axially in the MILO. To understand 
+the mechanism by which electrons in this layer transfer their energy to the microwaves, consider 
+the two test electrons in Figure 7.4, labeled A and B.19 For simplicity, the geometry is planar and 
+the microwave fields are those of the π-mode, which reverses phase from one cavity to the next. 
+To be resonant, the electromagnetic wave has a phase velocity that is about the same as the initial 
+drift velocity of the electrons. To start with, both electrons execute E
+B
+0×
+0 drifts in which the forces 
+due to the applied electric and magnetic fields cancel. The combination of the microwave electric 
+field component, E1, and the applied magnetic field, B0, affects each electron in four ways. First, E1 
+decelerates A and accelerates B. Second, E
+B
+1
+0
+×
+ pushes A toward the anode and B away from the 
+anode. Third, because the microwave fields are stronger near the slow wave structure (SWS) at 
+the anode, A is decelerated even more near the anode, while B is accelerated less as it approaches 
+the smooth cathode. Fourth, as A approaches the anode, it loses potential energy, which is con-
+verted to microwave energy, while B gains potential energy, which is supplied by the microwave 
+rv
+rc
+ra
+ψ
+FIGURE 7.1
+Basic configuration of a cylindrical magnetron: rc and ra are the cathode and anode radii, and rv is 
+the vane radius.

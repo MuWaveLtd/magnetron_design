@@ -1,0 +1,28 @@
+Magnetrons
+628
+[56]	 H. L. McDowell, ‘Magnetron simulations using a moving wavelength computer code’, 
+IEEE Transactions on Plasma Science, vol. 26, pp. 733–​754, 1998.
+[57]	 H. L. McDowell, ‘Magnetron simulations using a multiple wavelength computer code’, 
+IEEE Transactions on Plasma Science, vol. 32, pp. 1160–​1170, 2004.
+[58]	 H. W. Welch and W. G. Dow, ‘Analysis of synchronous conditions in the cylindrical 
+magnetron space charge’, Journal of Applied Physics, vol. 22, pp. 433–​438, 1951.
+[59]	 J. F. Hull, ‘Crossed-​field electron interaction of the distributed-​emission space-​charge-​
+limited type’, IRE Transactions on Electron Devices, vol. 8, pp. 309–​323, 1961.
+[60]	 S. Riyopoulos, ‘Magnetron theory’, Physics of Plasmas, vol. 3, pp. 1137–​1161, 1996.
+[61]	 S. Riyopoulos, ‘New improved formulas for magnetron characteristic curves’, IEEE 
+Transactions on Plasma Science, vol. 26, pp. 755–​766, 1998.
+[62]	 E.-​Q. Zhang, ‘On the magnetron cathode’, IEEE Transactions on Electron Devices, vol. 
+33, pp. 1383–​1384, 1986.
+[63]	 J. Feinstein, ‘Planar magnetron theory and applications’, in E. Okress, ed., Crossed-​
+Field Microwave Devices, vol. 1. New York: Academic Press, 1961.
+[64]	 A. M. Clogston, ‘Principles of design’, in G. B. Collins, ed., Microwave Magnetrons. 
+New York: McGraw-​Hill, pp. 401–​459, 1948.
+[65]	 J. R. G. Twisleton, ‘Twenty-​kilowatt 890 Mc/​s continuous-​wave magnetron’, Proceedings 
+of the Institution of Electrical Engineers, vol. 111, pp. 51–​56, 1964.
+[66]	 C. Shibata et al., ‘High-​power (500 kW) c.w. magnetron for industrial heating’, Electrical 
+Engineering in Japan, vol. 111, pp. 94–​100, 1991.
+[67]	 A. M. Cripps and P. A. Jerram, ‘X-​band linear accelerator magnetrons’, in 19th European 
+Microwave Conference, pp. 1086–​1090, 1989.
+[68]	 G. R. Feaster, ‘The cathode’, in E. Okress, ed., Crossed-​Field Microwave Devices, vol. 1. 
+New York: Academic Press, pp. 113–​140, 1961.
+[69]	 J. M. Osepchuk, ‘Private communication’, 2016.

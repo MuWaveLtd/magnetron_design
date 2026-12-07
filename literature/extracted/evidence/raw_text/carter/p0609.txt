@@ -1,0 +1,106 @@
+Magnetrons
+574
+so that a plane of constant phase rotates about the axis with angular velocity ωs. When 
+oscillations are just able to start, the RF field of the anode is negligible, the velocities 
+of the electrons are tangential to the surface of the anode and synchronous with the 
+wave. Then, using the principle of conservation of energy, the anode voltage is
+	
+V
+m
+e ra
+s
+0
+0
+2
+2
+2
+=
+ω .	
+(15.22)
+This is the Characteristic Voltage which is the least anode voltage for which oscilla-
+tions are possible. Since the diode is just cut off the corresponding magnetic field is 
+obtained by substituting V0 in (15.1) and setting r
+ra
+=
+ to give
+	
+B
+m
+e
+r
+r
+s
+c
+a
+0
+0
+2
+2
+2
+1
+1
+=
+⋅
+−
+(
+)
+ω
+	
+(15.23)
+This is known as the Characteristic Field. The point B V
+0
+0
+,
+(
+) lies on the Hull cut-​off 
+curve (8.59) so that
+	
+V
+e
+m B r
+r
+r
+a
+c
+a
+0
+0
+0
+2
+2
+2
+2
+2
+8
+1
+=
+−
+
+
+
+.	
+(15.24)
+Dividing (15.1) by (15.24) the Hull cut-​off curve can be expressed as
+	
+V
+V
+B
+B
+b
+z
+0
+2
+0
+2
+=
+,	
+(15.25)
+where Vb is the potential at the surface of the space-​charge hub. If the magnetic 
+field is increased, the diode is more strongly cut off, and the radius of the hub 
+decreases.
+Figure 15.8:  RF electric field of a 12-​cavity magnetron anode operating in the π-​mode 
+when r
+r
+a
+c
+= 2 .

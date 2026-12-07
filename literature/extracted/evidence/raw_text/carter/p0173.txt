@@ -1,0 +1,142 @@
+Slow-Wave Structures
+138
+138
+Making use of the variation with z and t defined in (4.3)
+	
+A
+v
+V
+z
+p
+=
+ω
+β0
+0
+2
+,	
+(4.14)
+where vp0 is the phase velocity of the TEM wave on the unmodified structure. 
+Substituting for Az in (4.11) gives
+	
+E
+a
+j
+v
+v
+V
+z
+p
+p
+( ) =
+−
+
+
+
+
+β0
+2
+0
+2
+1
+.	
+(4.15)
+It is usually the case that v
+v
+p
+p
+
+0 and then (4.10) is a satisfactory approximation. 
+We can define an impedance which relates the strength of the electric field to the 
+power flow in the structure  P
+( ) by
+	
+Z
+E
+a
+P
+v
+v
+Z
+S
+z
+p
+p
+c
+=
+( )
+=
+−
+
+
+
+
+2
+2
+2
+0
+2
+2
+2
+1
+β
+.	
+(4.16)
+This impedance, which we will call the surface impedance, is the impedance pre-
+sented to the current that is induced in the slow-​wave structure by the beam. When 
+v
+v
+p
+p
+
+0 the surface impedance is equal to the characteristic impedance of the struc-
+ture. An indication of the strength of the interaction between the wave on the struc-
+ture and an electron beam is provided by the Pierce Impedance defined in terms of 
+the electric field on the axis by
+	
+Z
+E
+P
+Z
+I
+a
+P
+z
+S
+=
+( )
+=
+(
+)
+0
+2
+2
+0
+2
+0
+0
+2
+β
+γ
+.	
+(4.17)
+A simple slow-​wave structure supporting the TM01 mode can be made by lining a 
+circular metallic waveguide with dielectric. Then, referring to Figure 4.1, it is neces-
+sary for the outer (dielectric) region to support a travelling electromagnetic wave. 
+Because the velocity of this wave is less than that of light the fields in the inner 
+(vacuum) region are evanescent and decay towards the axis as shown in Figure 4.2. 
+Experimental devices incorporating this kind of slow-​wave structure have been con-
+structed [7]. The threshold velocity for a growing wave (Cerenkov) interaction is c
+rε 
+so that a device with a relative permittivity of the order of 10 gave maximum gain at 
+a beam voltage of 160 kV. A device using a multi-​layer photonic band-​gap structure 
+with a beam voltage of 110 kV is described in [8, 9]. This type of slow-​wave structure 
+has poor thermal dissipation making it unsuitable for continuous high power oper-
+ation. There is also the possibility that static charge may accumulate on the dielectric 
+surface leading to electric breakdown or disruption of the electron beam.
+Another type of uniform slow-​wave structure is the sheath helix in which dielec-
+tric material in the outer region supports a helically conducting surface at r
+a
+=
+. 
+Such a material could be manufactured by arranging insulated metal wires side by 
+side in a strip and then winding the strip helically around a cylindrical mandrel. 

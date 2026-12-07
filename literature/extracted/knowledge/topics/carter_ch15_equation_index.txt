@@ -1,0 +1,65 @@
+CARTER CHAPTER 15 — EQUATION IDENTIFIER INDEX
+
+Source:
+  R. G. Carter, Microwave and RF Vacuum Electronic Power Sources,
+  Chapter 15, "Magnetrons" (Cambridge University Press).
+
+Scope:
+  This is an equation-number and page index only. It does not contain
+  formulas, transcriptions, interpretations, or a verification of the
+  equations' mathematics.
+
+Page convention:
+  PDF page numbers are 1-based. In this chapter, the printed page number
+  is PDF page minus 35. Each line gives printed page first, then PDF page.
+  The page listed is where the equation label appears in the source PDF.
+  Repeated in-text references to an equation are not listed as additional
+  source locations.
+
+Identifiers by source page:
+
+  Printed p. 569 (PDF p. 604): (15.1), (15.2), (15.3), (15.4)
+  Printed p. 570 (PDF p. 605): (15.5), (15.6), (15.7)
+  Printed p. 571 (PDF p. 606): (15.8), (15.9), (15.10), (15.11), (15.12)
+  Printed p. 572 (PDF p. 607): (15.13), (15.14), (15.15), (15.16), (15.17), (15.18)
+  Printed p. 573 (PDF p. 608): (15.19), (15.20), (15.21)
+  Printed p. 574 (PDF p. 609): (15.22), (15.23), (15.24), (15.25)
+  Printed p. 575 (PDF p. 610): (15.26), (15.27), (15.28), (15.29), (15.30), (15.31), (15.32), (15.33)
+  Printed p. 576 (PDF p. 611): (15.34), (15.35), (15.36), (15.37), (15.38), (15.39), (15.40)
+  Printed p. 578 (PDF p. 613): (15.41), (15.42)
+  Printed p. 579 (PDF p. 614): (15.43), (15.44)
+  Printed p. 580 (PDF p. 615): (15.45), (15.46), (15.47), (15.48), (15.49)
+  Printed p. 581 (PDF p. 616): (15.50), (15.51)
+  Printed p. 582 (PDF p. 617): (15.52), (15.53), (15.54), (15.55), (15.56)
+  Printed p. 584 (PDF p. 619): (15.57), (15.58), (15.59)
+  Printed p. 585 (PDF p. 620): (15.60), (15.61), (15.62), (15.63), (15.64), (15.65), (15.66)
+  Printed p. 586 (PDF p. 621): (15.67), (15.68)
+  Printed p. 587 (PDF p. 622): (15.69), (15.70)
+  Printed p. 588 (PDF p. 623): (15.71), (15.72), (15.73), (15.74), (15.75), (15.76), (15.77)
+  Printed p. 589 (PDF p. 624): (15.78), (15.79), (15.80), (15.81), (15.82)
+  Printed p. 590 (PDF p. 625): (15.83), (15.84), (15.85), (15.86)
+  Printed p. 591 (PDF p. 626): (15.87)
+  Printed p. 597 (PDF p. 632): (15.88)
+  Printed p. 598 (PDF p. 633): (15.89)
+  Printed p. 599 (PDF p. 634): (15.90), (15.91), (15.92), (15.93)
+  Printed p. 606 (PDF p. 641): (15.94), (15.95), (15.96), (15.97)
+  Printed p. 607 (PDF p. 642): (15.98), (15.99), (15.100), (15.101)
+  Printed p. 608 (PDF p. 643): (15.102), (15.103), (15.104)
+  Printed p. 609 (PDF p. 644): (15.105), (15.106), (15.107), (15.108), (15.109), (15.110)
+  Printed p. 610 (PDF p. 645): (15.111), (15.112), (15.113), (15.114), (15.115), (15.116), (15.117), (15.118), (15.119)
+  Printed p. 611 (PDF p. 646): (15.120), (15.121), (15.122), (15.123)
+  Printed p. 612 (PDF p. 647): (15.124), (15.125)
+  Printed p. 614 (PDF p. 649): (15.126), (15.127), (15.128)
+  Printed p. 616 (PDF p. 651): (15.129), (15.130), (15.131)
+  Printed p. 617 (PDF p. 652): (15.132), (15.133), (15.134)
+  Printed p. 618 (PDF p. 653): (15.135), (15.136), (15.137), (15.138), (15.139), (15.140)
+  Printed p. 619 (PDF p. 654): (15.141), (15.142)
+  Printed p. 620 (PDF p. 655): (15.143), (15.144), (15.145)
+  Printed p. 621 (PDF p. 656): (15.146)
+  Printed p. 622 (PDF p. 657): (15.147), (15.148), (15.149), (15.150), (15.151), (15.152), (15.153), (15.154)
+  Printed p. 623 (PDF p. 658): (15.155), (15.156)
+
+Extraction note:
+  Equation numbers were located in the original PDF by searching for the
+  numbered labels near the right margin. This index does not claim that
+  any equation has been transcribed or mathematically verified.

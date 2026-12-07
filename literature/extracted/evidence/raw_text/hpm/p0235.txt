@@ -1,0 +1,52 @@
+232 HIGH POWER MICROWAVES
+Relativistic CFAs are the least mature of the high-power crossed-field devices. In fact, a 
+ single very preliminary exploration of such a device based on a secondary-emission cathode was 
+plagued with problems and terminated without achieving its original output power specification 
+of 300 MW.
+Finally, the RPM is a crossed-field device that combines the advantages of high-efficiency 
+recirculating devices with those of planar devices, that is, both large-area cathode (high current) 
+and anode (improved thermal management). Additionally, the magnetic-field volume of the RPM 
+scales with number of cavities N as compared with N2 for the cylindrical magnetron. There are two 
+embodiments of the RPM: (1) one with an axial magnetic field and a radial electric field and (2) one 
+with a radial magnetic field and an axial electric field.
+The majority of this chapter will be devoted to either the general features of crossed-field 
+devices or the specific features of magnetrons. MILOs and, more briefly, CFAs and RPMS will be 
+treated in three sections near the end of the chapter.
+7.2 HISTORY
+Arthur Hull invented the magnetron in 1913, and devices built on his original principles in the 
+1920s and 1930s reached power levels of about 100 W. In 1940, Postumus suggested the use of a 
+solid copper anode, an innovation independently invented and realized also by the English Boot and 
+Randall6,7 and also claimed by the Soviets Alekseev and Malairov.8 The initial Boot and Randall 
+magnetron achieved 10 kW and was quickly engineered into an operational device.9 In August 1940, 
+Sir Henry Tizard10 led a team of scientists from the United Kingdom on a mission to the United 
+States, which was the springboard for critical new weapons and defense systems for World War II 
+based on the cavity magnetron, recently developed in Britain. The subsequent intense technological 
+development of the magnetron occurred at the MIT Radiation Laboratory and other institutions, as 
+described in Collins’ classic Microwave Magnetrons.11 Over the course of the war, millions of mag-
+netrons were produced, and magnetron-driven radar probably had a greater impact on the war than 
+any other technology invented in World War II, more so than even the atomic bomb.
+Postwar development was equally fast paced in the 1960s, with the development of mode 
+selection techniques such as strapping (shifting the frequency spectrum by connecting alternate 
+resonators, thus preventing mode hopping) and the rising-sun geometry (alternating between two 
+different resonator shapes to separate the modes in frequency). A new generation of high-power, 
+frequency-agile magnetrons was introduced for electronic warfare applications. The coaxial mag-
+netron introduced by Feinstein and Collier allowed stable tuning by use of a cavity surrounding 
+the magnetron resonator.12 The French introduced the magnetron injection gun (MIG), now used 
+extensively in gyrotrons, to drive a magnetron by a beam injected from outside the resonator. The 
+inverted magnetron, with the cathode on the outside of the device and the anode on the inside, was 
+also introduced. Gradual improvement in the understanding of magnetron operation eventually led 
+to the crossed-field amplifier, in which gains of 10–20 dB are achieved at power levels of 1 MW or 
+more, with amplification bandwidths of about 10%. Okress documented the state of conventional 
+magnetron development at this time in the two-volume Cross-Field Microwave Devices.13
+The relativistic magnetron was developed as a direct extrapolation of the cavity magnetron, 
+driven at higher currents by pulsed power and cold-cathode technology. Relativistic magnetron 
+is, in fact, a high-current extension of the conventional magnetron, wherein relativistic voltages 
+are necessary to produce the currents. Bekefi and Orzechowski developed the first such devices 
+in 1976,14 and the most powerful was the six-vane A6, described extensively by Palevsky and 
+Bekefi.15 Whereas conventional devices had reached powers of about 10 MW, the first relativis-
+tic device produced 900 MW, generating great interest in the United States and Soviet Union. 
+Substantial improvements in the capabilities of magnetrons in the 1980s pushed peak pow-
+ers up to several gigawatts. Frequencies extended from the original S-band device upward to 
+X-band and downward to L-band. The original devices were single-shot and not cooled, but 
+cooled devices have been operated repetitively at hundreds of megawatts peak power and aver-
+age powers well above a kilowatt. Microwave pulse duration is typically 30 ns, but operation 

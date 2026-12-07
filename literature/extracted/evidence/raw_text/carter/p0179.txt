@@ -1,0 +1,50 @@
+Slow-Wave Structures
+144
+14
+the wall experiences the instantaneous field in each gap as it passes it. The phase 
+relationship between the gaps is therefore perceived as that of the space harmonic 
+whose phase velocity is equal to the velocity of the electron. This is an example of 
+the aliasing that occurs when waveforms which are periodic in time are sampled 
+periodically [12].
+In Figure  4.6 the range −
+≤
+≤
+π
+β
+π
+p
+p is known as the First Brillouin Zone, 
+while π
+β
+π
+p
+p
+≤
+≤2
+ is the Second Brillouin Zone, and so on. It can be seen that 
+the dispersion diagram in the range 0 ≤
+≤
+β
+π p is repeated periodically in both 
+directions. Thus it is often sufficient to plot the dispersion diagram only in this 
+range. A diagram of this kind is called a reduced zone diagram. We have seen that if 
+the transmission line has periodic discontinuities with spacing p then the forward 
+and backward waves are coupled together and stop bands occur. It is easy to see 
+that these are caused by the cumulative addition of waves reflected from the discon-
+tinuities when the electrical length from one discontinuity to the next, and back, is 
+equal to a whole number of wavelengths. Thus coupling between the modes can 
+occur when β
+π
+= ± n
+p where n is an integer. Examples of this will be shown in later 
+sections.
+It is common in the literature to find references to ‘forbidden regions’ in the 
+dispersion diagrams. These occur when a slow-​wave structure is not surrounded 
+by a conducting wall. It then radiates energy into space when the phase velocity 
+of a space harmonic exceeds the velocity of light, as it may at some frequencies. 
+When the structure is contained within a conducting wall, waves that propagate 
+with phase velocities greater than c do not radiate energy and there are no forbid-
+den regions. All the structures to be discussed in this chapter are contained within 
+metal walls.
+Figure 4.6:  Dispersion diagram for space harmonic waves on a dispersionless periodic slow-​
+wave structure.

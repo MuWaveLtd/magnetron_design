@@ -1,0 +1,77 @@
+Resonators
+98
+98
+3.2.2	
+External Loading of Resonant Circuits
+When resonant structures are used in microwave tubes their properties are usually 
+modified by the presence of electrons within them, by connections to external wave-
+guides, or both. The ways in which these effects influence the behaviour of a tube 
+differ somewhat between different types of tubes. We will therefore defer a detailed 
+examination of electron loading and external loading effects to the discussions of 
+particular types of tube. For our present purposes it is sufficient to consider the 
+effect on a resonator when it is connected to an external circuit comprising a resis-
+tor and a reactor in parallel as shown in Figure 3.5. This circuit can represent the 
+combined effects of electron loading and external loading, including any imped-
+ance transformer between the resonator and the external circuit. The admittance of 
+this circuit, measured at its terminals, is
+	
+Y
+R
+j C
+j L
+R
+jB
+c
+E
+E
+=
++
++
++
++
+1
+1
+1
+ω
+ω
+.	
+(3.17)
+At resonance the sum of the susceptances is zero. Thus the susceptance jBE of 
+the load modifies the resonant frequency. This effect is usually quite small and it can 
+generally be compensated for, if necessary, by provision of an adjustable tuning ele-
+ment in the resonator. It manifests itself in klystrons as a small shift in the frequency 
+of the cavities when the beam is turned on, and in magnetrons as frequency pushing 
+and pulling (see Chapters 13 and 15). The effect of the load resistance is usually 
+more significant because it may alter the Q of the circuit considerably. If we assume 
+that the resonant frequency is unchanged then the Q factor is now
+	
+1
+1
+1
+1
+1
+0
+Q
+L R
+R
+Q
+Q
+L
+c
+E
+U
+E
+=
++
+
+
+
+=
++
+ω
+,	
+(3.18)
+where QL is the loaded Q of the resonator, and QU is the unloaded Q given by (3.7). 
+QE, known as the external Q, is the Q factor which would be measured if the only 
+Figure 3.4:  Phase of the impedance of a parallel resonant circuit as a function of normalised 
+frequency and QU.

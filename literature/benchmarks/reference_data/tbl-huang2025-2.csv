@@ -1,0 +1,8 @@
+ref,year,magnetron,nominal_freq_GHz,power_output,injection_ratio,locked_frequency,locked_bandwidth
+[45],1990,Oven magnetron,2.45,500 W,30 dB,,
+[61],2000,2M236,2.45,Over 600 W,-30 dB,,1.5 MHz
+[67;68],2016,Nanjing Sanle 15 kW magnetron,2.45,Over 12.9 kW,About 0.11,2.438-2.4432 GHz,2-5 MHz
+[70],2017,Nanjing Sanle 20 kW magnetron,2.45,Adjustable,(0.005-0.12 kW)/19.1 kW,2.439-2.4515 GHz,11.7-2.4 MHz
+[69],2020,Panasonic M5802-KRSC1,5.8,752-768 W; 324-344 W,0.0075-0.15,,About 0~25 MHz
+[65],2021,Nanjing Sanle 20 kW magnetron,2.45,10-18.3 kW,0.003 kW/18.3 kW With Load-Pull,2446 MHz@11.2 kW; 2447.5 MHz@18.3 kW,3.4-3.9 MHz
+[11],2024,Panasonic,5.8,,10 W/300 W,5.782 GHz,

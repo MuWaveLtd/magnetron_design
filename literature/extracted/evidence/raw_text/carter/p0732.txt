@@ -1,0 +1,116 @@
+Emission of Electrons from Metal Surfaces
+697
+The theoretical value of the constant A0 is
+	
+A
+m ek
+h
+0
+0
+2
+3
+4
+120
+=
+=
+π
+A cm K
+2
+2
+−
+−	
+(18.5)
+where h is Planck’s constant h =
+×
+(
+)
+−
+6 626
+10 34
+.
+J s . The probability that an elec-
+tron will be reflected at the surface is negligible because of the smooth variation of 
+potential outside the metal (see Figure 18.1). The work functions of metals depend 
+upon temperature, and this can be modelled by rewriting (18.4) as
+	
+J
+A T
+T
+kT
+=
+−
++
+(
+)
+0
+2 exp
+,
+φ
+α
+	
+(18.6)
+where α is the temperature coefficient of the work function. Taking the logarithm 
+of (18.6) we obtain
+	
+ln
+ln
+ln
+,
+J
+T
+A
+k
+kT
+A
+kT
+R
+2
+0
+
+
+
+=
+−
+−
+=
+−
+α
+φ
+φ 	
+(18.7)
+so that a plot of ln J T 2
+(
+) against 1 T is a straight line from which the constants AR 
+and φ can be determined. The current density measured is affected by a number of 
+factors:
+•	 The apparent work function increases if there is negative space-​charge close to 
+the surface. This is the case with space-​charge limited emission when a virtual 
+cathode is formed (see Section 5.3).
+•	 The apparent work function decreases with increasing external field strength (see 
+Section 18.2.2).
+•	 The value of φ depends of the crystallographic plane of the emitting surface
+•	 The work function is strongly affected by small quantities of adsorbed gases [4].
+•	 The effective area of the emitting surface is not normally equal to the actual 
+surface area.
+Thus considerable care must be exercised in making experimental measurements 
+of the properties of thermionic emitting surfaces. Nevertheless it is found that the 
+properties of nearly all surfaces can be represented by (18.4) when A0 is replaced 
+by values of AR determined by experiment [2, 5]. Practical thermionic cathodes are 
+discussed in Section 18.5.
+18.2.2	
+Field-​Enhanced Emission (the Schottky Effect)
+When the emitting surface forms the cathode of a plane-​parallel diode then the 
+potential outside the metal is given by
+	
+V
+e
+x
+x
+d Va
+=
++
+16
+0
+πε
+,	
+(18.8)

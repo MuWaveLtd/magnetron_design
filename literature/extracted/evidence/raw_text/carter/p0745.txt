@@ -1,0 +1,44 @@
+Emission and Breakdown Phenomena
+710
+the tungsten to form tungsten carbide [2, 57]. The tungsten is doped with small 
+grains of thorium oxide, which react with the tungsten carbide to replenish the free 
+thorium on the surface of the filament. This type of emitter is used in triodes and 
+tetrodes and in magnetrons for industrial heating and microwave ovens [58].
+18.5.2	
+Oxide Cathodes
+Cathodes having lower work functions than metallic emitters and, therefore, 
+lower operating temperatures can be made using oxides of certain elements. 
+Oxide cathodes are made by painting, or spraying, a coating onto a metal base. 
+The coating is usually a mixture of the carbonates of barium, strontium, and cal-
+cium with a molar ratio (50–​58%):(38–​45%):(4–​8%) [2, 59]. The surface is acti-
+vated during the evacuation of the tube by heating it to convert the carbonates to 
+oxides, giving a surface whose work function is between 1.2 and 1.8 eV. The DC 
+current density of a conventional oxide cathode, with a life in excess of 10,000 h, 
+is up to 1 A cm−2 but higher currents can be obtained for short-​pulse, low duty 
+cycle operation [13]. The DC current density is limited by the high resistivity of 
+the oxide layer. Oxide cathodes are easily poisoned and must be kept in high vac-
+uum conditions once they have been activated. Problems may also be caused by 
+poor adhesion of the oxide layer to the metal base. Because oxide cathodes are 
+simple and inexpensive to manufacture they are a continued subject of research 
+[2, 13, 59].
+18.5.3	
+Dispenser Cathodes
+The cathodes generally used in microwave tubes are dispenser cathodes in which 
+the active materials are held within a porous metal matrix [2, 6]. In these cathodes 
+the active material stored in the matrix can diffuse to the surface and replace that 
+lost by evaporation. Dispenser cathodes have work functions of 1.8–​2.1 eV but 
+do not suffer from the problem of high resistivity which limits the usefulness of 
+oxide cathodes. Many different types of dispenser cathode have been invented and 
+details can be found in the literature. The three main arrangements are shown in 
+Figure 18.11. The essential component in all three is a porous metal matrix which 
+is commonly made by sintering tungsten powder. The simplest arrangement is the 
+impregnated cathode in Figure 18.11(a) in which the matrix is impregnated with a 
+BaO:CaO:Al2O3 mixture in proportions such as 5:3:2 (the Phillips B cathode), or 
+4:1:1 (the S cathode). The life of the cathode can be greatly increased by adding a 
+reservoir of BaO behind the tungsten plug to form the reservoir cathode shown in 
+Figure 18.11(b). This arrangement is especially useful for space tubes where very 
+long life is essential. In the third arrangement a surface layer having a thickness of 
+about 0.5 µm is added to the tungsten plug as shown in Figure 18.12(c). This layer, 
+which is commonly an osmium–​ruthenium alloy, reduces the work function of the 
+surface allowing operation at a lower temperature and thus extending the cathode 
+life (the M cathode).

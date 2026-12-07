@@ -1,0 +1,39 @@
+Planar Slow-Wave Structures
+151
+151
+where β
+φ
+0 p =
+. The surface impedance of the line at x = 0 is given by
+	
+Z
+E
+P
+S
+z
+=
+(
+)
+0
+2
+0
+2
+0
+2
+,
+.
+φ
+β
+	
+(4.63)
+The results obtained from this equation are of the same magnitude as those 
+in [15] but the curve given there is probably wrong. The results of experi-
+mental measurements made on the same structure by covering it with a thin 
+dielectric sheet are rather different but difficult to reproduce theoretically (see 
+Worksheet 4.2) [19]. Practical examples of meander line slow-​wave structures 
+are given in [20–​23].
+Figure 4.11:  Dispersion diagram of a meander line slow-​wave structure showing propagation 
+along uncoupled lines (dashed) and experimental points for comparison
+(copyright 1974 IEEE, reproduced, with permission, from [15]).
+Figure 4.12:  Distribution of the z component of the electric field in a meander line slow-​wave 
+structure.

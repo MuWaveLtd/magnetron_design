@@ -1,0 +1,113 @@
+The Cylindrical Magnetron Diode
+305
+305
+r r
+a
+c = 1 1. and that it increases as r r
+a
+c increases. However, r r
+a
+c > 1 1. in most crossed-​
+field devices, so the use of the equation for planar geometry, as an approximation, 
+is hardly ever valid.
+8.5	
+The Cylindrical Magnetron Diode
+The behaviour of a cylindrical magnetron diode close to cut-​off resembles that of 
+the planar diode described in Section 8.3, but with some important differences. This 
+problem was studied in [4, 10–​11]. The equation of motion (8.53) can be written 
+using (8.56) in terms of normalised parameters as
+	
+d R
+d
+R
+R
+Er
+2
+2
+3
+1
+τ
+=
+−
++
+′,	
+(8.73)
+where R
+r rc
+=
+, τ
+ω
+=
+Lt, ω
+ω
+L
+c
+=
+2 is the Larmor frequency, and the normalised 
+electric field ′
+Er is defined by
+	
+′ =
+E
+e
+m
+E
+r
+r
+r
+c
+L
+0
+2
+ω .	
+(8.74)
+When the diode is cut off there are equal and opposite currents J+ and J− per unit 
+surface area of the cathode. Gauss’ Law gives
+	
+1
+0
+r
+d
+dr rEr
+(
+) = ρ
+ε ,	
+(8.75)
+where, as in Section 8.3.2, half of the charge density is associated with each of the 
+components of the current. Equation (8.75) can be written
+	
+d
+dR RE
+r R
+r
+c
+(
+) = ρ
+ε0
+.	
+(8.76)
+The continuity equation is
+	
+r
+r J
+dr
+dt
+c
++ = 1
+2 ρ
+,	
+(8.77)
+which can be written as
+	
+J
+Rr
+dR
+d
+c
+L
++ = 1
+2 ρ
+ω
+τ .	
+(8.78)
+Combining (8.76) and (8.78) gives

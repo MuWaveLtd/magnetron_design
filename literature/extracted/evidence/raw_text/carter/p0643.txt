@@ -1,0 +1,73 @@
+Magnetrons
+608
+We note that this tends to the expected values in the limits α →0 and α →1. The 
+anode current is found by substitution in (15.94) to be
+	
+I
+I
+a
+CL
+=
+−
++
+
+
+
+
+1
+1
+0 7
+α
+α
+.
+	
+(15.102)
+and the back bombardment current striking the cathode is
+	
+I
+I
+b
+a
+=
+−
+
+
+
+
+α
+α
+1
+.	
+(15.103)
+Thus the anode current can be obtained directly from α, the hub radius, and the 
+anode voltage. The variation in current with changes of the RF voltage is deter-
+mined solely by changes in α.
+15.6.2	
+The Rigid Spoke Model
+The simplest approach to finding the properties of the spokes was suggested by 
+Welch [37] and subsequently developed by Hull and Vaughan [13, 59]. A necessary, 
+but not sufficient, condition for electrons to enter the spokes is that they should be 
+in the retarding phase of the tangential RF electric field. However, if they are to 
+be able to reach the anode, then the sum of the DC and RF voltages on the anode 
+must also exceed the threshold voltage given by (15.39), as shown in Figure 15.33. 
+Then, in the rotating frame of reference which is synchronous with the wave on 
+the anode,
+	
+V
+V
+n
+V
+a
+T
++
+′ ≥
+1 cos
+,
+θ
+	
+(15.104)
+where V1 is the amplitude of the synchronous RF wave, which is a travelling wave in 
+the stationary frame of reference, and a stationary wave in the synchronous frame. 
+Equation (15.104) shows that the tube can conduct when the anode voltage is below 
+Figure 15.33:  Criterion for the conduction angle of a magnetron proposed by Welch
+(copyright 1953, IEEE, reproduced, with permission, from [37]).

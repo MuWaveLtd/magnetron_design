@@ -1,0 +1,60 @@
+Secondary Electron Emission
+701
+•	 the use of secondary electron emission from cold cathodes in some crossed-​field 
+amplifiers (CFAs) (see Section 16.2.2);
+•	 the effect of secondary electron emission on the performance of multi-​element 
+depressed collectors (see Section 10.4);
+•	 voltage breakdown initiated by secondary emission from the surface of insulators 
+(see Section 18.7.3);
+•	 resonant RF discharges (multipactor) are sustained by the emission of secondary 
+electrons (see Section 18.8).
+Figure 18.5 shows the energy distribution of electrons emitted from a gold surface 
+for three different primary energies [15]. This behaviour is typical of that found 
+with other surfaces [16–​18]. For incident energies greater than 100 eV it is conveni-
+ent to divide the electrons emitted into three categories:
+•	 elastically reflected primaries;
+•	 inelastically reflected (re-​diffused) primaries (energies > 50 eV);
+•	 true secondary electrons (energies < 50 eV).
+The energy of the boundary between the second and third groups is arbitrary, but 
+50 eV is commonly used in the literature [18–​20]. The total number of true second-
+ary electrons emitted may exceed the number of incident primary electrons. For 
+primary energies greater than 100 eV the energy distribution of the true secondary 
+electrons is essentially independent of the primary energy [20]. It is characterised 
+by the most probable energy Esm
+(
+), and full width at half maximum (HW), of the 
+distribution, as shown in Figure 18.5. Typically, for metals, 1
+5
+eV
+eV
+<
+<
+Esm
+ and 
+3
+15
+eV
+eV
+<
+<
+HW
+. The full width at half maximum is much smaller for insulators 
+than for metals, and it depends strongly on very thin surface layers. It is found that 
+the angular distribution of true secondary electrons from polycrystalline metals is 
+independent of the angle of incidence of the primary electron, to a good approxi-
+mation, and that it is proportional to the cosine of the angle between the direction 
+of emission and the normal.
+The fraction of elastically reflected electrons falls rapidly with increasing primary 
+energy, as shown, for oxidised beryllium, in Figure 18.6. However, at primary ener-
+gies greater than 50 keV the fraction of all (elastic and inelastic) reflected primaries 
+starts to increase again [1]. Note that the absence of re-​diffused electrons below a 
+primary energy of 50 eV in Figure 18.6 is a consequence of the definition of sec-
+ondary electrons. For primary energies greater than 100 eV the true secondaries are 
+the dominant group [15, 17, 21, 22]. The secondary electrons that are able to escape 
+from the surface are generated in a very thin surface layer which is of the order of 
+5 nm in metals, and 75 nm in insulators. Beyond that depth the secondary emission 
+no longer depends upon the properties of the bulk material [20].
+The secondary electron emission coefficient (secondary electron yield) of a mater-
+ial δ( ) is the ratio of the number of secondary electrons emitted to the number of 
+incident primary electrons. For all materials it is found that the dependence of δ on 
+the energy of normally incident primary electrons can be represented approximately 

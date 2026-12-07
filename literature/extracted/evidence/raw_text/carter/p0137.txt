@@ -1,0 +1,100 @@
+Resonators
+102
+102
+Figure 3.8 shows how S11 varies with time for three values of K. When the output 
+power from a pulsed microwave tube is supplied to a resonant cavity or structure 
+then a time-​varying mismatch is seen by the tube. As the reflected power may mod-
+ify the behaviour of the tube it is necessary to place a circulator between the tube 
+and the resonator to prevent this. When the source frequency differs from the res-
+onant frequency the voltage and current are no longer in phase with each other and 
+the analysis above must be modified accordingly.
+3.2.4	
+Coupled Resonators
+The bandwidth of a cavity resonator can be increased by coating its surfaces with 
+a lossy material, by connecting it to an external resistive load, or by increasing 
+the electron loading. These methods of reducing Q are often unsuitable because 
+they increase the RF losses. An alternative technique is to couple two resonators 
+together. This method is used, for example, to achieve the bandwidth required in the 
+inductive output tubes (IOTs) used for television broadcasting (see Section 12.6). 
+The properties of coupled-​cavity slow-​wave structures are considered in Section 
+4.6. Here we restrict our attention to a pair of identical parallel resonant circuits 
+which are coupled by a mutual inductance, as shown in Figure 3.9. The impedance 
+matrix for this network is
+	
+V
+j C
+j C
+j C
+Z
+j kL
+j kL
+Z
+i
+i
+i
+1
+1
+2
+0
+0
+1
+1
+0
+1
+0
+
+
+
+
+
+
+
+
+
+
+=
+−
+−
+−
+−
+
+
+
+
+
+
+
+
+
+
+ω
+ω
+ω
+ω
+ω
+3
+
+
+
+
+
+
+
+
+
+
+,	
+(3.35)
+where
+	
+Z
+j C
+r
+j L
+=
++ +
+1
+ω
+ω .	
+(3.36)
+Figure 3.8:  Input match of a resonant circuit as a function of time for three coupling factors.

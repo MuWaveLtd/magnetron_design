@@ -1,0 +1,45 @@
+Voltage Breakdown
+715
+material from which the electrode is made. The erosion is generally greater in mate-
+rials having low boiling points and low thermal conductivity. Tube manufacturers 
+sometimes specify the maximum permissible arc energies for their products beyond 
+which irreversible damage may be caused.
+A DC arc commonly has a lifetime of between 1 msec. and 1 sec. after which it 
+extinguishes spontaneously. The lifetime depends upon the material of the cath-
+ode and increases rapidly with the current. For example, the duration of an arc on 
+copper is about 1 ms at a current of 5 A but becomes less than 1 µs if the current is 
+reduced below about 3 A [76]. If the current in the arc is reduced by the action of 
+protection circuitry (see Chapter 20) then it will extinguish very fast. The high rate 
+of change of current with time is sufficient to produce dangerously high voltages on 
+the wires connected to the tube. It is therefore very important to ensure that their 
+self-​inductances are as low as possible. This applies especially to the connection 
+between the tube body and ground.
+18.7.2	
+Voltage Breakdown in Gases
+DC voltage breakdown in gases depends upon the type of gas, and its pressure, and 
+also upon the shapes and surface condition of the electrodes [11, 78–​80]. The pro-
+cesses are complex and only a brief introduction is given here. Figure 18.13 shows 
+a typical graph of current against the voltage applied between a pair of electrodes 
+surrounded by a gas. This graph illustrates the properties of the Townsend dis-
+charge [81]. Some of the gas molecules are ionised by cosmic radiation and radio-
+activity in the ground. When a voltage is applied to the electrodes the free electrons 
+and ions can drift towards them so that a small current flows. The energy gained 
+by the electrons is not sufficient to cause further ionisation of the gas. The cur-
+rent saturates when the formation of new electron-​ion pairs balances the rate at 
+which they are removed by the applied field (region T0 in Figure 18.13). When the 
+voltage is increased, the electrons can gain enough energy from the electric field 
+to produce some additional ionisation and the current starts to rise (region T1). 
+The positive ions drift towards the cathode. A further increase in the voltage gives 
+the positive ions sufficient energy to liberate secondary electrons from the negative 
+electrode (cathode). The electron current reaching the positive electrode (anode) 
+then increases more rapidly (region T2). The electric discharge through the gas in 
+these three regions relies on an external source of electrons, and the flow of current 
+ceases if that source is removed. As the current increases, a point is reached where 
+the generation of secondary electrons, by ions striking the cathode, is sufficient to 
+sustain the flow of current without any external source of electrons. At the point 
+of transition from a non-​self sustaining discharge to a self-​sustaining discharge the 
+voltage reaches a peak. This is the breakdown (or sparking) voltage. Once electrical 
+breakdown has occurred the current is determined by the impedance of the exter-
+nal circuit.
+It has been found that experimental values of the breakdown voltage, for a 
+given gas and arrangement of electrodes, depend only upon the product of the 

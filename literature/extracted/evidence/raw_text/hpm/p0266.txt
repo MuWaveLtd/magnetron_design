@@ -1,0 +1,93 @@
+7 Relativistic Magnetrons and MILOs 263
+particular spatial harmonic has no variation in θ, just like the applied magnetic field insulating the 
+gap. Thus, on one-half cycle it reinforces the insulation, and on the other it cancels it. In the refer-
+ence, the authors consider an N =14 magnetron and show how the strength of the 0th-harmonic 
+contribution depends on the ratio of the depths of the alternating resonators. Further, they show how 
+efficiency declines as the strength of the 0th-harmonic contribution grows. Figure 7.31 shows the 
+V
+Bz
+−
+ parameter space for the magnetron in the simulations; the operating point for peak power is 
+marked by a solid dot, and the bar through it illustrates the amplitude of the 0th-harmonic compo-
+nent of the RF magnetic field. Note that this component of the RF field drives the device below the 
+Hull cutoff criterion. This fact is reflected in Figure 7.32, which shows the deposited power from 
+electrons striking the anode; note that the spoke power is disproportionately larger on the half cycle 
+where the 0th-harmonic of the RF magnetic field cancels the applied magnetic field, thus showing 
+the effect of losing insulation for that brief period.
+We estimate the limiting condition on the RF magnetic field magnitude BRF as follows:
+ 
+∆B
+B
+B
+RF
+M
+≤
+−
+(
+)
+1
+2
+* 
+(7.22)
+where:
+BM is the applied axial magnetic field for maximum power output, as illustrated by the dot in 
+Figure 7.31, slightly less than the Buneman–Hartree field BBH
+1500
+1000
+500
+0
+0
+1
+2
+Bz0(kG)
+3
+−500
+Hull voltage
+Hartree voltage
+Depth ratio = 2.32
+FIGURE 7.31
+Operating space for the π-mode n=
+(
+)
+7 in a rising-sun magnetron with N=14, rc
+.
+=7 3 cm, 
+ra1
+12 5
+=
+.
+cm, 
+.
+ra2
+16 2
+=
+cm, and cathode length Lc
+.
+=20 8 cm, with an operating frequency of 
+1.052 Ghz. (From Lemke, r.W. et al., Phys. Plasmas, 7, 706, 2000. With permission.)
+2.5
+2.0
+1.5
+<Bz(t)>θ (kG)
+Spoke power (GW)
+1.0
+0.5
+30
+Power
+Bz
+20
+25
+15
+10
+5
+0
+180.0
+180.5
+Time (ns)
+181.0
+181.5
+182.0
+FIGURE 7.32
+Spoke power incident on the anode (solid curve) and Bz averaged over θ, which recovers both the 
+static applied field and the time-dependent 0th MDO at UNM-harmonic component. (From Lemke, 
+r.W. et al., Phys. Plasmas, 7, 706, 2000. With permission.)

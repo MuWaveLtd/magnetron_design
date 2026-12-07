@@ -1,0 +1,163 @@
+Magnetron Anodes
+585
+This equation can be solved for k0 graphically or by numerical methods. The capaci-
+tance of the resonator Cr
+(
+) can be calculated from (15.57) since the input admit-
+tance of the equivalent circuit is
+	
+Y
+j Cr
+=
+−
+
+
+
+
+
+
+
+
+
+
+
+ω
+ω
+ω
+1
+0
+2
+.	
+(15.60)
+Differentiating (15.60) with respect to ω yields
+	
+dY
+d
+jCr
+ω
+ω
+ω
+=
++ 
+
+
+
+
+
+
+
+
+
+
+
+1
+0
+2
+	
+(15.61)
+so that
+	
+C
+j
+c
+dY
+dk
+r
+k k
+= −
+
+
+
+
+=
+2
+0
+,	
+(15.62)
+where c is the velocity of light and the derivative of the Y with respect to k at res-
+onance is calculated from (15.57). The value of the inductance L1 is then obtained 
+immediately from Cr and ω0.
+This calculation of the resonant frequency assumes that the RF magnetic field 
+of the cavity is zero when r
+r
+= 1. It therefore ignores the effects of the fringing fields 
+in the space between the anode and the cathode and at the ends of the anode. The 
+effects of the fringing field can be modelled by adding a capacitance C f in parallel 
+with the equivalent circuit of the cavity. Because the dimensions of the region of 
+fringing field are small compared with the free-​space wavelength it is possible to 
+determine the capacitance C f from an electrostatic solution. The fringing capaci-
+tance at the tips of the vanes is given approximately by [16]
+	
+C
+L
+f
+a
+=
++
+
+
+
+
+
+
+
+
+
+
+ε
+π
+πµ
+0
+1
+4
+ln
+,	
+(15.63)
+where
+	
+µ
+π
+= N w
+r
+v
+a
+2
+.	
+(15.64)
+The capacitance of the cavity including the correction for the fringing field is then
+	
+C
+C
+C
+r
+f
+1 =
++
+.	
+(15.65)
+The capacitance per vane between the anode and the cathode C0
+(
+) can be estimated 
+by finding upper and lower bounds [17]. An upper bound for C0 is obtained by 
+assuming that the equipotential surfaces are concentric cylinders to give
+	
+C
+L
+r r
+N
+U
+a
+a
+c
+v
+=
+(
+)
+⋅
+ε
+π
+0
+2
+ln
+.	
+(15.66)

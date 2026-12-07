@@ -1,0 +1,50 @@
+Electron Flow in Crossed Fields
+316
+316
+[12]	 H. L. McDowell, ‘Smooth-​bore magnetron simulations using a moving wavelength 
+computer code’, IEEE Transactions on Plasma Science, vol. 30, pp. 980–​983, 2002.
+[13]	 P. J. Christenson and Y. Y. Lau, ‘One-​dimensional modulation instability in a crossed-​
+field gap’, Physical Review Letters, vol. 76, pp. 3324–​3327, 1996.
+[14]	 A. V. Agafonov and V. S. Voronin, ‘Brillouin flow in a magnetron diode as the kinetic 
+model limit’, in Proceedings of the 1997 Particle Accelerator Conference, Vancouver, BC, 
+vol. 1, pp. 1302–1304, 1997.
+[15]	 R. L. Jepsen and M. W. Muller, ‘Enhanced emission from magnetron cathodes’, Journal 
+of Applied Physics, vol. 22, pp. 1196–​1207, 1951.
+[16]	 R. C. Glass et al., ‘Noise in cut-​off magnetrons’, Proceedings of the IEE –​ Part B: Radio 
+and Electronic Engineering, vol. 102, pp. 81–​86, 1955.
+[17]	 J. M. Osepchuk, ‘Magnetron diode oscillations’, in E. Okress, ed., Crossed-​Field 
+Microwave Devices, vol. 1. New York: Academic Press, pp. 275–318, 1961.
+[18]	 R. L. Jepsen, ‘Electron interaction in the static magnetron’, in E. Okress, ed., Crossed-​
+Field Microwave Devices, vol. 1. New York: Academic Press, pp. 251–​259, 1961.
+[19]	 H. C. Nedderman, ‘Space-​charge distribution in a static magnetron’, Journal of Applied 
+Physics, vol. 26, pp. 1420–​1430, 1955.
+[20]	 E. H. Hirsch, ‘Cut-​off characteristics of a cylindrical magnetron’, International Journal 
+of Electronics, vol. 21, pp. 521–533, 1966.
+[21]	 E. H. Hirsch, ‘Electron transport in the strongly cut-​off magnetron’, International 
+Journal of Electronics, vol. 22, pp. 297–305, 1967.
+[22]	 E. H. Hirsch, ‘Space charge oscillations in the cylindrical magnetron’, International 
+Journal of Electronics, vol. 23, pp. 497–509, 1967.
+[23]	 V. A. Berbasov and L. M. Groshkov, ‘Measurement of the potential distribution in 
+a magnetron diode for a strongly transcritical mode’, Radiophysics and Quantum 
+Electronics, vol. 13, pp. 617–​618, 1970.
+[24]	 G. D. Sims, ‘Preoscillation phenomena in space-​charge clouds below the main oscilla-
+tion threshold’, in E. Okress, ed., Crossed-​Field Microwave Devices, vol. 1. New York: 
+Academic Press, pp. 179–​208, 1961.
+[25]	 G. Hok, ‘A statistical approach to the space-​charge distribution in a cut-​off magnetron’, 
+Journal of Applied Physics, vol. 23, pp. 983–​989, 1952.
+[26]	 G. Hok, ‘Statistical theory of the magnetron space charge’, in E. Okress, ed., Crossed-​
+Field Microwave Devices, vol. 1. New York: Academic Press, pp. 235–​250, 1961.
+[27]	 E. Q. Zhang, ‘An interpretation of magnetron problem’, IEEE Transactions on Electron 
+Devices, vol. 27, pp. 1280–​1283, 1980.
+[28]	 E. Q. Zhang, ‘An interpretation of the magnetron problem –​ Reply’, IEEE Transactions 
+on Electron Devices, vol. 28, p. 893, 1981.
+[29]	 K. Mouthaan and C. Susskind, ‘Anode current in the smooth-​bore magnetron’, 
+Proceedings of the IEEE, vol. 54, pp. 430–​432, 1966.
+[30]	 E. H. Hirsch, ‘Comment on “An interpretation of the magnetron problem”’, IEEE 
+Transactions on Electron Devices, vol. 28, pp. 892–​893, 1981.
+[31]	 E. Q. Zhang, ‘On the magnetron cathode’, IEEE Transactions on Electron Devices, 
+vol. 33, pp. 1383–​1384, 1986.
+[32]	 A. V. Agafonov et al., ‘Dynamics of magnetic insulation violation in smooth-​bore mag-
+netrons’, in 1997 Particle Accelerator Conference, vol. 1, pp. 1299–​1301, 1997.
+[33]	 A. V. Agafonov et al., ‘Dynamics of magnetic insulation failure and self-​organization of 
+an electron flow in a magnetron diode’, Technical Physics, vol. 49, pp. 93–​103, 2004.

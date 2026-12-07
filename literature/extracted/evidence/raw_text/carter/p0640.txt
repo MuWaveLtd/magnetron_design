@@ -1,0 +1,97 @@
+Simple Magnetron Models
+605
+difficulties it is possible to gain useful insight into the factors affecting the per-
+formance of magnetrons using simple methods [13, 37, 58–​61]. These models are 
+based upon the motion of the electrons in simplified fields with the following 
+assumptions:
+•	 The electrons are drawn into the spokes from a space-​charge hub whose proper-
+ties are determined by static theory.
+•	 The electric field of the anode is represented by a travelling wave and the RF mag-
+netic field is neglected.
+•	 The effects of all space-​harmonics, other than the one synchronous with the 
+spokes, are assumed to average to zero.
+•	 The space-​charge field of the spokes is neglected.
+•	 The current flowing to the anode through the spokes is determined from the 
+properties of the hub and the proportion of its perimeter from which electrons 
+are drawn.
+The properties of the space-​charge hub, including the effects of secondary electron 
+emission from the cathode are discussed in the next section. Following that, three 
+different ways of modelling the spokes are reviewed and compared. It is then shown 
+how the performance chart, the Rieke diagram, and the frequency pushing charac-
+teristics of a magnetron can be computed.
+Table 15.2:  Properties of a 4J52 magnetron Bz =
+(
+)
+4900 G , computed for different emission regimes 
+(copyright IEEE, 1998, reproduced, with permission, from [56]), compared with experimental data [35]
+Primary
+emission 
+dominated
+Secondary
+emission 
+dominated
+Primary
+emission
+limited
+Experiment
+Anode voltage (kV)
+16.5
+15.5
+17.5
+16
+V V
+a
+T
+1.15
+1.08
+1.22
+Anode current (A)
+15.8
+20.3
+27.8
+27
+Output power (kW)
+140.6
+130.6
+145.7
+180
+Efficiency (%)
+53.9
+41.4
+29.9
+42
+Anode dissipation (%)
+20.9
+29.8
+51.8
+Cathode dissipation (%)
+2.1
+11.1
+5.4
+Circuit loss (%)
+23.1
+17.7
+12.8
+Frequency shift (MHz)
+–22.1
+–17.9
+–25.0
+Thermionic current 
+available (A)
+220
+2.2
+55.0
+Total cathode current (A)
+54
+77.6
+53.5
+Current fraction  
+returned α
+( )
+0.71
+0.74
+0.48
+Wave voltage /​ DC voltage
+0.28
+0.27
+0.28

@@ -1,0 +1,43 @@
+Multipactor Discharges
+721
+takes place directly between the electrodes, rather than along the surface of the 
+insulator.
+Ceramics have high secondary electron emission coefficients. Thus the impact 
+of an electron on the surface of a ceramic may generate a number of secondary 
+electrons and leave behind a positive surface charge. The secondary electrons are 
+accelerated across the surface of the ceramic by the external field, and drawn back 
+to it by the surface charge, so that they make further collisions and an electron ava-
+lanche develops. The growing discharge liberates adsorbed gas molecules from the 
+surface of the ceramic. These may become ionised, increasing the risk of break-
+down. A breakdown can damage the surface of the insulator so that the breakdown 
+voltage is reduced. In extreme cases the insulator may be punctured or may fracture, 
+leading to loss of vacuum. It is important that the surface of the insulator should be 
+free from contamination, and that adsorbed gases are driven off, as far as possible, 
+by baking when the tube is evacuated. The breakdown voltage is strongly dependent 
+on the shape of the insulator. It can be increased by adding corrugations to increase 
+the path length. A detailed discussion of surface breakdown on insulators in vac-
+uum is given in [85].
+To reduce the risk of breakdown on the air side of an insulator it is important to 
+keep the surface clean. The surface may be corrugated to increase the path length. 
+The risk may be also be reduced by pressurisation, or by immersing the insulator in 
+a dielectric fluid, such as transformer oil [79].
+18.8	
+Multipactor Discharges
+Multipactor is resonant radiofrequency vacuum discharge which is sustained by 
+secondary electron emission [86, 87]. The basic principle can be explained by con-
+sidering a pair of parallel metal plates in vacuum with an RF voltage between them, 
+as shown in Figure 18.16. Note that the horizontal axis is time. A free electron 
+between the plates at A at a moment when the potential of the upper plate is posi-
+tive is accelerated towards the upper plate. When it strikes the plate at B it may lib-
+erate secondary electrons. If the potential of the upper plate is now negative these 
+electrons are accelerated downwards so that they strike the lower plate at C. There 
+they may liberate further secondary electrons. If the time taken for the electrons 
+to cross from one plate to the other is just half of an RF cycle then the process is 
+repeated and the number of electrons increases each time. In order for a two-​surface 
+multipactor discharge to be sustained the RF voltage between the electrodes must 
+give impact energies in the range for which the secondary emission coefficient δ( ) of 
+at least one of the surfaces is greater than unity (see Figure 18.7). It is found that 
+electrons, which are emitted from a surface before the optimum phase, experience 
+a smaller accelerating force than those which are emitted after the optimum phase. 
+Thus, the electrons are grouped into a smaller phase range when they arrive at the 
+opposite plate. This phenomenon is known as phase focusing. As the intensity of 

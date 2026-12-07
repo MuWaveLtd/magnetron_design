@@ -1,0 +1,101 @@
+7 Relativistic Magnetrons and MILOs 267
+7.7 MILOs
+The MILO is essentially a linear magnetron that takes advantage of a property of very high power 
+transmission lines: at high voltages, electrons are emitted from the cathode side of the line, but the 
+current carried creates a sufficiently strong self-magnetic field that these electrons cannot cross the 
+gap. Thus, these lines are self-insulated, and the electrons drift axially in the crossed electric and 
+self-magnetic fields.
+In the MILO, a SWS is added to the anode side of the line, so that the axially drifting electrons 
+in the layer adjacent to the cathode side interact with the axially directed slow electromagnetic wave 
+to generate microwaves. MILOs can have either coaxial or planar geometry. In the cylindrical form, 
+the electric field is radial, the magnetic field is azimuthal, and electron drift is axial. For magnetic 
+insulation to occur, the axial current Iz must exceed the so-called parapotential current78:
+ 
+I
+I
+G
+z
+p
+>
+( ) =
++
+−
+(
+)
+A
+8500
+1
+2
+γ
+γ
+γ
+ln
+ 
+(7.34)
+where:
+γ is as defined in Equation 7.6
+G is a geometric factor equal to ln(
+)
+b a
+
+
+−1 for coaxial cylinders of inner and outer radii 
+b and a, and equal to W 2πd for parallel plates of width W separated by gap d 
+(see Problem 7.15)
+Because Ip is roughly proportional to γ, the logarithmic term on the right of Equation 7.34 being 
+rather weak, the upper limit on the impedance of a magnetically insulated line is almost inde-
+pendent of voltage: Z
+V I
+G
+p
+p
+=
+≈
+−
+23
+1Ω for voltages around 1 MV. A MILO must have a load 
+impedance, such as a diode, to establish insulation; if the load current is too small, enough cur-
+rent will flow across the line upstream of the load to reach the value in Equation 7.34. In this 
+regard, Equation 7.34 is the MILO’s version of the Hull cutoff condition in Equation 7.5 for 
+magnetrons.
+Because the magnetic and electric fields both arise from the pulsed power source, their ratio is 
+also a weak function of voltage. The axial drift velocity of electrons is
+ 
+v
+c
+Z
+Z
+d
+p
+=
+0
+ 
+(7.35)
+where:
+Z0 is the transmission line impedance in the absence of magnetically insulated electron flow 
+(see Problems 7.16 and 7.17)
+Because the drift velocity is proportional to Zp, which is almost independent of voltage, the MILO 
+naturally operates at a constant drift velocity, and therefore has none of the tuning requirements of 
+the magnetron. The magnetic field automatically adjusts to changing drive voltage, maintaining 
+constant drift velocity.* Another key practical aspect of the MILO is that the insulating magnetic 
+field is created without the aid of external coils, allowing the elimination of the magnets, their 
+power supply, and any cooling required, and facilitating designs with large cross-sectional areas. 
+This, together with its high output power, is perhaps the MILO’s most attractive feature.
+From the 1990s to the 2000s, MILO development had proceeded along two major lines. One 
+group was working to optimize a design such as that shown in Figure 7.34,79 which has been called 
+the Hard-Tube MILO (HTMILO). Within this MILO, electrons are emitted from the velvet-covered 
+cathode of 11.43 cm diameter; the velvet speeds the turn-on of the MILO by reducing the emis-
+sion field at the cathode and making emission more uniform. The outer conductor on the anode 
+side, which comprises the base of the device cavities and the outer wall of the extractor section, 
+has a diameter of 28.575 cm. The role of the two leftmost choke cavities, which are bounded by 
+three vanes of inner diameter 15.24 cm and are thus somewhat deeper than those of the MILO 
+section to their right, is to reflect microwaves back into the MILO section, rather than letting them 
+travel upstream into the pulsed power. Additionally, the impedance mismatch between the choke 
+and MILO sections creates a higher downstream current. The vanes in the SWS structure have an 
+*  Because of space-
+charge forces, there is 
+radial variation in vd, so 
+lack of tuning sensitivity 
+is only true to the first 
+order, but is observed 
+experimentally.

@@ -1,0 +1,66 @@
+Magnetic Circuits
+741
+emphasised too often that magnetic materials do not normally behave in a linear 
+fashion, so the reluctance of a circuit is only approximately constant, and then only 
+under a limited range of conditions.
+If the permeability of the iron is not constant, the application of the magnetic 
+circuit law to the circuit in Figure 19.3 gives
+	
+NI
+LH
+gH
+LH
+gB
+i
+a
+i
+i
+=
++
+=
++ µ0
+	
+(19.21)
+or
+	
+B
+L
+g
+NI
+L
+H
+i
+i
+=
+−
+
+
+
+
+µ0
+.	
+(19.22)
+But we know that Bi and Hi must be related to each other by the initial magnetisa-
+tion curve of the iron
+	
+B
+f H
+i
+i
+=
+(
+).	
+(19.23)
+The non-​linear simultaneous equations (19.22) and (19.23) can be solved graphi-
+cally, or by using an analytical approximation to the equation of the hysteresis loop. 
+The graphical solution is shown in Figure 19.4. The working point is at the intersec-
+tion of the straight line represented by (19.22) with the initial magnetisation curve. 
+The intercept of this load line on the horizontal axis is the magneto-​motive force in 
+the circuit divided by the path length, while its slope is determined by the relative 
+sizes of the iron path and the air gap.
+The preceding discussion of magnetic circuits made some rather crude assump-
+tions about the distribution of the magnetic flux. A more realistic view is shown in 
+Figure 19.5(a). The flux lines in the air gap spread out into a fringing field as shown. 
+Because the magnetic flux in the circuit is constant, the fringing reduces the flux 
+Figure 19.4:  Initial magnetisation curves of Armco iron and mild steel showing a typical 
+load line (dashed).

@@ -1,0 +1,132 @@
+Resonators
+112
+12
+values of h a required by (3.66) leads to very low unloaded Q factors and shunt 
+impedances. For this reason simple cavities are only used in high-​power (forward-​
+fundamental) coupled-​cavity TWTs, where the cavity performance is acceptable, 
+and in high frequency (millimetre wave) tubes where constructional difficulties rule 
+out the use of cavities having other shapes.
+The cavities used in microwave tubes usually have the re-​entrant cylindrical shape 
+shown in Figure 3.14. Consider the comparison between a pill-​box cavity and a re-​
+entrant cavity which have the same resonant frequency and interaction gap length. 
+The capacitance across the interaction gap is smaller in the re-​entrant cavity than 
+it is in the pill-​box cavity. Therefore the inductance of the re-​entrant cavity must be 
+greater than that of the pill-​box cavity to keep the resonant frequency constant. As 
+a result the R Q of the re-​entrant cavity is greater than that of the pill-​box cavity.
+3.5.1	
+Method of Moments Model of Re-​entrant Cavities
+The properties of a re-​entrant cavity having the general shape shown in Figure 3.14 
+can be calculated with great accuracy using the method of moments. The outline 
+of the method is described in [19] and further information is given in [20, 21]. The 
+cavity is divided into three concentric regions I II
+III
+,
+and
+(
+), each having constant 
+axial length, whose outer radii are a, a’ and A respectively. The axial component of 
+the electric field and the azimuthal component of the magnetic field are expanded 
+in Fourier series of basis functions on r
+a
+=
+ and r
+a
+=
+′ so that
+	
+E
+H
+e
+h
+m
+z
+g
+z
+m
+II
+m
+II
+m
+θ
+π
+
+
+
+=
+
+
+
+
+
+
+
+
+
+
+=
+∞
+∑
+0
+cos
+	
+(3.67)
+in region II and similarly for the other regions, with the number of terms in the sum-
+mations chosen independently for each region. The (unknown) amplitudes are writ-
+ten as e, h on r
+a
+=
+ and ee, hh on r
+a
+=
+′. The requirement that the fields should satisfy 
+Maxwell’s equations and the boundary conditions in region I can be expressed as
+	
+h
+G
+k
+e
+I
+I
+I
+[
+] =
+( )
+
+[
+],	
+(3.68)
+Table 3.4:  Theoretical parameters of copper pill-​box cavities at 3 GHz
+u
+c
+0
+0.1
+0.3
+0.5
+V0 (kV)
+2.6
+25
+80
+h a
+0.044
+0.131
+0.218
+a (mm)
+38.3
+38.3
+38.3
+h (mm)
+1.68
+5.01
+8.34
+QU
+1354
+3722
+5751
+Rc/​QU (Ω)
+8.14
+24.2
+40.3
+Rc (kΩ)
+11.0
+90.2
+232.0

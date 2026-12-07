@@ -1,0 +1,109 @@
+Emission and Breakdown Phenomena
+718
+where γ is the secondary electron emission coefficient for impact by the positive 
+ions. The dependence of γ on the energy of the incident ions is neglected. The elec-
+tron current leaving the cathode is increased by ionisation so that the anode current 
+becomes
+	
+I
+I e
+I e
+e
+a
+c
+d
+d
+d
+=
+=
+−
+−
+(
+)
+α
+α
+α
+γ
+0
+1
+1 .	
+(18.37)
+The parameters α and γ are the first and third Townsend ionisation coef-
+ficients. The second coefficient β( ), representing ionisation caused by the 
+impact of ions on neutral molecules, is effectively zero for discharges of 
+interest here.
+Now, let us consider the effect of the collisions between electrons and gas mol-
+ecules on the energies of the electrons. For the moment it will be assumed that that 
+these collisions do not result in ionisation, and that an electron loses all its energy as 
+a result of a collision. If the fraction of electrons making a collision in unit length is 
+1 λ then the number of electrons which have yet to make a collision decreases with 
+position so that
+	
+dn
+dx
+n
+= −λ	
+(18.38)
+and therefore
+	
+n
+n e x
+=
+−
+0
+λ.	
+(18.39)
+The mean distance travelled by an electron before making a collision is
+	
+x
+n
+nx dx
+=
+∞
+⌠
+⌡
+1
+0
+0 λ
+.	
+(18.40)
+Substituting for n from (18.39) and performing the integration we find that x = λ. 
+Thus λ is the mean free path of the electrons.
+If an electron starts from rest, and moves in a uniform electric field Ex, then it has 
+sufficient energy to ionise a molecule if
+	
+E x
+V
+x
+V E
+x
+i
+i
+x
+≥
+≥
+or
+,	
+(18.41)
+where Vi is the ionisation potential of the molecule. Thus, electrons which have trav-
+elled less than this distance do not have sufficient energy to cause ionisation. From 
+(18.39) the fraction of the electrons which are able to produce ionisation is
+	
+n
+n
+V
+E
+i
+x
+0
+=
+−
+
+
+
+
+exp
+.
+λ
+	
+(18.42)

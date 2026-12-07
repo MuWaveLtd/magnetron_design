@@ -1,0 +1,35 @@
+7 Relativistic Magnetrons and MILOs 251
+The radiation patterns for the radial and axial extraction methods differ substantially because 
+each radiates different modes. Radial extraction in rectangular waveguide produces TE10 radiation 
+patterns. The power distribution is smooth and linearly polarized. Axial extraction gives TMnp, 
+where n is the azimuthal mode number and p is the radial index. Such patterns all have central nulls 
+and therefore are unattractive. Mode converters might be used to convert to a more useful pattern.51
+Figure 7.16 does not show the diagnostics that would be used in experimental devices and per-
+haps in some more mature systems. Total current into a magnetron is diagnosed with a Rogowski coil 
+placed in the outer wall encircling the cathode stalk before it enters the magnetron resonator. A second 
+Rogowski coil in the other wall downstream of the cathode end cap would be used to measure axial cur-
+rent loss. Directional couplers are used for power measurements, heterodyne and homodyne systems for 
+frequency and bandwidth, and phase discriminators for phase relations. Close et al. measured the elec-
+tric field in an evacuated waveguide extracted from the A6 by observing Stark broadening of the hydro-
+gen Balmer line.52 The result was 100 kV/cm, precisely that deduced from power measurements. Smith 
+et al. measured the phase difference between adjacent resonators directly using a phase discriminator.53
+7.4.2 Tunable Magnetrons
+Mechanically tunable magnetrons require the physical modification of one of the key design param-
+eters. In an initial exploration of mechanical tuning, Spang et al.54 showed that the variation of the 
+cathode radius of a variant of the A6 design allowed a rather broad frequency range of operation: 
+operating in the 2π-mode, cathode radii varying from about 0.54 to 1.52 cm resulted in frequen-
+cies between about 4 and 4.6 GHz, a tunable range of 7% about the 4.3 GHz center frequency. 
+At 4.6 GHz, the peak power was 700 MW with an efficiency of 15%. The π-mode frequency also 
+varied slightly with cathode radius, but over a much reduced range (see Problem 7.11). Unfortunately, 
+the actual replacement of the cathode was required in these experiments.
+The adoption of a rising-sun geometry enabled the construction of a magnetron that can be 
+tuned from shot to shot in a repetitively fired system. Prior to the development of tunable mag-
+netrons, several groups investigated narrowband, high-power rising-sun magnetrons. Treado et al. 
+operated a fourteen-cavity rising-sun magnetron at 60 MW based on conventional technology.37 
+When injection locked to a low-power magnetron to stabilize the operating frequency, the 60 MW 
+magnetron had a bandwidth of about 800 kHz, FWHM about the center frequency of 2.845 GHz. 
+Lemke et  al. simulated the operation of fourteen- and twenty-two-cavity relativistic rising-sun 
+magnetrons.26
+FIGURE 7.19
+photograph of the S-band MDO at UNM that achieved 63% efficiency during experiments. (Courtesy 
+of Dr. S. prasad.)

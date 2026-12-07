@@ -1,0 +1,189 @@
+Magnets
+756
+where c1
+4
+1
+= (
+) −
+π
+ and h is an initial estimate. Then the additional flux is
+	
+∆Φ =
+−
+−
++
+⌠
+⌡
+8
+0
+0
+1
+µ M
+h
+d
+h
+z
+z
+c g dz
+d
+h
+,	
+(19.40)
+which can be integrated to give
+	
+∆Φ =
++
+−
+
+
+
+
++
++
+
+
+
+−
+
+
+
+
+
+
+8
+1
+0
+0
+1
+1
+1
+µ M
+h
+c d
+h
+d
+h
+c d
+d
+c d
+ln
+.	
+(19.41)
+Dividing by Φ gives
+	
+∆Φ
+Φ =
++
+−
+
+
+
+
++
++
+
+
+
+−
+
+
+
+
+
+
+8
+1
+1
+1
+1
+d
+h
+c d
+h
+d
+h
+c d
+d
+c d
+π
+ln
+.	
+(19.42)
+Since the flux is continuous the flux density in the magnet must be
+	
+B
+B
+m
+g
+=
++
+
+
+
+
+1
+∆Φ
+Φ
+.	
+(19.43)
+We suppose that the operating point lies on a linear demagnetisation curve (or 
+recoil loop) defined by the intersections on the axes 0,Br
+(
+) and −
+(
+)
+Hc,0 . Then
+	
+H
+B
+B
+H
+m
+m
+r
+c
+=
+−
+
+
+
+
+1
+	
+(19.44)
+and, from the magnetic circuit law, we find that
+	
+h
+B
+H
+d
+g
+m
+=
++
+
+
+
+
+1
+0
+µ
+.	
+(19.45)
+The final value of h is found after a few iterations. Comparison between the results of 
+this calculation and those from finite element modelling shows good qualitative agree-
+ment. Figure 19.21 shows, as an example, the flux plot and the variation of Bz with 
+radius at the mid-​plane of the gap for a typical case, using a samarium cobalt magnet, 
+for a target flux density in the gap of 0.4 T (pole radius 15 mm; gap 10 mm; magnet 
+thickness 4.2 mm). These calculations are implemented in Worksheet 19.2. It should be 
+noted that the theory given above assumes that the leakage flux is negligible. It is, in fact, 
+rather difficult to find approximate formulae for the leakage flux in practical geometries 
+and it is best to design the circuit so that the return flux path is kept well away from the 
+permanent magnets. The method of estimating the fringing flux can be adapted for 
+annular magnets, and for those fitted with cylindrical or conical pole-​pieces.
+19.7.2	
+Permanent Magnets for Linear Beam Tubes
+Magnet structures similar to those in Figure 19.19(b) have been used for small klys-
+trons and TWTs but they are not well-​adapted to producing a long region of uni-
+form field. An alternative arrangement is shown in Figure 19.22. This is suitable 
+for use with Alnico magnets where a long magnet is required to generate sufficient 

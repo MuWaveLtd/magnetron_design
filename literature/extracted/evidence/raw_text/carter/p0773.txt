@@ -1,0 +1,91 @@
+Magnets
+738
+engineering applications. The flux density in a ferromagnetic material depends not 
+only on the magnetising field to which it is subjected, but also on the history of 
+magnetisation. This is displayed in a B
+H
+−
+ curve, as shown in Figure 19.1(a). If 
+the specimen is initially un-​magnetised, then its state is represented by the point a. 
+When the magnetising field Hi is gradually increased the curve a-​b, known as initial 
+magnetisation curve, is followed. The flux density can be written
+	
+B
+J
+H
+i
+i
+=
++ µ0
+,	
+(19.13)
+where J is the magnetic polarisation of the material. At high values of Hi the 
+polarisation reaches saturation Js
+(
+) and thereafter an increase in Hi only serves 
+to increase Bi by the change in µ0Hi. If Hi is then reduced to zero, the flux density 
+does not retrace the curve a-​b. Instead, it follows a curve such as b-​c, so that the flux 
+density in the circuit does not fall to zero when the magnetising field is zero. The 
+value of Bi at c is known as the remanence Br
+(
+) of the material. In order to reduce 
+the flux density to zero it is necessary to reverse the direction of Hi. The value of Hi 
+at which Bi becomes zero (point d) is known as the coercive force Hc
+(
+). Increasing 
+the magnitude of Hi beyond the value needed to reach d eventually produces sat-
+uration of the material at e with the direction of the flux opposite to that at b. 
+Finally, reducing the magnitude of Hi to zero and then increasing it with positive 
+polarity produces the curve e-​f-​g-​b. This behaviour, in which the magnetisation lags 
+behind the magnetising field, is known as hysteresis. When the magnetising field is 
+repeatedly taken through the same cycle, the hysteresis loop b-​c-​d-​e-​f-​g-​b is traversed 
+repeatedly in a stable manner, provided only that the maximum magnitude of Hi is 
+the same for both polarities. If, on the other hand, the magnitude of the magnetis-
+ing field is smaller, it is found that the behaviour of the material is described by 
+a smaller loop, such as the one shown dotted in Figure 19.1(a). From a practical 
+point of view the main division is between ‘hard’ and ‘soft’ magnetic materials, as 
+shown in Figure 19.1(b). Soft magnetic materials are easy to magnetise and demag-
+netise, whereas both processes are more difficult for hard magnetic materials. Soft 
+magnetic materials are used as conductors of magnetic flux, as described in the next 
+section. Hard magnetic materials are used as permanent magnets. The properties of 
+some common ferromagnetic materials are reviewed in Section 19.4.
+19.2.2	
+Conduction of Magnetic Flux by Soft Magnetic Materials
+Figure 19.2 shows a magnetic flux line as it passes from air into a material such 
+as pure iron which has a high relative permeability. Applying the boundary 
+conditions gives
+	
+B
+B
+1
+1
+2
+2
+cos
+cos
+α
+α
+=
+	
+(19.14)
+and
+	
+B
+B
+r
+1
+0
+1
+2
+0
+2
+µ
+α
+µ µ
+α
+sin
+sin
+.
+=
+	
+(19.15)

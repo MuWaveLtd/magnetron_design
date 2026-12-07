@@ -1,0 +1,166 @@
+7 Relativistic Magnetrons and MILOs 241
+7.3.2 Operating Voltage and Magnetic Field
+As we stated earlier, for a given voltage, the applied magnetic field must be large enough to form 
+the initial electron sheath around the cathode without allowing breakdown of the gap, but not so 
+large that the rotational velocity of the electrons is too slow to allow resonance with the modes 
+of the resonator formed by the coupled interaction space and anode cavities, as indicated by 
+Equations 7.1 and 7.2.
+As we discussed in Section 4.7, the critical magnetic field to prevent breakdown of the A-K gap 
+in the magnetron is the so-called Hull cutoff (see Problem 7.8), which in the case of a purely axial 
+field is given by28,29
+ 
+B
+mc
+ed
+mc
+ed
+eV
+mc
+eV
+mc
+e
+e
+* =
+−
+(
+)
+=
+
+
+
++ 
+
+
+
+
+
+
+
+
+
+
+
+→
+γ2
+1 2
+2
+2
+2
+1 2
+1
+2
+B
+d
+V
+V
+e
+*
+.
+.
+.
+kG
+cm
+MV
+MV
+(
+)
+(
+)
+≈
+(
+) +
+(
+)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0 17
+2
+0 511
+0 511
+2
+1 2
+ 
+(7.5)
+where:
+m and e are the mass and charge of an electron, respectively
+c is the speed of light
+and we used
+ 
+γ = +
+= +
+(
+)
+1
+1
+0 511
+2
+eV
+mc
+V MV
+.
+ 
+(7.6)
+with V as the A-K gap voltage, and de as the effective gap in cylindrical geometry,
+ 
+d
+r
+r
+r
+e
+a
+c
+a
+=
+−
+2
+2
+2
+ 
+(7.7)
+When B
+B
+z >
+*, the electrons drift azimuthally within a bounded electron cloud called the Brillouin 
+layer. As B
+B
+z →
+*, the electron cloud extends almost to the anode. As the magnetic field increases, 
+the cloud is confined closer and closer to the cathode. Remarkably, even though Equation 7.5 takes 
+account of collective space-charge and diamagnetic effects from the electron layer, it is exactly the 
+result one would obtain if one set the Larmor radius for a single electron equal to de.
+In a magnetron, the electric field due to the applied voltage is predominantly radial, Er0. The 
+magnetic field is the sum of contributions from the externally applied axial field, modified by the 
+diamagnetic effects of the azimuthal flow of electrons, and azimuthal components created by axial 
+0
+0
+1
+2
+3
+Mode number (n)
+4
+5
+6
+7
+500
+1000
+Frequency (MHz)
+1500
+Rising-
+sun
+Uniform
+cavities
+FIGURE 7.10
+Dispersion relation for a rising-sun magnetron of the type shown in Figure 7.9, with the dimensions 
+given in the text. (From Lemke, r.W. et al., Phys. Plasmas, 7, 706, 2000. With permission.)

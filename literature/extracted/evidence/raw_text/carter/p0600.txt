@@ -1,0 +1,33 @@
+15	 Magnetrons
+15.1	
+Introduction
+This chapter, and the next, are concerned with tubes which employ electron beams 
+in crossed electric and magnetic fields, as described in Chapter  8. Magnetron 
+oscillators are considered in this chapter, beginning with a review of the basic 
+principles of their operation. We shall refer to these devices as ‘magnetrons’ 
+for convenience. Although both linear and circular geometries are possible (see 
+Figure 8.1), only the second of these is normally used because it minimises the 
+volume in which a uniform magnetic field must be maintained. In addition, all 
+high power devices are based on electron emission from a cylindrical cathode as 
+illustrated in Figure 8.1(d) because it is not possible to make stable, high current, 
+injected beams. The rotating cloud of electrons interacts with the RF field of a 
+slow-​wave structure which also forms the anode as shown in Figure 15.1. A num-
+ber of different forms of anode are in use, and these are discussed in Section 15.3. 
+There follows a review of the properties of magnetrons, and a discussion of ways 
+of modelling them. The final section of the chapter is concerned with the design 
+of magnetrons. Crossed field amplifiers, which are closely related to magnetrons, 
+are dealt with in Chapter 16.
+The magnetron was the first type of microwave tube to be used in systems, fol-
+lowing its successful development as the power source for radar during World War 
+II. Modern tubes have the same basic features as the early tubes but are the result 
+of over seventy years of engineering development [1–​3]. An overall efficiency of 
+50% is typical for a pulsed tube but figures as high as 90% are achieved in CW 
+tubes designed specifically for high efficiency. In comparison with a linear beam 
+tube, at the same frequency and power level, the magnetron is smaller, simpler, and 
+cheaper, and works at a lower voltage. The tuning range is small, usually 2–​10%. 
+Magnetrons are, therefore, preferred to linear beam tubes when an oscillator is 
+suitable and only a narrow tuning range is needed. The main applications of mag-
+netrons are in radar, in domestic and industrial microwave ovens, and in medical 
+linear accelerators [3–​5]. Relativistic magnetrons, which deliver powers up to sev-
+eral GW with pulse durations of some tens of nanoseconds, lie outside the scope 
+of this book [6, 7].

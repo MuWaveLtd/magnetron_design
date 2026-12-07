@@ -1,0 +1,114 @@
+Overview
+34
+34
+The basis for scaling is dimensional analysis [53, 54]. Let us suppose that some 
+aspect of the performance of a tube is governed by an equation which can be writ-
+ten in the general form
+	
+F Q Q
+Q r r
+n
+1
+2
+0
+,
+, ,
+,
+
+
+′
+′′
+(
+) =
+	
+(1.59)
+where Q Q
+1
+2
+,
+.
+etc are dimensional variables and ′
+′′
+r r,
+.
+etc are dimensionless ratios. 
+Very commonly these are the ratios of the leading dimensions of the tube to a single 
+dimension or to a dimensional variable such as the free-​space wavelength. If two 
+tubes are described by the same set of dimensionless ratios, so that all dimensions 
+are changed by the same multiplying factor, they are said to be geometrically similar 
+to one another. If geometrical similarity is assumed then the ratios are constants 
+and (1.59) can be written
+	
+F Q Q
+Qn
+1
+2
+0
+,
+.
+
+(
+) =
+	
+(1.60)
+This equation is a complete description of the problem, provided that none of 
+the variables required has been overlooked. The choice of variable for inclusion 
+is based upon an understanding of the physics of the problem. When it involves 
+electromagnetics then the primary electric and magnetic constants ε0 and µ0 may 
+have to be included in the list. The ratio of the charge to the rest mass of an 
+electron e m0
+(
+) is also required when the dynamics of electrons are part of the 
+problem. Equation (1.60) remains valid even if the algebraic form of the func-
+tion is unknown. The dimensions of the variables Q can be expressed in terms 
+of the fundamental dimensions mass [M]‌, length [L], and time [T], together with 
+voltage [V] or charge for electrical problems. Thus there are, at most, four funda-
+mental dimensions. Table 1.7 shows the dimensions of some quantities relevant 
+to vacuum tubes.
+The variables Q may be combined together to form dimensionless groups denoted 
+by Π so that (1.60) can be written
+	
+ψ Π Π
+Π
+1
+2
+0
+,
+,
+.
+
+i
+(
+) =
+	
+(1.61)
+The number of groups required is related to the number of variables by
+	
+i
+n
+k
+=
+−,	
+(1.62)
+where k is the number of dimensions required. This is known as Buckingham’s 
+theorem. An immediate effect of using dimensionless variables (or dimensionless 
+groups) is that the number of variables required to define the problem has been 
+reduced. Now let us choose one of the groups to be a dependent variable whose 
+value is determined by the values of the others. Then (1.61) becomes
+	
+Π
+Ψ Π
+Π
+Π
+1
+2
+3
+=
+(
+)
+,
+,
+.
+
+i 	
+(1.63)

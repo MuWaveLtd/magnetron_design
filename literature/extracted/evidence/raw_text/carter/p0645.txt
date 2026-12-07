@@ -1,0 +1,178 @@
+Magnetrons
+610
+where the cyclotron frequency ωc
+z
+eB
+m
+=
+0. Now, typically ωs and d
+dt
+′
+θ
+ are 
+around 10% of ωc so that the products of these terms can be neglected in the first 
+approximation. Then (15.109) and (15.110) become
+	
+d
+dt
+E
+B r
+r
+z
+s
+′ = −
+−
+θ
+ω ,	
+(15.111)
+where Er is the sum of the DC and RF fields given by (15.3) and (15.18), and
+	
+dr
+dt
+E
+Bz
+=
+θ .	
+(15.112)
+We note that (15.112) is identical to (15.34) if the tangential force Fθ is negligible. 
+Now the electric field can be derived from the sum of the DC and RF electrostatic 
+potentials in the rotating frame of reference so that
+	
+d
+dt
+B r
+r V
+m
+e
+r
+z
+s
+c
+′ =
+∂
+∂
+−
+
+
+
+
+θ
+ω ω
+1
+2
+0
+2 	
+(15.113)
+and
+	
+dr
+dt
+B r
+V
+z
+= −
+⋅∂
+∂′
+1
+θ .	
+(15.114)
+These equations can be expressed in terms of a total potential defined by
+	
+U
+V
+m
+e
+r
+r
+c
+s
+c
+=
+−
+−
+(
+)
+0
+2
+2
+2 ω ω
+,	
+(15.115)
+which is zero on the surface of the cathode so that
+	
+d
+dt
+B r
+U
+r
+z
+′ =
+⋅∂
+∂
+θ
+1
+	
+(15.116)
+and
+	
+dr
+dt
+B r
+U
+z
+= −
+⋅∂
+∂′
+1
+θ .	
+(15.117)
+From (15.116) we see that on the surface of the cathode, where V = 0, the angular 
+velocity is
+	
+d
+dt
+s
+′ = −
+θ
+ω 	
+(15.118)
+as expected. Substituting for the DC and RF potentials in the rotating frame of 
+reference from (15.1), (15.2) and (15.17) we can write (15.115) as
+	
+U r
+V
+r
+V r
+n
+m
+e
+r
+r
+c
+s
+c
+,
+cos
+.
+′
+(
+) =
+( )+
+( )
+′
+(
+) −
+−
+(
+)
+θ
+θ
+ω ω
+0
+1
+0
+2
+2
+2
+	
+(15.119)

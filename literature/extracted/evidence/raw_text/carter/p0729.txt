@@ -1,0 +1,38 @@
+18	 Emission and Breakdown 
+Phenomena
+18.1	
+Introduction
+This chapter reviews the variety of emission and breakdown phenomena which 
+occur, intentionally or unintentionally, in vacuum tubes. The underlying physics 
+of each process is summarised but more specialised texts (e.g. [1]) should be con-
+sulted for the details. In order for electrons to be released from a solid surface into 
+a vacuum they must acquire sufficient energy to overcome a potential barrier. This 
+energy can be provided by heat, by the impact of electrons or ions, or by irradi-
+ation by short-​wavelength light. The nature of the potential barrier depends upon 
+the material and also upon the external electric field. These processes are import-
+ant for the cathode, which is the source of the electrons employed in a tube, and 
+also because of their role in initiating DC and RF voltage breakdown in vacuum. 
+Secondary electrons, liberated by the impact of primary electrons, affect the per-
+formance of multi-​element depressed collectors (see Chapter 10). They also play 
+an important role in crossed-​field tubes (see Chapters 15 and 16), and in sustaining 
+multipactor discharges (Section 18.8). Outside a tube it is important to avoid break-
+down across high voltage insulators, and in waveguides. Bombardment of solid 
+surfaces by high energy electrons leads to the production of X-​rays which can be a 
+hazard in the operation of high power tubes.
+18.2	
+Emission of Electrons from Metal Surfaces
+The discussion of the emission of electrons from metals in a vacuum begins with 
+a review of the free electron model of a metal [1]. The conduction electrons, which 
+are free to move within the metal, are considered to occupy a large number of 
+closely spaced, quantised energy states, within a potential well. According to the 
+Pauli Exclusion Principle no two electrons can have the same quantum numbers 
+(including spin). Thus, each state can contain at most two electrons with oppos-
+ing spin. At the absolute zero of temperature T =
+(
+)
+0 K the electrons fill the lowest 
+possible states up to a maximum energy known as the Fermi Energy EF
+(
+). All the 
+states above the Fermi Energy are then empty. If the electron energy of the bottom 
+of the potential well is taken to be zero, then the Fermi Energy is of the order of a 
